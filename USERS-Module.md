@@ -1,6 +1,6 @@
 In order to use USERS module, you need to have a MySQL database and the following tables in it:
 
-```source.sql
+```sql
 -- ----------------------------------------------------------------------------
 -- User tables
 -- ----------------------------------------------------------------------------
