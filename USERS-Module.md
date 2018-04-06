@@ -74,4 +74,4 @@ create table users_messages (
 );
 ```
 
-Then of course, compilation switch -D USERS must be present.
+Then of course, both DBMYSQL and USERS compilation switches must be present.
