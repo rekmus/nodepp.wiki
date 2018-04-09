@@ -73,10 +73,144 @@ create table users_messages (
     primary key (user_id, msg_id)
 );
 ```
-
 Then of course, both DBMYSQL and USERS compilation switches must be present. Also, you need to add silgy_usr.c to compilation, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
 ```sh
 #!/bin/sh
 
 g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c -D DBMYSQL -D USERS -o $SILGYDIR/bin/silgy_app_dev
+```
+This is sample app_process_req():
+```c++
+int app_process_req(int ci)
+{
+    int ret=OK;
+
+    if ( REQ("login") )                 /* display Log In page */
+    {                                   /* form action="do_login" */
+        if ( LOGGED )
+            show_dashboard(ci);
+        else
+            gen_page_login(ci);
+    }
+    else if ( REQ("do_login") )         /* explicit login */
+    {
+        ret = libusr_do_login(ci);
+
+        if ( ret == OK )
+        {
+            show_dashboard(ci);
+        }
+        else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
+        {
+            RES_LOCATION("login?msg=%d", ret);
+        }
+    }
+    else if ( REQ("create_acc") )       /* display Create Account page */
+    {                                   /* form action="do_create_acc" */
+        gen_page_create_acc(ci);
+    }
+    else if ( REQ("do_create_acc") )
+    {
+        ret = libusr_do_create_acc(ci);
+
+        if ( ret == OK )                /* go to login page with Welcome message */
+        {
+            after_create_acc(ci);
+            RES_LOCATION("login?msg=%d", MSG_WELCOME);
+        }
+        else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
+        {
+            RES_LOCATION("create_acc?msg=%d", ret);
+        }
+    }
+    else if ( REQ("contact") )          /* Contact */
+    {                                   /* form action="do_contact" */
+        gen_page_contact(ci);
+    }
+    else if ( REQ("do_contact") )
+    {
+        ret = libusr_do_contact(ci);
+
+        if ( ret == OK )
+        {
+            RES_LOCATION("contact?msg=%d", MSG_MESSAGE_SENT);
+        }
+        else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
+        {
+            RES_LOCATION("contact?msg=%d", ret);
+        }
+    }
+    else if ( REQ("myacc") )            /* My Account */
+    {                                   /* form action="save_myacc" */
+        gen_page_myacc(ci);
+    }
+    else if ( REQ("save_myacc") )       /* save user profile */
+    {
+        ret = libusr_do_save_myacc(ci);
+
+        if ( ret == OK )
+        {
+            RES_LOCATION("myacc?msg=%d", MSG_CHANGES_SAVED);
+        }
+        else if ( ret == MSG_ACCOUNT_DELETED )
+        {
+            RES_LOCATION("farewell");
+        }
+        else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
+        {
+            RES_LOCATION("myacc?msg=%d", ret);
+        }
+    }
+    else if ( REQ("logout") )
+    {
+        libusr_log_out(ci);
+        RES_LOCATION("login?msg=%d", MSG_USER_LOGGED_OUT);
+    }
+    else if ( REQ("forgot") )           /* display forgot password page */
+    {                                   /* form action="do_forgot" */
+        gen_page_forgot(ci);
+    }
+    else if ( REQ("do_forgot") )
+    {
+        ret = libusr_do_send_passwd_reset_email(ci);
+
+        if ( ret == OK )
+        {
+            RES_LOCATION("forgot?msg=%d", MSG_REQUEST_SENT);
+        }
+        else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
+        {
+            RES_LOCATION("forgot?msg=%d", ret);
+        }
+    }
+    else if ( REQ("preset") )           /* display password reset page */
+    {                                   /* form action="do_preset" */
+        gen_page_preset(ci);
+    }
+    else if ( REQ("do_preset") )
+    {
+        ret = libusr_do_passwd_reset(ci);
+
+        if ( ret == OK )
+        {
+            RES_LOCATION("login?msg=%d", MSG_PASSWORD_CHANGED);
+        }
+        else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
+        {
+            RES_LOCATION("preset?msg=%d", ret);
+        }
+    }
+    else if ( REQ("farewell") )         /* show farewell page */
+    {
+        gen_page_msg(ci, MSG_ACCOUNT_DELETED);
+    }
+    else if ( REQ("") )
+    {
+        gen_page_main(ci);
+    }
+    else
+        ret = ERR_NOT_FOUND;
+
+    return ret;
+}
 ```
