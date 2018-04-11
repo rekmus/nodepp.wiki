@@ -222,4 +222,6 @@ Successful libusr_do_login() call will add new record to users_logins and **ls**
 ### Keep Me Logged In
 Adding *keep=on* to the login request will set **ls** cookie expiration to date to +30 days. Therefore — until you call libusr_log_out() — every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as "logged in". Note that libusr_log_out() removes all records that belong to the user so it will log them out from every device.
 ### Otherwise
-Cookie does not have expiration time, so by default it will expire by the end of the current browser session.
+Without *keep=on* cookie does not have expiration time, so by default it will expire by the end of the current browser session.
+### Unsuccessful logins
+Unsuccessful login count and time is stored in users.ula_cnt and users.ula_time. User can try 3 times without negative consequences. Then, to prevent brute-force attacks, the fourth attempt requires waiting for 1 minute, fifth — for 10 minutes, sixth — for 1 hour.
