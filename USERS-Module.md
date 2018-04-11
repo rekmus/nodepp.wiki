@@ -1,3 +1,4 @@
+# Database
 In order to use USERS module, you need to have a MySQL database and the following tables in it:
 
 ```sql
@@ -73,12 +74,14 @@ create table users_messages (
     primary key (user_id, msg_id)
 );
 ```
+# Compilation script
 Then of course, both DBMYSQL and USERS compilation switches must be present. Also, you need to add silgy_usr.c to compilation, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
 ```sh
 #!/bin/sh
 
 g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c -D DBMYSQL -D USERS -o $SILGYDIR/bin/silgy_app_dev
 ```
+# Sample code
 This is sample app_process_req():
 ```c++
 int app_process_req(int ci)
@@ -214,3 +217,4 @@ int app_process_req(int ci)
     return ret;
 }
 ```
+# LOgged in user sessions in Silgy
