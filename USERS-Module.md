@@ -218,7 +218,10 @@ int app_process_req(int ci)
 }
 ```
 ## Logged in user sessions in Silgy
-Successful libusr_do_login() call will add new record to users_logins and **ls** cookie to the response.
+Successful libusr_do_login() call does the following:
+* Set uses record
+* Add new record to users_logins table
+* Add **ls** cookie to the response
 ### Keep Me Logged In
 Adding *keep=on* to the login request will set **ls** cookie expiration to date to +30 days. Therefore — until you call libusr_log_out() — every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as "logged in". Note that libusr_log_out() removes all records that belong to the user so it will log them out from every device.
 ### Otherwise
