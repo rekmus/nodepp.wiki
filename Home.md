@@ -1,1 +1,1 @@
-Welcome to the silgy wiki!
+[USERS Module](https://github.com/silgy/silgy/wiki/USERS-Module)
