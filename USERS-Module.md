@@ -105,7 +105,7 @@ int app_process_req(int ci)
         }
         else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
         {
-            RES_LOCATION("login?msg=%d", ret);
+            RES_LOCATION("login?msg=%d", ret);  /* redirect */
         }
     }
     else if ( REQ("create_acc") )       /* display Create Account page */
@@ -119,11 +119,11 @@ int app_process_req(int ci)
         if ( ret == OK )                /* go to login page with Welcome message */
         {
             after_create_acc(ci);
-            RES_LOCATION("login?msg=%d", MSG_WELCOME);
+            RES_LOCATION("login?msg=%d", MSG_WELCOME);  /* redirect */
         }
         else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
         {
-            RES_LOCATION("create_acc?msg=%d", ret);
+            RES_LOCATION("create_acc?msg=%d", ret);  /* redirect */
         }
     }
     else if ( REQ("contact") )          /* Contact */
@@ -136,11 +136,11 @@ int app_process_req(int ci)
 
         if ( ret == OK )
         {
-            RES_LOCATION("contact?msg=%d", MSG_MESSAGE_SENT);
+            RES_LOCATION("contact?msg=%d", MSG_MESSAGE_SENT);  /* redirect */
         }
         else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
         {
-            RES_LOCATION("contact?msg=%d", ret);
+            RES_LOCATION("contact?msg=%d", ret);  /* redirect */
         }
     }
     else if ( REQ("myacc") )            /* My Account */
@@ -153,21 +153,21 @@ int app_process_req(int ci)
 
         if ( ret == OK )
         {
-            RES_LOCATION("myacc?msg=%d", MSG_CHANGES_SAVED);
+            RES_LOCATION("myacc?msg=%d", MSG_CHANGES_SAVED);  /* redirect */
         }
         else if ( ret == MSG_ACCOUNT_DELETED )
         {
-            RES_LOCATION("farewell");
+            RES_LOCATION("farewell");  /* redirect */
         }
         else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
         {
-            RES_LOCATION("myacc?msg=%d", ret);
+            RES_LOCATION("myacc?msg=%d", ret);  /* redirect */
         }
     }
     else if ( REQ("logout") )
     {
         libusr_log_out(ci);
-        RES_LOCATION("login?msg=%d", MSG_USER_LOGGED_OUT);
+        RES_LOCATION("login?msg=%d", MSG_USER_LOGGED_OUT);  /* redirect */
     }
     else if ( REQ("forgot") )           /* display forgot password page */
     {                                   /* form action="do_forgot" */
@@ -179,11 +179,11 @@ int app_process_req(int ci)
 
         if ( ret == OK )
         {
-            RES_LOCATION("forgot?msg=%d", MSG_REQUEST_SENT);
+            RES_LOCATION("forgot?msg=%d", MSG_REQUEST_SENT);  /* redirect */
         }
         else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
         {
-            RES_LOCATION("forgot?msg=%d", ret);
+            RES_LOCATION("forgot?msg=%d", ret);  /* redirect */
         }
     }
     else if ( REQ("preset") )           /* display password reset page */
@@ -196,11 +196,11 @@ int app_process_req(int ci)
 
         if ( ret == OK )
         {
-            RES_LOCATION("login?msg=%d", MSG_PASSWORD_CHANGED);
+            RES_LOCATION("login?msg=%d", MSG_PASSWORD_CHANGED);  /* redirect */
         }
         else if ( ret != ERR_INT_SERVER_ERROR && ret != ERR_SERVER_TOOBUSY )
         {
-            RES_LOCATION("preset?msg=%d", ret);
+            RES_LOCATION("preset?msg=%d", ret);  /* redirect */
         }
     }
     else if ( REQ("farewell") )         /* show farewell page */
