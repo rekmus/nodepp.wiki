@@ -69,7 +69,7 @@ create table users_messages (
     user_id integer,
     msg_id integer,
     email char(120) character set utf8,
-    message text character set utf8 not null default '',    -- 64 kB limit
+    message text character set utf8,    -- 64 kB limit
     created datetime not null,
     primary key (user_id, msg_id)
 );
@@ -79,7 +79,7 @@ Then of course, both DBMYSQL and USERS compilation switches must be present. Als
 ```sh
 #!/bin/sh
 
-g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c -D DBMYSQL -D USERS -o $SILGYDIR/bin/silgy_app_dev
+g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c -D DBMYSQL -D USERS -o $SILGYDIR/bin/silgy_app
 ```
 ## Sample code
 This is sample app_process_req():
