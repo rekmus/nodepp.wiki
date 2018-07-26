@@ -18,7 +18,66 @@ Remove a header.
 
 Remove all REST headers.
 
-## Sample code
+## JSON handling
+
+### char \*JSON_TO_STRING(JSON json)
+### char \*JSON_TO_STRING_PRETTY(JSON json)
+
+Return internal JSON record as a string.
+
+### char \*JSON_FROM_STRING(JSON json, const char \*src)
+
+Save JSON string as an internal Silgy JSON object.
+
+### JSON_ADD_STR(JSON json, const char \*name, const char \*src)
+
+Add string to JSON record.
+
+### JSON_ADD_INT(JSON json, const char \*name, long value)
+
+Add integer to JSON record.
+
+### JSON_ADD_FLOAT(JSON json, const char \*name, double value)
+
+Add long float to JSON record.
+
+### JSON_ADD_BOOL(JSON json, const char \*name, bool value)
+
+Add bool to JSON record.
+
+### JSON_ADD_RECORD(JSON json, const char \*name, JSON rec)
+
+Add JSON record to JSON record.
+
+### JSON_ADD_ARRAY(JSON json, const char \*name, JSON rec)
+
+Add array to JSON record.
+
+### char \*JSON_GET_STR(JSON json, const char \*name)
+
+Return string from JSON record. If *name* is of different type (i.e. integer) then string representation will be returned.
+
+### long JSON_GET_INT(JSON json, const char \*name)
+
+Return integer from JSON record.
+
+### double JSON_GET_FLOAT(JSON json, const char \*name)
+
+Return long float from JSON record.
+
+### bool JSON_GET_BOOL(JSON json, const char \*name)
+
+Return bool from JSON record.
+
+### JSON_GET_RECORD(JSON json, const char \*name, JSON rec)
+
+Return JSON record from JSON record.
+
+### JSON_GET_ARRAY(JSON json, const char \*name, JSON rec)
+
+Return array from JSON record.
+
+## Example
 ```source.c++
 REST_HEADERS_RESET;
 
