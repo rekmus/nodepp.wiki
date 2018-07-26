@@ -102,3 +102,15 @@ else
     OUT("<p>Something went wrong</p>");
 }
 ```
+## Limits
+1. CALL_REST may block for up to 4 × RESTTimeout. If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 500 ms. I tested calls to the other side of the world via my mobile data connection from the train running through the woods in Poland and this timeout worked just fine. Depending on your infrastructure you may want to tweak this parameter. However, when dealing with any external resources I would recommend to move such calls to the async service part.
+
+2. Maximum JSON string length is JSON_BUFSIZE-1, which is currently 32 kB.
+
+3. Maximum JSON elements in one JSON structure is JSON_MAX_ELEMS, currently 50.
+
+4. Maximum JSON nesting levels is JSON_MAX_LEVELS, currently set to 4.
+
+5. There is JSON_POOL_SIZE (currently 100) for JSON sub-records internal storage.
+
+All the above can be in/de-creased, depending on your needs and available memory.
