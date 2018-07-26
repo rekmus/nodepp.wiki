@@ -20,23 +20,23 @@ Remove all REST headers.
 
 ## Sample code
 ```source.c++
-    REST_HEADERS_RESET;
+REST_HEADERS_RESET;
 
-    REST_HEADER_SET("apiConsumerId", "123456789");
-    REST_HEADER_SET("Authorization", "Bearer v2-6998a852-1521-4745-a1f3-e55341092e9f");
+REST_HEADER_SET("apiConsumerId", "123456789");
+REST_HEADER_SET("Authorization", "Bearer v2-6998a852-1521-4745-a1f3-e55341092e9f");
 
-    JSON json_req={0};
-    JSON json_res={0};
+JSON json_req={0};
+JSON json_res={0};
 
-    JSON_ADD_STR(json_req, "accountNo", "987654321");
+JSON_ADD_STR(json_req, "accountNo", "987654321");
 
-    if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/v1.0/getAccount") )
-    {
-        OUT("<p>Got response</p>");
-        OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
-    }
-    else
-    {
-        OUT("<p>Something went wrong</p>");
-    }
+if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/v1.0/getAccount") )
+{
+    OUT("<p>Got response</p>");
+    OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
+}
+else
+{
+    OUT("<p>Something went wrong</p>");
+}
 ```
