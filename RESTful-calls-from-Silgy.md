@@ -93,6 +93,9 @@ if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/v
 {
     OUT("<p>Got response</p>");
     OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
+    JSON owner={0};
+    JSON_GET_RECORD(json_res, "owner", owner);
+    OUT("<p>Owner's name: %s</p>", JSON_GET_STR(owner, "name"));
 }
 else
 {
