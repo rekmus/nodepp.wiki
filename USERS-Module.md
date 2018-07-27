@@ -75,11 +75,14 @@ create table users_messages (
 );
 ```
 ## Compilation script
-Then of course, both DBMYSQL and USERS compilation switches must be present. Also, you need to add silgy_usr.c to compilation, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
+Then of course, both DBMYSQL and USERS compilation switches must be present. Also, you need to add silgy_usr.c to compilation, and MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
 ```sh
 #!/bin/sh
 
-g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c -D DBMYSQL -D USERS -o $SILGYDIR/bin/silgy_app
+g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c \
+-D DBMYSQL -D USERS \
+-o $SILGYDIR/bin/silgy_app \
+-L/usr/lib64/mysql -lmysqlclient
 ```
 ## Sample code
 This is sample app_process_req():
