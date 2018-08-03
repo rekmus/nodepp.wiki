@@ -110,7 +110,7 @@ CALL_REST and most of JSON_\* macros have two versions:
 * If JSON_NO_AUTO_AMPERSANDS compilation option is set, ampersands are not added, which may be preferred for seasoned C coders and/or there is frequent JSON arguments passing to functions.
 
 ## Limits
-1. CALL_REST may block for up to *RESTTimeout* (in milliseconds). If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 750 ms. I tested calls to the other side of the world via my mobile data connection from the train running through the woods in Poland and this timeout worked just fine. Depending on your infrastructure you may want to tweak this parameter. However, when dealing with any external resources I would recommend to move such calls to the async service part.
+1. CALL_REST may block for up to *RESTTimeout* (in milliseconds). If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 1000 ms. I tested calls to the other side of the world via my mobile data connection from the train running through the woods in Poland and this timeout worked just fine. Depending on your infrastructure you may want to tweak this parameter. However, when dealing with any external resources I would recommend to move such calls to the async service part.
 
 2. Maximum JSON string length is JSON_BUFSIZE-1, which is currently 32 kB.
 
