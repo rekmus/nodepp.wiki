@@ -1,8 +1,8 @@
 Silgy provides a simple RESTful calls facility. There is a couple of macros:
 
-### bool CALL_REST(void \*req, void \*res, const char \*method, const char \*url)
+### bool CALL_REST(void \*req, void \*res, const char \*method, const char \*url, bool keep)
 
-### bool CALL_REST_RAW(void \*req, void \*res, const char \*method, const char \*url)
+### bool CALL_REST_RAW(void \*req, void \*res, const char \*method, const char \*url, bool keep)
 
 The difference between these two is that REST_CALL automatically does a conversion between Silgy internal JSON type and string and back, whereas CALL_REST_RAW takes request string and sends it plain.
 
@@ -89,7 +89,7 @@ JSON json_res={0};
 
 JSON_ADD_STR(json_req, "accountNo", "987654321");
 
-if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/v1.0/getAccount") )
+if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/v1.0/getAccount", TRUE) )
 {
     OUT("<p>Got response</p>");
     OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
@@ -110,7 +110,7 @@ CALL_REST and most of JSON_\* macros have two versions:
 * If JSON_NO_AUTO_AMPERSANDS compilation option is set, ampersands are not added, which may be preferred for seasoned C coders and/or there is frequent JSON arguments passing to functions.
 
 ## Limits
-1. CALL_REST may block for up to 4 × RESTTimeout. If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 500 ms. I tested calls to the other side of the world via my mobile data connection from the train running through the woods in Poland and this timeout worked just fine. Depending on your infrastructure you may want to tweak this parameter. However, when dealing with any external resources I would recommend to move such calls to the async service part.
+1. CALL_REST may block for up to *RESTTimeout* (in milliseconds). If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 750 ms. I tested calls to the other side of the world via my mobile data connection from the train running through the woods in Poland and this timeout worked just fine. Depending on your infrastructure you may want to tweak this parameter. However, when dealing with any external resources I would recommend to move such calls to the async service part.
 
 2. Maximum JSON string length is JSON_BUFSIZE-1, which is currently 32 kB.
 
