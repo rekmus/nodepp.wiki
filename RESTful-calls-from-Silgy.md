@@ -4,7 +4,7 @@ Silgy provides a simple RESTful calls facility. There is a couple of macros:
 
 ### bool CALL_REST_RAW(void \*req, void \*res, const char \*method, const char \*url)
 
-The difference between these two is that REST_CALL automatically does a conversion between Silgy internal JSON type and string and back, whereas CALL_REST_RAW takes request string and sends it plain, same for the response.
+The difference between these two is that REST_CALL automatically makes a conversion between Silgy internal JSON type and string and back, whereas CALL_REST_RAW takes request string and sends it plain, same for the response.
 
 Return value: TRUE if full response content was read successfully, otherwise FALSE.
 
