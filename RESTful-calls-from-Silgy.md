@@ -6,6 +6,8 @@ Silgy provides a simple RESTful calls facility. There is a couple of macros:
 
 The difference between these two is that REST_CALL automatically does a conversion between Silgy internal JSON type and string and back, whereas CALL_REST_RAW takes request string and sends it plain, same for the response.
 
+Return value: TRUE if full response content was read successfully, otherwise FALSE.
+
 ### REST_HEADER_SET(const char \*key, const char \*value)
 
 Add or overwrite a header.
