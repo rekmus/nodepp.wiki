@@ -5,6 +5,7 @@ We all care about our websites' reputation, and we want to make sure they're onl
 ## Linux
 
 1. Compile `silgy_watcher` with `mw`.
+
 1. `crontab -e` and add the command below:
 ```source.sh
 SILGYDIR=<your SILGYDIR>
@@ -15,3 +16,4 @@ SILGYDIR=<your SILGYDIR>
 # Silgy Watcher
   0,30 *    *    *     *       $SILGYDIR/bin/silgy_watcher
 ```
+This way silgy_watcher will make a HTTP request every half an hour on the local port 80. If it can't connect or the response doesn't begin with `HTTP/1.1`, it will be restarted.
