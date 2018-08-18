@@ -1,0 +1,17 @@
+`silgy_watcher` is a simple Silgy health checker.
+
+We all care about our websites' reputation, and we want to make sure they're online always. Even expensive, reputable applications crash sometimes, or [get killed by the system](https://linux-mm.org/OOM_Killer). We may be on a vacation on some remote island, enjoying our time away from the screen. When our web app is for whatever reason dead, we want it to be gracefully restarted. 'silgy_watcher' comes to rescue.
+
+## Linux
+
+1. Compile `silgy_watcher` with `mw`.
+1. `crontab -e` and add the command below:
+```source.sh
+SILGYDIR=<your SILGYDIR>
+
+#-----------------------------------------------------------------------------
+# min  hour day  month weekday command
+#-----------------------------------------------------------------------------
+# Silgy Watcher
+  0,30 *    *    *     *       $SILGYDIR/bin/silgy_watcher
+```
