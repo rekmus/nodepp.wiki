@@ -1,3 +1,5 @@
 [USERS Module](https://github.com/silgy/silgy/wiki/USERS-Module)
 
 [RESTful calls from Silgy](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy)
+
+[What is silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)
