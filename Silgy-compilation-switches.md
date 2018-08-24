@@ -29,6 +29,15 @@ Open MySQL connection with auto-reconnect option. I recommend not to use this op
 ### DOMAINONLY
 Always redirect to APP_DOMAIN.
 
+### DONT_LOOK_FOR_INDEX
+By default, when there's a plain `GET /` request, and `res/index.html` is present, Silgy serves it. Use this flag to disable this.
+
+### DONT_RESCAN_RES
+By default, Silgy engine rescans `res` and `resmin` directories every 60 seconds, rereading the files when changed. Use this flag to disable this.
+
+### DUMP
+Highest level debug output. Use with care, as this may produce quite a huge log files.
+
 ### HTTPS
 Use HTTPS. Both ports will be open and listened to.
 
@@ -62,6 +71,9 @@ Note that memory requirements heavily depend on your application profile, partic
 ```
 Memory: 13 216 kB (12.91 MB / 0.01 GB)
 ```
+
+### NO_IDENTITY
+By default Silgy introduces itself in HTTP headers, with `Server: Silgy`. Use this flag to disable this.
 
 ### OUTCHECKREALLOC, OUTCHECK, OUTFAST
 Sets the [OUT](https://github.com/silgy/silgy#void-outconst-char-string-) and [OUT_BIN](https://github.com/silgy/silgy#void-out_binconst-char-data-long-len) mode. Initially, all the output buffers are of OUT_BUFSIZE size (currently 256 kB) and they may or may not be resized if necessary.
