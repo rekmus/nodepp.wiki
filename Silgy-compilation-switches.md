@@ -22,7 +22,7 @@ Automatically add malicious IPs to the file defined in *blockedIPList*.
 Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*.
 
 ### DBMYSQLRECONNECT
-[DBMYSQL](https://github.com/silgy/silgy/wiki/Compilation-switches#dbmysql) compilation switch is required.
+[DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) compilation switch is required.
 
 Open MySQL connection with auto-reconnect option. I recommend not to use this option at the beginning, until you're familiar with MySQL settings, for reconnect happens quietly and without you knowing, this may be impacting your app's performance. However, if you know what [wait_timeout](https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_wait_timeout) is and you know how often you may expect those quiet reconnects, by all means — use it.
 
@@ -82,15 +82,15 @@ QS_DEF_SQL_ESCAPE|SQL-escape value, i.e. ' will become \\'
 QS_DEF_DONT_ESCAPE|Don't escape value
 
 ### USERS
-Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have [DBMYSQL](https://github.com/silgy/silgy/wiki/Compilation-switches#dbmysql) defined as well.
+Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) defined as well.
 
 ### USERSBYEMAIL
-[USERS](https://github.com/silgy/silgy#users) compilation switch is required.
+[USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switch is required.
 
 Use email to authenticate users.
 
 ### USERSBYLOGIN
-[USERS](https://github.com/silgy/silgy#users) compilation switch is required.
+[USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switch is required.
 
 Use login to authenticate users.
 
