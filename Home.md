@@ -1,4 +1,4 @@
-[Compilation switches](https://github.com/silgy/silgy/wiki/Compilation-switches)
+[Compilation switches](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches)
 
 [USERS Module](https://github.com/silgy/silgy/wiki/USERS-Module)
 
