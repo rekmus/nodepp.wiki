@@ -93,6 +93,9 @@ QS_DEF_HTML_ESCAPE (default)|HTML-escape value, i.e. ' will become &amp;apos;
 QS_DEF_SQL_ESCAPE|SQL-escape value, i.e. ' will become \\'
 QS_DEF_DONT_ESCAPE|Don't escape value
 
+### REST_CALL_DONT_CACHE_ADDRINFO
+By default [CALL_REST](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy) caches last 100 addresses to avoid unnecessary DNS querying. Use this flag to disable this.
+
 ### USERS
 Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) defined as well.
 
