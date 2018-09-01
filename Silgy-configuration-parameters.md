@@ -47,9 +47,12 @@ Parameters are case sensitive.
 
 Parameter|Description|Default
 -----|-----|-----
+blockedIPList|Blocked IP file|
+certChainFile|Certificate chain file when HTTPS is enabled|
 certFile|Certificate file when HTTPS is enabled|
 httpPort|HTTP port to listen to|80
 httpsPort|HTTPS port to listen to|443
+keyFile|Private key file when HTTPS is enabled|
 logLevel|Log level|3
 logToStdout|Log to stdout instead of a file|0
-
+test|When set to 1, there's a different behaviour when [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) is set, blocked IP list is ignored, as well as Upgrade-Insecure-Requests, and there's `_t` attached to a log file name|0
