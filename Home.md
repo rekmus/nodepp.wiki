@@ -1,3 +1,5 @@
+[Configuration parameters](https://github.com/silgy/silgy/wiki/Silgy-configuration-parameters)
+
 [Compilation switches](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches)
 
 [USERS Module](https://github.com/silgy/silgy/wiki/USERS-Module)
