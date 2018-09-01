@@ -50,11 +50,16 @@ Apart from predefined parameters, you can add your own and read them in `app_ini
 Parameter|Description|Default
 -----|-----|-----
 blockedIPList|Blocked IP file|
-certChainFile|Certificate chain file when HTTPS is enabled|
-certFile|Certificate file when HTTPS is enabled|
+certChainFile|Certificate chain file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
+certFile|Certificate file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
+dbHost|MySQL host name or address when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
+dbName|MySQL database name when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
+dbPassword|MySQL database password when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
+dbPort|MySQL port number when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|0
+dbUser|MySQL databse user name when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
 httpPort|HTTP port to listen to|80
 httpsPort|HTTPS port to listen to|443
-keyFile|Private key file when HTTPS is enabled|
+keyFile|Private key file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
 logLevel|Log level|3
 logToStdout|Log to stdout instead of a file|0
 test|When set to 1, there's a different behaviour when [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) is set, blocked IP list is ignored, as well as Upgrade-Insecure-Requests, and there's `_t` attached to a log file name|0
