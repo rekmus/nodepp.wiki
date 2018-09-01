@@ -55,6 +55,17 @@ g++ silgy_app.cpp silgy_eng.c silgy_lib.c \
 -lssl -lcrypto
 ```
 
+### ICONV
+Enable silgy_convert(). On Windows, you also need to add iconv library to [m.bat](https://github.com/silgy/silgy/blob/master/src/m.bat):
+```
+g++ silgy_app.cpp silgy_eng.c silgy_lib.c ^
+-s -O3 ^
+-D MEM_SMALL -D ICONV ^
+-lws2_32 -lpsapi -liconv ^
+-o silgy_app ^
+-static
+```
+
 ### MEM_SMALL, MEM_MEDIUM, MEM_BIG, MEM_HUGE
 Sets the memory model.
 
