@@ -1,6 +1,52 @@
-At startup, Silgy engine looks for configuration file in `$SILGYDIR/bin` directory. If not found, it tries current directory. If still not found, it assumes default values.
+At startup, Silgy engine looks for `silgy.conf` in `$SILGYDIR/bin` directory. If not found, it tries current directory. If still not found, it assumes default values.
+
+Example `silgy.conf`:
+
+```
+# ----------------------------------------------------------------------------
+# between 1...4 (most detailed)
+logLevel=4
+logToStdout=0
+
+# ----------------------------------------------------------------------------
+# ports
+httpPort=80
+httpsPort=443
+
+# ----------------------------------------------------------------------------
+# HTTPS
+
+# mandatory if HTTPS is enabled
+certFile=/etc/letsencrypt/live/example.com/fullchain.pem
+keyFile=/etc/letsencrypt/live/example.com/privkey.pem
+
+# ----------------------------------------------------------------------------
+# database connection details
+#dbHost=                # not required if local
+#dbPort=                # not required if local
+dbName=mydatabase
+dbUser=mysqluser
+dbPassword=mysqlpassword
+
+# ----------------------------------------------------------------------------
+# IP blacklist
+blockedIPList=/home/ec2-user/web/bin/blacklist.txt
+
+# ----------------------------------------------------------------------------
+# setting this to 1 will add _t to the log file name
+# slightly different behaviour with https redirections
+test=0
+
+# ----------------------------------------------------------------------------
+# Custom params
+myParam1=someValue
+myParam2=someOtherValue
+```
+
+Parameters are case sensitive.
 
 Parameter|Default|Description
 -----|-----|-----
 logLevel|Log level|3
 logToStdout|Log to stdout instead of a file|0
+
