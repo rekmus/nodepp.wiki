@@ -45,8 +45,11 @@ myParam2=someOtherValue
 
 Parameters are case sensitive.
 
-Parameter|Default|Description
+Parameter|Description|Default
 -----|-----|-----
+certFile|Certificate file when HTTPS is enabled|
+httpPort|HTTP port to listen to|80
+httpsPort|HTTPS port to listen to|443
 logLevel|Log level|3
 logToStdout|Log to stdout instead of a file|0
 
