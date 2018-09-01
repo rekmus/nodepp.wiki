@@ -45,6 +45,8 @@ myParam2=someOtherValue
 
 Parameters are case sensitive.
 
+Apart from predefined parameters, you can add your own and read them in `app_init()` with [silgy_read_param()](https://github.com/silgy/silgy#bool-silgy_read_paramconst-char-param-char-dest).
+
 Parameter|Description|Default
 -----|-----|-----
 blockedIPList|Blocked IP file|
