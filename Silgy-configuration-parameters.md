@@ -4,7 +4,7 @@ Example `silgy.conf`:
 
 ```
 # ----------------------------------------------------------------------------
-# between 1...4 (most detailed)
+# between 0...4 (most detailed)
 logLevel=4
 logToStdout=0
 
@@ -60,6 +60,6 @@ dbUser|MySQL databse user name when [DBMYSQL](https://github.com/silgy/silgy/wik
 httpPort|HTTP port to listen to|80
 httpsPort|HTTPS port to listen to|443
 keyFile|Private key file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
-logLevel|Log level|3
+logLevel|Log level corresponding to [logging macros](https://github.com/silgy/silgy#void-alwaysconst-char-str--void-errconst-char-str--void-warconst-char-str--void-infconst-char-str--void-dbgconst-char-str-): 0 = no log file, 1 = errors only, 2 = up to warnings, 3 = up to info, 4 = up to debug|3
 logToStdout|Log to stdout instead of a file|0
 test|When set to 1, there's a different behaviour when [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) is set, blocked IP list is ignored, as well as Upgrade-Insecure-Requests, and there's `_t` attached to a log file name|0
