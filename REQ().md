@@ -16,6 +16,14 @@ Returns *true* if first part of request URI matches *string*, otherwise *false*.
 
 ### Example:  
 ```source.c++
+// in app_process_req
+
 if ( REQ("calc") )
     process_calc(ci);
+else if ( REQ("about") )
+    gen_page_about(ci);
+else if ( REQ("") )
+    gen_page_main(ci);
+else
+    ret = ERR_NOT_FOUND;
 ```
