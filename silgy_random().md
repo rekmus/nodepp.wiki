@@ -1,5 +1,3 @@
-# silgy_random()
-
 `void silgy_random(char \*dest, int len)`
 
 ## Description
