@@ -14,7 +14,7 @@ URI|Catched by
 
 Returns *true* if first part of request URI matches *string*, otherwise *false*.
 
-### Example:  
+### Example
 ```source.c++
 // in app_process_req
 
