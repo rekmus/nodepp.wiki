@@ -8,7 +8,7 @@ Sends *string* to a browser. Optionally it takes additional arguments, as per [p
 
 None
 
-### Example:
+### Example
 ```source.c++
 OUT("<!DOCTYPE html>");
 OUT("<p>There are %d records in the table.</p>", records);
