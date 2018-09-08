@@ -1,10 +1,10 @@
-`bool REQ_METHOD(const char *string)`
+### `bool REQ_METHOD(const char *string)`
 
 ### Description
 
-Compares request method with *string*.
+Compares request method with NULL-terminated *string*.
 
-### Return values
+### Returns
 
 Returns *true* if request method matches *string*, otherwise *false*.
 
