@@ -1,10 +1,10 @@
-`void OUT_BIN(const char *data, long len)`
+### `void OUT_BIN(const char *data, long len)`
 
 ### Description
 
 Sends binary *data* to a browser. Typical usage would be to serve an image from the database.
 
-### Return values
+### Returns
 
 None
 
