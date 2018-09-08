@@ -1,7 +1,5 @@
 ### `bool REQ(const char *string)`
 
-### Description
-
 Compares the first part of request URI with *string*. 'First part' means everything until **/** or **?**, for example:
 
 URI|Catched by
