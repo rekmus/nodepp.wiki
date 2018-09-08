@@ -43,11 +43,10 @@ mkdir logs     # peek there if there's something wrong
 ### 5. Throw all the files from [src](https://github.com/silgy/silgy/tree/master/src) directory here to your src.
 If you are on Windows, click **Clone or download** button, then choose ZIP version, unpack it locally and copy content of **src** to your instance — I use WinSCP for this.
 
-Back to terminal window and **m** and **te** scripts must have executable flag:
+Back to terminal window and **m** script must have executable flag turned on:
 ```source.sh
 cd src
 chmod u+x m
-chmod u+x te
 ```
 
 ### 6. Compile:
