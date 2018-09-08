@@ -10,5 +10,16 @@ None
 
 ### Example
 ```source.c++
-RES_LOCATION("login");
+if ( REQ("login") )
+{
+    if ( LOGGED )
+        RES_LOCATION("dashboard");
+    else
+        gen_login_page(ci);
+}
+else if ( REQ("logout") )
+{
+    silgy_usr_logout(ci);
+    REDIRECT_TO_LANDING;
+}
 ```
