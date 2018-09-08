@@ -45,6 +45,7 @@ Name|Description
 ----|----
 [OUT](https://github.com/silgy/silgy/wiki/OUT)|Sends string to browser
 [OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN)|Sends binary data to browser
+[REDIRECT_TO_LANDING](https://github.com/silgy/silgy/wiki/REDIRECT_TO_LANDING)|Redirects browser to landing page
 [RES_CONTENT_DISPOSITION](https://github.com/silgy/silgy/wiki/RES_CONTENT_DISPOSITION)|Adds Content-Disposition to response header
 [RES_CONTENT_TYPE](https://github.com/silgy/silgy/wiki/RES_CONTENT_TYPE)|Sets response content type
 [RES_DONT_CACHE](https://github.com/silgy/silgy/wiki/RES_DONT_CACHE)|Prevents response from being cached by browser
@@ -133,4 +134,8 @@ Name|Description
 
 Name|Description
 ----|----
+[silgy_html_esc](https://github.com/silgy/silgy/wiki/silgy_html_esc)|HTML-escapes string
+[silgy_html_unesc](https://github.com/silgy/silgy/wiki/silgy_html_unesc)|HTML-unescapes string
+[silgy_minify](https://github.com/silgy/silgy/wiki/silgy_minify)|Minifies CSS or JS
 [silgy_random](https://github.com/silgy/silgy/wiki/silgy_random)|Generates random string
+[silgy_sql_esc](https://github.com/silgy/silgy/wiki/silgy_sql_esc)|SQL-escapes string
