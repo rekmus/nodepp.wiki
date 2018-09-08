@@ -1,9 +1,7 @@
-### Core
+### Initializing
 
 Name|Description
 ----|----
-[OUT](https://github.com/silgy/silgy/wiki/OUT)|Sends string to browser
-[OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN)|Sends binary data to browser
 [silgy_add_to_static_res](https://github.com/silgy/silgy/wiki/silgy_add_to_static_res)|Adds string to static resources
 [silgy_read_param_int](https://github.com/silgy/silgy/wiki/silgy_read_param_int)|Reads integer parameter from silgy.conf
 [silgy_read_param_str](https://github.com/silgy/silgy/wiki/silgy_read_param_str)|Reads string parameter from silgy.conf
@@ -23,8 +21,9 @@ Name|Description
 
 Name|Description
 ----|----
+[HOST](https://github.com/silgy/silgy/wiki/HOST)|Compares request Host with string
 [QS](https://github.com/silgy/silgy/wiki/QS)|Retrieves param's value from URI
-[REQ](https://github.com/silgy/silgy/wiki/REQ)|Compares the first part of request URI with argument
+[REQ](https://github.com/silgy/silgy/wiki/REQ)|Compares the first part of request URI with string
 [REQ_METHOD](https://github.com/silgy/silgy/wiki/REQ_METHOD)|Compares request method with string
 [REQ_BOT](https://github.com/silgy/silgy/wiki/REQ_BOT)|Answers whether request is from a bot
 [REQ_DELETE](https://github.com/silgy/silgy/wiki/REQ_DELETE)|Answers whether request method is DELETE
@@ -41,19 +40,22 @@ Name|Description
 
 Name|Description
 ----|----
+[OUT](https://github.com/silgy/silgy/wiki/OUT)|Sends string to browser
+[OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN)|Sends binary data to browser
 [RES_CONTENT_DISPOSITION](https://github.com/silgy/silgy/wiki/RES_CONTENT_DISPOSITION)|Adds Content-Disposition to response header
 [RES_CONTENT_TYPE](https://github.com/silgy/silgy/wiki/RES_CONTENT_TYPE)|Sets response content type
 [RES_DONT_CACHE](https://github.com/silgy/silgy/wiki/RES_DONT_CACHE)|Prevents response from being cached by browser
 [RES_LOCATION](https://github.com/silgy/silgy/wiki/RES_LOCATION)|Sets response location and changes its status to 303
 [RES_STATUS](https://github.com/silgy/silgy/wiki/RES_STATUS)|Sets response status
 
-### Asynchronous calls
+### Asynchronous services
 
 Name|Description
 ----|----
 [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC)|Calls asynchronous service
 [CALL_ASYNC_NR](https://github.com/silgy/silgy/wiki/CALL_ASYNC_NR)|Calls asynchronous service without response
 [CALL_ASYNC_TM](https://github.com/silgy/silgy/wiki/CALL_ASYNC_TM)|Calls asynchronous service with specific timeout
+[S](https://github.com/silgy/silgy/wiki/S)|Compares service name with string
 
 ### Users
 
@@ -77,5 +79,4 @@ Name|Description
 
 Name|Description
 ----|----
-[HOST](https://github.com/silgy/silgy/wiki/HOST)|Compares request Host with argument
 [silgy_random](https://github.com/silgy/silgy/wiki/silgy_random)|Generates random string
