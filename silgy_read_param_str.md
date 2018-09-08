@@ -1,10 +1,10 @@
-`bool silgy_read_param_str(const char *param, char *dest)`
+### `bool silgy_read_param_str(const char *param, char *dest)`
 
 ### Description
 
 Reads string parameter from `silgy.conf` and copies it to *dest* as a NULL-terminated string.
 
-### Return values
+### Returns
 
 Returns *true* if parameter has been found in a config file, otherwise *false*.
 
