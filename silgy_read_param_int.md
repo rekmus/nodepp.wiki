@@ -1,4 +1,4 @@
-`bool silgy_read_param_int(const char *param, int *dest)`
+### `bool silgy_read_param_int(const char *param, int *dest)`
 
 ### Description
 
