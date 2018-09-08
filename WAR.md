@@ -20,7 +20,7 @@ If *logToStdout* is set to 1, no log file is created and all writes go to stdout
 
 By default every request is logged in [Common Log Format](https://en.wikipedia.org/wiki/Common_Log_Format). If *logCombined* is set to 1, [Combined Log Format](https://httpd.apache.org/docs/1.3/logs.html#combined) is used, which additionally prints Referer and User-Agent.
 
-If log level is set to 4, besides the standard log lines there's quite a lot of information logged, including full request and response HTTP headers, and every call flushes the buffer straight away, to help in investigation in case of a crash. Buffer is also flushed after every ERR write.
+If log level is set to 4, besides the standard log lines, there's quite a lot of information logged, including full request and response HTTP headers, and every call flushes the buffer straight away, to help in investigation in case of a crash. Buffer is also flushed after every ERR write.
 
 ### Returns
 
