@@ -1,4 +1,4 @@
-[Compilation switches](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches)
+## [Compilation switches](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches)
 
 [Configuration parameters](https://github.com/silgy/silgy/wiki/Silgy-configuration-parameters)
 
