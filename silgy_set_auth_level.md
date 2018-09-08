@@ -2,7 +2,7 @@
 
 ### Description
 
-Set required authorization level for a resource.
+Sets required authorization level for a resource.
 
 *level* can have one of the following values:
 
