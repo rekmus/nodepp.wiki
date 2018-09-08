@@ -2,7 +2,7 @@
 
 ### Description
 
-Compares request method with NULL-terminated *string*.
+Compares request method with *string*.
 
 ### Returns
 
