@@ -1,4 +1,4 @@
-### Initializing
+## Initializing
 
 Name|Description
 ----|----
@@ -8,7 +8,7 @@ Name|Description
 [silgy_set_auth_level](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|Sets required authorization level for a resource
 
 
-### Logging
+## Logging
 
 Name|Description
 ----|----
@@ -19,7 +19,7 @@ Name|Description
 [DBG](https://github.com/silgy/silgy/wiki/DBG)|Write string to log if logLevel > 3
 
 
-### Request
+## Request
 
 Name|Description
 ----|----
@@ -39,7 +39,7 @@ Name|Description
 [URI](https://github.com/silgy/silgy/wiki/URI)|Compares request URI with string
 
 
-### Response
+## Response
 
 Name|Description
 ----|----
@@ -53,7 +53,7 @@ Name|Description
 [RES_STATUS](https://github.com/silgy/silgy/wiki/RES_STATUS)|Sets response status
 
 
-### Asynchronous services
+## Asynchronous services
 
 Name|Description
 ----|----
@@ -63,7 +63,7 @@ Name|Description
 [S](https://github.com/silgy/silgy/wiki/S)|Compares service name with string
 
 
-### Users
+## Users
 
 Name|Description
 ----|----
@@ -82,7 +82,7 @@ Name|Description
 [SET_USER_STR](https://github.com/silgy/silgy/wiki/SET_USER_STR)|Sets user setting
 
 
-### REST
+## REST
 
 Name|Description
 ----|----
@@ -93,7 +93,7 @@ Name|Description
 [REST_HEADER_UNSET](https://github.com/silgy/silgy/wiki/REST_HEADER_UNSET)|Removes REST header
 
 
-### JSON
+## JSON
 
 Name|Description
 ----|----
@@ -130,7 +130,7 @@ Name|Description
 [JSON_TO_STRING_PRETTY](https://github.com/silgy/silgy/wiki/JSON_TO_STRING_PRETTY)|Converts JSON object to pretty string
 
 
-### Useful
+## Useful
 
 Name|Description
 ----|----
