@@ -2,7 +2,7 @@
 
 ### Description
 
-Reads string parameter from `silgy.conf`.
+Reads string parameter from `silgy.conf` and copies it to *dest* as a NULL-terminated string.
 
 ### Return values
 
