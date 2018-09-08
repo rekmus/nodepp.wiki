@@ -2,8 +2,8 @@
 
 Name|Description
 ----|----
-[OUT](https://github.com/silgy/silgy/wiki/OUT)|Sends string to a browser
-[OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN)|Sends binary data to a browser
+[OUT](https://github.com/silgy/silgy/wiki/OUT)|Sends string to browser
+[OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN)|Sends binary data to browser
 [silgy_add_to_static_res](https://github.com/silgy/silgy/wiki/silgy_add_to_static_res)|Adds string to static resources
 [silgy_read_param_int](https://github.com/silgy/silgy/wiki/silgy_read_param_int)|Reads integer parameter from silgy.conf
 [silgy_read_param_str](https://github.com/silgy/silgy/wiki/silgy_read_param_str)|Reads string parameter from silgy.conf
@@ -62,7 +62,7 @@ Name|Description
 [silgy_usr_create_account](https://github.com/silgy/silgy/wiki/silgy_usr_create_account)|Creates user account
 [silgy_usr_email_registered](https://github.com/silgy/silgy/wiki/silgy_usr_email_registered)|Checks whether email is already registered
 [silgy_usr_login](https://github.com/silgy/silgy/wiki/silgy_usr_login)|Logs user in
-[silgy_usr_logout](https://github.com/silgy/silgy/wiki/silgy_usr_logout)|LOgs user out
+[silgy_usr_logout](https://github.com/silgy/silgy/wiki/silgy_usr_logout)|Logs user out
 [silgy_usr_save_account](https://github.com/silgy/silgy/wiki/silgy_usr_save_account)|Updates user details
 [silgy_usr_reset_password](https://github.com/silgy/silgy/wiki/silgy_usr_reset_password)|Resets user password
 [silgy_usr_send_message](https://github.com/silgy/silgy/wiki/silgy_usr_send_message)|Saves message from user
@@ -77,5 +77,5 @@ Name|Description
 
 Name|Description
 ----|----
-[HOST](https://github.com/silgy/silgy/wiki/HOST)|
+[HOST](https://github.com/silgy/silgy/wiki/HOST)|Compares request Host with argument
 [silgy_random](https://github.com/silgy/silgy/wiki/silgy_random)|Generates random string
