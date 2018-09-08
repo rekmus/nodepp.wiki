@@ -1,4 +1,4 @@
-`bool QS(const char *param, QSVAL variable)`
+### `bool QS(const char *param, QSVAL variable)`
 
 ### Description
 
@@ -6,7 +6,7 @@ Searches query string for *param* and if found, URI-decodes it, and copies its v
 
 QSVAL is just a typedef for C-style string, long enough to hold the value, as QS makes the check.  
 
-### Return values
+### Returns
 
 Returns *true* if param is present in URI, otherwise *false*.
 
