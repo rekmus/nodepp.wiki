@@ -12,4 +12,6 @@ Returns *true* if request is from mobile, otherwise *false*.
 ```source.c++
 // serve different CSS, depending on user agent
 OUT("<link rel=\"stylesheet\" type=\"text/css\" href=\"%s.css\">", REQ_MOB?"mob":"dsk");
+if ( REQ_MOB )
+    OUT("<meta name=\"viewport\" content=\"width=device-width\">");
 ```
