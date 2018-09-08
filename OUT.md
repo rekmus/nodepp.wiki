@@ -1,4 +1,4 @@
-## `void OUT(const char *string[, ...])`
+### `void OUT(const char *string[, ...])`
 
 ### Description
 
