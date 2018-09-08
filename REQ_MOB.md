@@ -1,0 +1,15 @@
+### `bool REQ_MOB`
+
+### Description
+
+Answers whether request comes from mobile user agent. Mutually exclusive with [REQ_DSK](https://github.com/silgy/silgy/wiki/REQ_DSK).
+
+### Returns
+
+Returns *true* if request is from mobile, otherwise *false*.
+
+### Example
+```source.c++
+// serve different CSS, depending on user agent
+OUT("<link rel=\"stylesheet\" type=\"text/css\" href=\"%s.css\">", REQ_MOB?"mob":"dsk");
+```
