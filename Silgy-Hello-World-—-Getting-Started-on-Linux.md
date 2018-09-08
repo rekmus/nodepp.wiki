@@ -24,7 +24,7 @@ Without it *sudo* won't see it.
 ```source.sh
 sudo visudo
 ```
-then find the block starting with `Defaults    env_reset` and add a new line like this:
+then find the block starting with `Defaults    env_reset` and add the new line like this:
 ```
 Defaults    env_keep += "SILGYDIR"
 ```
