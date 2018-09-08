@@ -1,4 +1,4 @@
-`bool URI(const char *string)`
+### `bool URI(const char *string)`
 
 ### Description
 
