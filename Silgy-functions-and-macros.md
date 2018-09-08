@@ -7,6 +7,7 @@ Name|Description
 [silgy_read_param_str](https://github.com/silgy/silgy/wiki/silgy_read_param_str)|Reads string parameter from silgy.conf
 [silgy_set_auth_level](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|Sets required authorization level for a resource
 
+
 ### Logging
 
 Name|Description
@@ -16,6 +17,7 @@ Name|Description
 [WAR](https://github.com/silgy/silgy/wiki/WAR)|Write string to log as WARNING if logLevel > 1
 [INF](https://github.com/silgy/silgy/wiki/INF)|Write string to log if logLevel > 2
 [DBG](https://github.com/silgy/silgy/wiki/DBG)|Write string to log if logLevel > 3
+
 
 ### Request
 
@@ -36,6 +38,7 @@ Name|Description
 [REQ_URI](https://github.com/silgy/silgy/wiki/REQ_URI)|Request URI
 [URI](https://github.com/silgy/silgy/wiki/URI)|Compares request URI with string
 
+
 ### Response
 
 Name|Description
@@ -48,6 +51,7 @@ Name|Description
 [RES_LOCATION](https://github.com/silgy/silgy/wiki/RES_LOCATION)|Sets response location and changes its status to 303
 [RES_STATUS](https://github.com/silgy/silgy/wiki/RES_STATUS)|Sets response status
 
+
 ### Asynchronous services
 
 Name|Description
@@ -56,6 +60,7 @@ Name|Description
 [CALL_ASYNC_NR](https://github.com/silgy/silgy/wiki/CALL_ASYNC_NR)|Calls asynchronous service without response
 [CALL_ASYNC_TM](https://github.com/silgy/silgy/wiki/CALL_ASYNC_TM)|Calls asynchronous service with specific timeout
 [S](https://github.com/silgy/silgy/wiki/S)|Compares service name with string
+
 
 ### Users
 
@@ -74,6 +79,55 @@ Name|Description
 [GET_USER_STR](https://github.com/silgy/silgy/wiki/GET_USER_STR)|Gets user setting
 [SET_USER_NUM](https://github.com/silgy/silgy/wiki/SET_USER_NUM)|Sets user setting
 [SET_USER_STR](https://github.com/silgy/silgy/wiki/SET_USER_STR)|Sets user setting
+
+
+### REST
+
+Name|Description
+----|----
+[CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST)|Makes RESTful call using JSON objects
+[CALL_REST_RAW](https://github.com/silgy/silgy/wiki/CALL_REST_RAW)|Makes RESTful call using plain strings
+[REST_HEADERS_RESET](https://github.com/silgy/silgy/wiki/REST_HEADERS_RESET)|Removes all previously set REST headers
+[REST_HEADER_SET](https://github.com/silgy/silgy/wiki/REST_HEADER_SET)|Adds or overwrites REST header
+[REST_HEADER_UNSET](https://github.com/silgy/silgy/wiki/REST_HEADER_UNSET)|Removes REST header
+
+
+### JSON
+
+Name|Description
+----|----
+[JSON_ADD_STR](https://github.com/silgy/silgy/wiki/JSON_ADD_STR)|Adds string to JSON object
+[JSON_ADD_ARRAY_STR](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_STR)|Adds string to JSON array
+[JSON_ADD_INT](https://github.com/silgy/silgy/wiki/JSON_ADD_INT)|Adds integer to JSON object
+[JSON_ADD_ARRAY_INT](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_INT)|Adds integer to JSON array
+[JSON_ADD_FLOAT](https://github.com/silgy/silgy/wiki/JSON_ADD_FLOAT)|Adds float to JSON object
+[JSON_ADD_ARRAY_FLOAT](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_FLOAT)|Adds float to JSON array
+[JSON_ADD_BOOL](https://github.com/silgy/silgy/wiki/JSON_ADD_BOOL)|Adds bool to JSON object
+[JSON_ADD_ARRAY_BOOL](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_BOOL)|Adds bool to JSON array
+[JSON_ADD_RECORD](https://github.com/silgy/silgy/wiki/JSON_ADD_RECORD)|Adds JSON record to JSON object
+[JSON_ADD_ARRAY_RECORD](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_RECORD)|Adds JSON record to JSON array
+[JSON_ADD_ARRAY](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY)|Adds JSON array to JSON object
+[JSON_ADD_ARRAY_ARRAY](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_ARRAY)|Adds JSON array to JSON array
+[JSON_COUNT](https://github.com/silgy/silgy/wiki/JSON_COUNT)|Returns number of elements in JSON object
+[JSON_FROM_STRING](https://github.com/silgy/silgy/wiki/JSON_FROM_STRING)|Converts string to JSON object
+[JSON_GET_STR](https://github.com/silgy/silgy/wiki/JSON_GET_STR)|Gets string from JSON object
+[JSON_GET_ARRAY_STR](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_STR)|Gets string from JSON array
+[JSON_GET_INT](https://github.com/silgy/silgy/wiki/JSON_GET_INT)|Gets integer from JSON object
+[JSON_GET_ARRAY_INT](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_INT)|Gets integer from JSON array
+[JSON_GET_FLOAT](https://github.com/silgy/silgy/wiki/JSON_GET_FLOAT)|Gets float from JSON object
+[JSON_GET_ARRAY_FLOAT](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_FLOAT)|Gets float from JSON array
+[JSON_GET_BOOL](https://github.com/silgy/silgy/wiki/JSON_GET_BOOL)|Gets bool from JSON object
+[JSON_GET_ARRAY_BOOL](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_BOOL)|Gets bool from JSON array
+[JSON_GET_RECORD](https://github.com/silgy/silgy/wiki/JSON_GET_RECORD)|Gets JSON record from JSON object
+[JSON_GET_ARRAY_RECORD](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_RECORD)|Gets JSON record from JSON array
+[JSON_GET_ARRAY](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY)|Gets JSON array from JSON object
+[JSON_GET_ARRAY_ARRAY](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_ARRAY)|Gets JSON array from JSON array
+[JSON_LOG_DBG](https://github.com/silgy/silgy/wiki/JSON_LOG_DBG)|Logs JSON object content on DBG level
+[JSON_LOG_INF](https://github.com/silgy/silgy/wiki/JSON_LOG_INF)|Logs JSON object content on INF level
+[JSON_RESET](https://github.com/silgy/silgy/wiki/JSON_RESET)|Removes all elements from JSON object
+[JSON_TO_STRING](https://github.com/silgy/silgy/wiki/JSON_TO_STRING)|Converts JSON object to string
+[JSON_TO_STRING_PRETTY](https://github.com/silgy/silgy/wiki/JSON_TO_STRING_PRETTY)|Converts JSON object to pretty string
+
 
 ### Useful
 
