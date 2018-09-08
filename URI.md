@@ -2,7 +2,7 @@
 
 ### Description
 
-Compares request URI with *string*.
+Compares request URI with *string*. Excludes leading `/`.
 
 ### Return values
 
