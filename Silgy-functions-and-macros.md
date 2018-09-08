@@ -1,10 +1,81 @@
+### Core
+
 Name|Description
 ----|----
-[OUT()](https://github.com/silgy/silgy/wiki/OUT())|Sends string to a browser
-[OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN())|Sends binary data to a browser
-[QS()](https://github.com/silgy/silgy/wiki/QS())|Retrieves param's value from URI
-[REQ()](https://github.com/silgy/silgy/wiki/REQ())|Compares the first part of request URI with argument
-[REQ_METHOD()](https://github.com/silgy/silgy/wiki/REQ_METHOD())|Compares request method with string
-[silgy_random()](https://github.com/silgy/silgy/wiki/silgy_random())|Generates random string
-[silgy_read_param()](https://github.com/silgy/silgy/wiki/silgy_read_param())|Reads parameter from silgy.conf
-[URI()](https://github.com/silgy/silgy/wiki/URI())|Compares request URI with string
+[OUT](https://github.com/silgy/silgy/wiki/OUT)|Sends string to a browser
+[OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN)|Sends binary data to a browser
+[silgy_add_to_static_res](https://github.com/silgy/silgy/wiki/silgy_add_to_static_res)|Adds string to static resources
+[silgy_read_param_int](https://github.com/silgy/silgy/wiki/silgy_read_param_int)|Reads integer parameter from silgy.conf
+[silgy_read_param_str](https://github.com/silgy/silgy/wiki/silgy_read_param_str)|Reads string parameter from silgy.conf
+[silgy_set_auth_level](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|Sets required authorization level for a resource
+
+### Logging
+
+Name|Description
+----|----
+[ALWAYS](https://github.com/silgy/silgy/wiki/ALWAYS)|Write string to log if logLevel > 0
+[ERR](https://github.com/silgy/silgy/wiki/ERR)|Write string to log as ERROR if logLevel > 0
+[WAR](https://github.com/silgy/silgy/wiki/WAR)|Write string to log as WARNING if logLevel > 1
+[INF](https://github.com/silgy/silgy/wiki/INF)|Write string to log if logLevel > 2
+[DBG](https://github.com/silgy/silgy/wiki/DBG)|Write string to log if logLevel > 3
+
+### Request
+
+Name|Description
+----|----
+[QS](https://github.com/silgy/silgy/wiki/QS)|Retrieves param's value from URI
+[REQ](https://github.com/silgy/silgy/wiki/REQ)|Compares the first part of request URI with argument
+[REQ_METHOD](https://github.com/silgy/silgy/wiki/REQ_METHOD)|Compares request method with string
+[REQ_BOT](https://github.com/silgy/silgy/wiki/REQ_BOT)|Answers whether request is from a bot
+[REQ_DELETE](https://github.com/silgy/silgy/wiki/REQ_DELETE)|Answers whether request method is DELETE
+[REQ_DSK](https://github.com/silgy/silgy/wiki/REQ_DSK)|Answers whether request is from desktop device
+[REQ_GET](https://github.com/silgy/silgy/wiki/REQ_GET)|Answers whether request method is GET
+[REQ_LANG](https://github.com/silgy/silgy/wiki/REQ_LANG)|User agent primary language
+[REQ_MOB](https://github.com/silgy/silgy/wiki/REQ_MOB)|Answers whether request is from mobile device
+[REQ_POST](https://github.com/silgy/silgy/wiki/REQ_POST)|Answers whether request method is POST
+[REQ_PUT](https://github.com/silgy/silgy/wiki/REQ_PUT)|Answers whether request method is PUT
+[REQ_URI](https://github.com/silgy/silgy/wiki/REQ_URI)|Request URI
+[URI](https://github.com/silgy/silgy/wiki/URI)|Compares request URI with string
+
+### Response
+
+Name|Description
+----|----
+[RES_CONTENT_DISPOSITION](https://github.com/silgy/silgy/wiki/RES_CONTENT_DISPOSITION)|Adds Content-Disposition to response header
+[RES_CONTENT_TYPE](https://github.com/silgy/silgy/wiki/RES_CONTENT_TYPE)|Sets response content type
+[RES_DONT_CACHE](https://github.com/silgy/silgy/wiki/RES_DONT_CACHE)|Prevents response from being cached by browser
+[RES_LOCATION](https://github.com/silgy/silgy/wiki/RES_LOCATION)|Sets response location and changes its status to 303
+[RES_STATUS](https://github.com/silgy/silgy/wiki/RES_STATUS)|Sets response status
+
+### Asynchronous calls
+
+Name|Description
+----|----
+[CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC)|Calls asynchronous service
+[CALL_ASYNC_NR](https://github.com/silgy/silgy/wiki/CALL_ASYNC_NR)|Calls asynchronous service without response
+[CALL_ASYNC_TM](https://github.com/silgy/silgy/wiki/CALL_ASYNC_TM)|Calls asynchronous service with specific timeout
+
+### Users
+
+Name|Description
+----|----
+[silgy_usr_create_account](https://github.com/silgy/silgy/wiki/silgy_usr_create_account)|Creates user account
+[silgy_usr_email_registered](https://github.com/silgy/silgy/wiki/silgy_usr_email_registered)|Checks whether email is already registered
+[silgy_usr_login](https://github.com/silgy/silgy/wiki/silgy_usr_login)|Logs user in
+[silgy_usr_logout](https://github.com/silgy/silgy/wiki/silgy_usr_logout)|LOgs user out
+[silgy_usr_save_account](https://github.com/silgy/silgy/wiki/silgy_usr_save_account)|Updates user details
+[silgy_usr_reset_password](https://github.com/silgy/silgy/wiki/silgy_usr_reset_password)|Resets user password
+[silgy_usr_send_message](https://github.com/silgy/silgy/wiki/silgy_usr_send_message)|Saves message from user
+[silgy_usr_send_passwd_reset_email](https://github.com/silgy/silgy/wiki/silgy_usr_send_passwd_reset_email)|Sends password reset link
+[silgy_usr_verify_passwd_reset_key](https://github.com/silgy/silgy/wiki/silgy_usr_verify_passwd_reset_key)|Verifies password reset key
+[GET_USER_NUM](https://github.com/silgy/silgy/wiki/GET_USER_NUM)|Gets user setting
+[GET_USER_STR](https://github.com/silgy/silgy/wiki/GET_USER_STR)|Gets user setting
+[SET_USER_NUM](https://github.com/silgy/silgy/wiki/SET_USER_NUM)|Sets user setting
+[SET_USER_STR](https://github.com/silgy/silgy/wiki/SET_USER_STR)|Sets user setting
+
+### Useful
+
+Name|Description
+----|----
+[HOST](https://github.com/silgy/silgy/wiki/HOST)|
+[silgy_random](https://github.com/silgy/silgy/wiki/silgy_random)|Generates random string
