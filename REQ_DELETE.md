@@ -10,6 +10,17 @@ Returns *true* if request method is `DELETE`, otherwise *false*.
 
 ### Example
 ```source.c++
-if ( REQ_DELETE && URI("api/v1/customer") )
-    process_delete(ci);
+if ( URI("api/v1/customer") )
+{
+    if ( REQ_GET )
+        customer_get(ci);
+    else if ( REQ_POST )
+        customer_add(ci);
+    else if ( REQ_PUT )
+        customer_update(ci);
+    else if ( REQ_DELETE )
+        customer_delete(ci);
+    else  /* method not allowed */
+        RES_STATUS(405);
+}
 ```
