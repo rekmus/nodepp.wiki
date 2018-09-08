@@ -1,4 +1,4 @@
-`bool REQ(const char *string)`
+### `bool REQ(const char *string)`
 
 ### Description
 
@@ -10,7 +10,7 @@ URI|Catched by
 `/customers/123`|REQ("customers")
 `/about.html`|REQ("about.html")
 
-### Return values
+### Returns
 
 Returns *true* if first part of request URI matches *string*, otherwise *false*.
 
