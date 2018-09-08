@@ -1,10 +1,10 @@
-`bool silgy_read_param_int(const char *param, int *dest)`
+### `bool silgy_read_param_int(const char *param, int *dest)`
 
 ### Description
 
 Reads integer parameter from `silgy.conf`.
 
-### Return values
+### Returns
 
 Returns *true* if parameter has been found in a config file, otherwise *false*.
 
