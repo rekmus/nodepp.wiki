@@ -15,4 +15,4 @@ CALL_ASYNC_NR("setCounter", counter);
 
 ### Notes
 
-Requires [ASYNC compilation switch](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#async).
+Requires [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#async) compilation switch.
