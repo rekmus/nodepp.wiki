@@ -12,3 +12,7 @@ None. The result will be available as *err_code* in [app_async_done()](https://g
 ```source.c++
 CALL_ASYNC("getCustomer", cust_id);
 ```
+
+### Notes
+
+Requires [ASYNC compilation switch](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#async).
