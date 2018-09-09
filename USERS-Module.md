@@ -75,29 +75,29 @@ create table users_messages (
 );
 ```
 ## Compilation script
-Then of course, both DBMYSQL and USERS compilation switches must be present. Also, you need to add silgy_usr.c to compilation, and MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
+Then of course, both DBMYSQL and USERS compilation switches must be present. Also, you need to add [silgy_usr.c](https://github.com/silgy/silgy/blob/master/src/silgy_usr.c) to compilation, and MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
 ```sh
 #!/bin/sh
 
 g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c \
 -D DBMYSQL -D USERS \
--o ../bin/silgy_app \
--L/usr/lib64/mysql -lmysqlclient
+-L/usr/lib64/mysql -lmysqlclient \
+-o ../bin/silgy_app
 ```
 ## Sample code
 You can download [Toy Facebook project](https://github.com/silgy/tfb) as a template for typical web application with users.
 
 ## Logged in user sessions in Silgy
-Successful libusr_do_login() call does the following:
+Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_login) call does the following:
 * Sets the **uses** array record values (accessible via US macro),
 * Adds record to users_logins table,
 * Adds **ls** cookie to the response,
 * Updates users.visits and users.last_login.
 ### Keep Me Logged In
-Adding *keep=on* to the login request will set **ls** cookie expiration to date to +30 days. Therefore — until you call libusr_log_out() — every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as "logged in". Note that libusr_log_out() removes all records that belong to the user so it will log them out from every device.
+Adding *keep=on* to the login request will set **ls** cookie expiration to date to +30 days. Therefore — until you call [silgy_usr_logout()](https://github.com/silgy/silgy/wiki/silgy_usr_logout) — every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as "logged in". Note that silgy_usr_logout() removes all records that belong to the user so it will log them out from every device.
 ### Otherwise
 Without *keep=on* cookie does not have expiration time, so by default it will expire by the end of the current browser session.
 ### Caching
 Logged in sessions are cached for 30 minutes after last activity. Within this range there is no need to query users_logins table.
 ### Unsuccessful logins
-Unsuccessful login count and time is stored in users.ula_cnt and users.ula_time. User can try 3 times without negative consequences. Then, to prevent brute-force attacks, the fourth attempt requires waiting for 1 minute, fifth — for 10 minutes, sixth — for 1 hour.
+Unsuccessful login count and time is stored in `users.ula_cnt` and `users.ula_time`. User can try 3 times without negative consequences. Then, to prevent brute-force attacks, the fourth attempt requires waiting for 1 minute, fifth — for 10 minutes, sixth — for 1 hour.
