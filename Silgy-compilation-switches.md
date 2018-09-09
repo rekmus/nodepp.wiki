@@ -52,13 +52,14 @@ sudo yum install openssl-devel
 3. Add -D HTTPS and OpenSSL libraries to [m](https://github.com/silgy/silgy/blob/master/src/m), so it would look like this:
 ```
 g++ silgy_app.cpp silgy_eng.c silgy_lib.c \
+-s -O3 \
 -D HTTPS \
--o $SILGYDIR/bin/silgy_app \
--lssl -lcrypto
+-lssl -lcrypto \
+-o ../bin/silgy_app
 ```
 
 ### ICONV
-Enable silgy_convert(). On Windows, you also need to add iconv library to [m.bat](https://github.com/silgy/silgy/blob/master/src/m.bat):
+Enable [silgy_convert()](https://github.com/silgy/silgy/wiki/silgy_convert). On Windows, you also need to add iconv library to [m.bat](https://github.com/silgy/silgy/blob/master/src/m.bat):
 ```
 g++ silgy_app.cpp silgy_eng.c silgy_lib.c ^
 -s -O3 ^
@@ -89,7 +90,7 @@ Memory: 13 216 kB (12.91 MB / 0.01 GB)
 By default Silgy introduces itself in HTTP headers, with `Server: Silgy`. Use this flag to disable this.
 
 ### OUTCHECKREALLOC, OUTCHECK, OUTFAST
-Sets the [OUT](https://github.com/silgy/silgy#void-outconst-char-string-) and [OUT_BIN](https://github.com/silgy/silgy#void-out_binconst-char-data-long-len) mode. Initially, all the output buffers are of OUT_BUFSIZE size (currently 256 kB) and they may or may not be resized if necessary.
+Sets the [OUT](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Initially, all the output buffers are of OUT_BUFSIZE size (currently 256 kB) and they may or may not be resized if necessary.
 
 macro|notes
 -----|-----
@@ -98,7 +99,7 @@ OUTCHECK|Every write checks available space, stop writing when exhausted
 OUTFAST|No check, therefore fastest
 
 ### QS_DEF_HTML_ESCAPE, QS_DEF_SQL_ESCAPE, QS_DEF_DONT_ESCAPE
-Sets the [QS](https://github.com/silgy/silgy#bool-qsconst-char-param-qsval-variable) mode.
+Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode.
 
 macro|notes
 -----|-----
