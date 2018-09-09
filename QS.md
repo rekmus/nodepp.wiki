@@ -8,7 +8,7 @@ QSVAL is just a typedef for C-style string, long enough to hold the value, as QS
 
 ### Returns
 
-Returns *true* if param is present in URI, otherwise *false*.
+Returns *true* if param is present in query string, otherwise *false*.
 
 ### Example
 ```source.c++
