@@ -1,4 +1,4 @@
-### `void silgy_add_to_static_res(const char *name, char *src)`
+### `void silgy_add_to_static_res(const char *name, const char *src)`
 
 ### Description
 
