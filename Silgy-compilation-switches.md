@@ -10,7 +10,7 @@ g++ silgy_app.cpp silgy_eng.c silgy_lib.c \
 ### ASYNC
 Enable asynchronous module.
 
-Asynchronous module provides communication between main [silgy_app](https://github.com/silgy/silgy/blob/master/src/silgy_app.cpp) process and [silgy_services](https://github.com/silgy/silgy/blob/master/src/silgy_services.cpp) process or processes.
+Asynchronous module provides communication between main [silgy_app](https://github.com/silgy/silgy/blob/master/src/silgy_app.cpp) process and [silgy_services](https://github.com/silgy/silgy/blob/master/src/silgy_services.cpp) process(es).
 
 If defined, the server opens two queues at the start: one for requests, one for responses. Then the app can use [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros to call the services defined in [silgy_services.cpp](https://github.com/silgy/silgy/blob/master/src/silgy_services.cpp), and [app_async_done()](https://github.com/silgy/silgy#void-app_async_doneint-ci-const-char-service-const-char-data-int-err_code) will be called when the response arrives.
 
