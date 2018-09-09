@@ -1,0 +1,14 @@
+### `void CALL_ASYNC(const char *service, const char *data)`
+
+### Description
+
+Calls *service* with default timeout (ASYNC_DEF_TIMEOUT, currently 30 seconds). When the response arrives or timeout passes, [app_async_done()](https://github.com/silgy/silgy#void-app_async_doneint-ci-const-char-service-const-char-data-int-err_code) will be called with the same *service*.
+
+### Returns
+
+None. The result will be available as *err_code* in [app_async_done()](https://github.com/silgy/silgy#void-app_async_doneint-ci-const-char-service-const-char-data-int-err_code).
+
+### Example
+```source.c++
+CALL_ASYNC("getCustomer", cust_id);
+```
