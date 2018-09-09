@@ -12,3 +12,7 @@ None
 ```source.c++
 CALL_ASYNC_NR("setCounter", counter);
 ```
+
+### Notes
+
+Requires [ASYNC compilation switch](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#async).
