@@ -2,7 +2,7 @@
 
 ### Description
 
-Compares service name with *string*.
+For use in [app_async_done()](https://github.com/silgy/silgy#void-app_async_doneint-ci-const-char-service-const-char-data-int-err_code). Compares service name with *string*.
 
 ### Returns
 
