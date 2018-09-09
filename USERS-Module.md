@@ -79,7 +79,10 @@ Then of course, both DBMYSQL and USERS compilation switches must be present. Als
 ```sh
 #!/bin/sh
 
+echo Making silgy_app...
+
 g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c \
+-s -O3 \
 -D DBMYSQL -D USERS \
 -L/usr/lib64/mysql -lmysqlclient \
 -o ../bin/silgy_app
