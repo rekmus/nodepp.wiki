@@ -10,8 +10,9 @@ None
 
 ### Example
 ```source.c++
-#define COLOR_RED "#b40508"  // carefully crafted 'red' we want to use across the entire app
-                             // as well as many times in CSS
+#define COLOR_RED "#b40508"  // carefully crafted 'red' we want to use across
+                             // the entire app, as well as many times in CSS
+
 // ...
 
 void create_css()  // called from app_init()
@@ -28,6 +29,7 @@ void create_css()  // called from app_init()
     // .no_border style used in .....
     sprintf(dsk, " %s .no_border {color:%s; border:0;}", dsk, COLOR_RED);
     sprintf(mob, " %s .no_border {color:%s; border:0;}", mob, COLOR_RED);
+
     // ...
 
     silgy_minify(dsk_min, dsk);
