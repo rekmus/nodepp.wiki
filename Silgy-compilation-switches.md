@@ -117,10 +117,10 @@ Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provide
 ### USERSBYEMAIL
 [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switch is required.
 
-Use email to authenticate users.
+Use email to authenticate users. Mutually exclusive with [USERSBYLOGIN](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#usersbylogin).
 
 ### USERSBYLOGIN
 [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switch is required.
 
-Use login to authenticate users.
+Use login to authenticate users. Mutually exclusive with [USERSBYEMAIL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#usersbyemail).
 
