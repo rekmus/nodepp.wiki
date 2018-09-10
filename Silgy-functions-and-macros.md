@@ -71,8 +71,8 @@ Name|Description
 [silgy_usr_email_registered](https://github.com/silgy/silgy/wiki/silgy_usr_email_registered)|Checks whether email is already registered
 [silgy_usr_login](https://github.com/silgy/silgy/wiki/silgy_usr_login)|Logs user in
 [silgy_usr_logout](https://github.com/silgy/silgy/wiki/silgy_usr_logout)|Logs user out
-[silgy_usr_save_account](https://github.com/silgy/silgy/wiki/silgy_usr_save_account)|Updates user details
 [silgy_usr_reset_password](https://github.com/silgy/silgy/wiki/silgy_usr_reset_password)|Resets user password
+[silgy_usr_save_account](https://github.com/silgy/silgy/wiki/silgy_usr_save_account)|Updates user details
 [silgy_usr_send_message](https://github.com/silgy/silgy/wiki/silgy_usr_send_message)|Saves message from user
 [silgy_usr_send_passwd_reset_email](https://github.com/silgy/silgy/wiki/silgy_usr_send_passwd_reset_email)|Sends password reset link
 [silgy_usr_verify_passwd_reset_key](https://github.com/silgy/silgy/wiki/silgy_usr_verify_passwd_reset_key)|Verifies password reset key
