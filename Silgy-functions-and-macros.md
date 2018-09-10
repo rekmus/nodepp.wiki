@@ -135,6 +135,7 @@ Name|Description
 Name|Description
 ----|----
 [silgy_convert](https://github.com/silgy/silgy/wiki/silgy_convert)|Converts string from one CP to another
+[silgy_filter_strict](https://github.com/silgy/silgy/wiki/silgy_filter_strict)|Convert string to be suitable for a file name
 [silgy_html_esc](https://github.com/silgy/silgy/wiki/silgy_html_esc)|HTML-escapes string
 [silgy_html_unesc](https://github.com/silgy/silgy/wiki/silgy_html_unesc)|HTML-unescapes string
 [silgy_minify](https://github.com/silgy/silgy/wiki/silgy_minify)|Minifies CSS or JS
