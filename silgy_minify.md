@@ -2,7 +2,7 @@
 
 ### Description
 
-Minifies *string* as CSS or JS.
+Minifies *string* as CSS or JS. Maximum length is 4 MB.
 
 ### Returns
 
