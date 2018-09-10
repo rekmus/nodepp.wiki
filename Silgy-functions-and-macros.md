@@ -76,10 +76,10 @@ Name|Description
 [silgy_usr_send_message](https://github.com/silgy/silgy/wiki/silgy_usr_send_message)|Saves message from user
 [silgy_usr_send_passwd_reset_email](https://github.com/silgy/silgy/wiki/silgy_usr_send_passwd_reset_email)|Sends password reset link
 [silgy_usr_verify_passwd_reset_key](https://github.com/silgy/silgy/wiki/silgy_usr_verify_passwd_reset_key)|Verifies password reset key
-[GET_USER_NUM](https://github.com/silgy/silgy/wiki/GET_USER_NUM)|Gets user setting
-[GET_USER_STR](https://github.com/silgy/silgy/wiki/GET_USER_STR)|Gets user setting
-[SET_USER_NUM](https://github.com/silgy/silgy/wiki/SET_USER_NUM)|Sets user setting
-[SET_USER_STR](https://github.com/silgy/silgy/wiki/SET_USER_STR)|Sets user setting
+[GET_USER_INT](https://github.com/silgy/silgy/wiki/GET_USER_NUM)|Gets user setting (integer)
+[GET_USER_STR](https://github.com/silgy/silgy/wiki/GET_USER_STR)|Gets user setting (string)
+[SET_USER_INT](https://github.com/silgy/silgy/wiki/SET_USER_NUM)|Sets user setting (integer)
+[SET_USER_STR](https://github.com/silgy/silgy/wiki/SET_USER_STR)|Sets user setting (string)
 
 
 ## REST
