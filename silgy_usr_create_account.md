@@ -4,6 +4,27 @@
 
 Creates user account. *ci* is the *connection index* passed by the engine to `app_process_req`.
 
+Request must contain following parameters:
+
+If no USERSBY... compilation switch is present or [USERSBYLOGIN](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#usersbylogin) is present:
+
+* login (mandatory)
+* email (optionally)
+
+If [USERSBYEMAIL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#usersbyemail) compilation switch is present:
+
+* email (mandatory)
+
+and also mandatory:
+
+* passwd
+* rpasswd
+
+and optionally:
+
+* name
+* about
+
 ### Returns
 
 Returns OK or one of the error codes:
