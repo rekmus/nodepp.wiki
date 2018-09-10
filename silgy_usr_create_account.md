@@ -24,6 +24,7 @@ and optionally:
 
 * name
 * about
+* message
 
 ### Returns
 
@@ -37,6 +38,7 @@ Returns OK or one of the error codes:
 * ERR_EMAIL_FORMAT_OR_EMPTY
 * ERR_PASSWORD_TOO_SHORT
 * ERR_PASSWORD_DIFFERENT
+* ERR_ROBOT
 * ERR_INT_SERVER_ERROR
 
 ### Example
