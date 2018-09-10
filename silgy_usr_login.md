@@ -16,6 +16,10 @@ If [USERSBYEMAIL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches
 * email
 * passwd
 
+and optionally:
+
+* keep
+
 ### Returns
 
 Returns OK or one of the error codes:
