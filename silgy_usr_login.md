@@ -25,9 +25,9 @@ and optionally:
 Returns OK or one of the error codes:
 
 * ERR_INVALID_REQUEST
-* ERR_INT_SERVER_ERROR
 * ERR_INVALID_LOGIN
 * ERR_SERVER_TOOBUSY
+* ERR_INT_SERVER_ERROR
 
 ### Example
 
