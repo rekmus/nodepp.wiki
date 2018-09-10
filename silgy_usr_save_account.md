@@ -23,7 +23,6 @@ and optionally:
 Returns OK or one of the error codes:
 
 * ERR_INVALID_REQUEST
-* ERR_USERNAME_TAKEN
 * ERR_EMAIL_EMPTY
 * ERR_EMAIL_FORMAT
 * ERR_EMAIL_FORMAT_OR_EMPTY
