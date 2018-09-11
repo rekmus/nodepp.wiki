@@ -6,12 +6,12 @@ Reads string parameter from `silgy.conf` and copies it to *dest* as a NULL-termi
 
 ### Returns
 
-Returns *true* if parameter has been found in a config file, otherwise *false*.
+Returns *true* if parameter has been found in the config file, otherwise *false*.
 
 ### Example
 ```source.c++
 static char M_someSetting[256]=SOME_SETTING_DEFAULT_VALUE;
 
-    // in app_init()
-    silgy_read_param("someSetting", M_someSetting);
+// in app_init()
+silgy_read_param("someSetting", M_someSetting);
 ```
