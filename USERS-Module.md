@@ -74,6 +74,36 @@ create table users_messages (
     primary key (user_id, msg_id)
 );
 ```
+
+### How to create a database in MySQL
+
+Let's suppose we want to create a database for [Toy Facebook](https://github.com/silgy/tfb).
+
+1. You need to have the path to MySQL bin added to your environment. In the command line you need to be able to invoke `mysql` command.
+2. Log in to mysql command line tool:
+```
+mysql -u root --password=mysqlrootpassword
+```
+3. Create user:
+```
+create user 'tfb'@'localhost' identified by 'tfb';
+grant all privileges on * . * to 'tfb'@'localhost';
+quit
+```
+4. Go to mysql again, as tfb user:
+```
+mysql -u tfb --password=tfb
+```
+5. Create database:
+```
+create database tfb;
+quit
+```
+6. Create tables. Save the SQL script from above to users_tables.sql file, and:
+```
+mysql -u tfb --password=tfb tfb < users_tables.sql
+```
+
 ## Compilation script
 Then of course, both DBMYSQL and USERS compilation switches must be present. Also, you need to add [silgy_usr.c](https://github.com/silgy/silgy/blob/master/src/silgy_usr.c) to compilation, and MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
 ```sh
@@ -87,6 +117,7 @@ g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c \
 -L/usr/lib64/mysql -lmysqlclient \
 -o ../bin/silgy_app
 ```
+
 ## Sample code
 You can download [Toy Facebook project](https://github.com/silgy/tfb) as a template for typical web application with users.
 
