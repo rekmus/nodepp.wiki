@@ -1,4 +1,7 @@
 ## Database
+
+### SQL script
+
 In order to use USERS module, you need to have a MySQL database and the following tables in it:
 
 ```sql
@@ -85,7 +88,7 @@ Let's suppose we want to create a database for [Toy Facebook](https://github.com
 mysql -u root --password=mysqlrootpassword
 ```
 3. Create user:
-```
+```sql
 create user 'tfb'@'localhost' identified by 'tfb';
 grant all privileges on * . * to 'tfb'@'localhost';
 quit
@@ -95,7 +98,7 @@ quit
 mysql -u tfb --password=tfb
 ```
 5. Create database:
-```
+```sql
 create database tfb;
 quit
 ```
