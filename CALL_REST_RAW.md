@@ -8,7 +8,7 @@ For more information see [RESTful calls from Silgy](https://github.com/silgy/sil
 
 ### Returns
 
-*true* if the full response content was read successfully, otherwise *false*. *req* will contain a NULL-terminated string with response body.
+*true* if the full response content was read successfully, otherwise *false*. *res* will contain a NULL-terminated string with response body.
 
 ### Example
 ```source.c++
