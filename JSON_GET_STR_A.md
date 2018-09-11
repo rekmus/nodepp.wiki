@@ -2,7 +2,7 @@
 
 ### Description
 
-Retrieves string value from JSON array.
+Retrieves string value from JSON array. If element is of different type (i.e. integer) then string representation will be returned.
 
 ### Returns
 
