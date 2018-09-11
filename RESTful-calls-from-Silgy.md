@@ -12,7 +12,7 @@ JSON json_res={0};
 
 JSON_ADD_STR(json_req, "accountNo", "987654321");
 
-if ( CALL_REST(json_req, json_res, "GET", "example.com:8888/api/v1.0/accounts/getAccount") )
+if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/getAccount") )
 {
     OUT("<p>Got response</p>");
     // show received record
