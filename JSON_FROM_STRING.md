@@ -10,8 +10,10 @@ If there was a syntax error it returns *false*, otherwise *true*.
 
 ### Example
 ```source.c++
-JSON json={0};
 char str[]="{"name":"John Smith","age":35,"married":true}";
+
+JSON json={0};
+
 if ( JSON_FROM_STRING(json, str) )
     OUT("str is in JSON");
 else
