@@ -2,7 +2,7 @@
 
 ### Description
 
-Removes all elements from JSON object.
+Removes all the elements from JSON object.
 
 ### Returns
 
