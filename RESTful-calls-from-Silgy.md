@@ -15,11 +15,13 @@ JSON_ADD_STR(json_req, "accountNo", "987654321");
 if ( CALL_REST(json_req, json_res, "GET", "example.com:8888/api/v1.0/accounts/getAccount") )
 {
     OUT("<p>Got response</p>");
+    // show received record
     OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
-    JSON owner={0};
-    JSON_GET_RECORD(json_res, "owner", owner);
-    OUT("<p>Owner's title: %s</p>", JSON_GET_STR(owner, "title"));
-    OUT("<p>Owner's name: %s</p>", JSON_GET_STR(owner, "name"));
+    // parse the record and show some fields
+    JSON j_owner={0};
+    JSON_GET_RECORD(json_res, "owner", j_owner);
+    OUT("<p>Owner's title: %s</p>", JSON_GET_STR(j_owner, "title"));
+    OUT("<p>Owner's name: %s</p>", JSON_GET_STR(j_owner, "name"));
 }
 else
 {
