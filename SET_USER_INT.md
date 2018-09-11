@@ -2,7 +2,7 @@
 
 ### Description
 
-Saves user (long) integer setting in `users_settings` table.
+Saves user (long) integer setting in `users_settings` table. If the setting already exists, it's overwritten.
 
 ### Returns
 
