@@ -28,13 +28,13 @@ else
 ```
 
 ## Note
-CALL_REST and most of JSON_\* macros have two versions:
+[CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST) and most of JSON_\* macros have two versions:
 
 * By default they add ampersand to JSON arguments to make coding easier — the code may then look like in the above example.
 * If [JSON_NO_AUTO_AMPERSANDS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#json_no_auto_ampersands) compilation option is set, ampersands are not added, which may be preferred for seasoned C coders and/or there is frequent JSON arguments passing to functions.
 
 ## Limits
-1. CALL_REST may block for up to *RESTTimeout* (in milliseconds). If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 1000 ms. I tested calls to the other side of the world via my mobile data connection from the train running through the woods in Poland and this timeout worked just fine. Depending on your infrastructure you may want to tweak this parameter. For example, tested between servers within the same AWS region and with Silgy server on the other side, first connection took about 2 ms, then subsequent CALL_REST calls were about 1.5 ms each. However, when dealing with any external resources beyond your control, you may want to move such calls to the async service processes.
+1. [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST) may block for up to *RESTTimeout* (in milliseconds). If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 1000 ms. I tested calls to the other side of the world via my mobile data connection from the train running through the woods in Poland and this timeout worked just fine. Depending on your infrastructure you may want to tweak this parameter. For example, tested between servers within the same AWS region and with Silgy server on the other side, first connection took about 2 ms, then subsequent CALL_REST calls were about 1.5 ms each. However, when dealing with any external resources beyond your control, you may want to move such calls to the [async services](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#async).
 
 2. Maximum JSON string length is JSON_BUFSIZE-1, which is currently 32 kB.
 
