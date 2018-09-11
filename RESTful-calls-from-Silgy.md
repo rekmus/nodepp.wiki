@@ -28,7 +28,7 @@ else
 ```
 
 ## Note
-[CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST) and most of JSON_\* macros have two versions:
+[CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST) and most of the [JSON_\*](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros have two versions:
 
 * By default they add ampersand to JSON arguments to make coding easier — the code may then look like in the above example.
 * If [JSON_NO_AUTO_AMPERSANDS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#json_no_auto_ampersands) compilation option is set, ampersands are not added, which may be preferred for seasoned C coders and/or there is frequent JSON arguments passing to functions.
