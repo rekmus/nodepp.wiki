@@ -2,7 +2,7 @@
 
 ### Description
 
-Adds or overwrites a header.
+Adds or overwrites a header used by [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST).
 
 ### Returns
 
