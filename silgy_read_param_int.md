@@ -6,7 +6,7 @@ Reads integer parameter from `silgy.conf`.
 
 ### Returns
 
-Returns *true* if parameter has been found in a config file, otherwise *false*.
+Returns *true* if parameter has been found in the config file, otherwise *false*.
 
 ### Example
 ```source.c++
