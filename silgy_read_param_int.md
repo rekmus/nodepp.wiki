@@ -12,6 +12,6 @@ Returns *true* if parameter has been found in a config file, otherwise *false*.
 ```source.c++
 static int M_someSetting=SOME_SETTING_DEFAULT_VALUE;
 
-    // in app_init()
-    silgy_read_param("someSetting", &M_someSetting);
+// in app_init()
+silgy_read_param("someSetting", &M_someSetting);
 ```
