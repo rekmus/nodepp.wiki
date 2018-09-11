@@ -2,7 +2,7 @@
 
 ### Description
 
-Gets string value from JSON object.
+Retrieves string value from JSON object.
 
 ### Returns
 
