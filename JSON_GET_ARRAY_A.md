@@ -2,7 +2,7 @@
 
 ### Description
 
-Retrieves JSON record from JSON array *json* to *json_sub*.
+Retrieves JSON array from JSON array *json* to *json_sub*.
 
 ### Returns
 
