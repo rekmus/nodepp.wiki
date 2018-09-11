@@ -7,7 +7,7 @@ Calls RESTful service. *req* and *res* are [JSON](https://github.com/silgy/silgy
 CALL_REST and most of JSON_* macros have two versions:
 
 By default they add ampersand to JSON arguments to make coding easier — the code then looks like in the example below.
-If JSON_NO_AUTO_AMPERSANDS compilation option is set, ampersands are not added, which may be preferred for seasoned C coders and/or there is frequent JSON arguments passing to functions.
+If [JSON_NO_AUTO_AMPERSANDS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#json_no_auto_ampersands) compilation option is set, ampersands are not added, which may be preferred for seasoned C coders and/or there is frequent JSON arguments passing to functions.
 
 For more information see [RESTful calls from Silgy](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy).
 
