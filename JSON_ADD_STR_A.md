@@ -67,7 +67,7 @@ Result:
         "city": "London"
     },
     "children":
-    {
+    [
         {
             "name": "Anna",
             "age": 2
@@ -80,6 +80,6 @@ Result:
             "name": "Sam",
             "age": 6
         }
-    }
+    ]
 }
 ```
