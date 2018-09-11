@@ -10,5 +10,6 @@ Retrieved value.
 
 ### Example
 ```source.c++
-OUT("<p>0-th value: %d</p>", JSON_GET_INT_A(json, 0));
+for ( int i=0; i<JSON_COUNT(json); ++i )
+    OUT("<p>%d-th value: %d</p>", i, JSON_GET_INT_A(json, i));
 ```
