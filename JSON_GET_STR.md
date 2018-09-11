@@ -11,4 +11,7 @@ Pointer to the string. If the element of required *name* doesn't exist, empty st
 ### Example
 ```source.c++
 OUT("<p>Name: %s</p>", JSON_GET_STR(json, "name"));
+// if "age" is of type integer, both will work:
+OUT("<p>Age: %d</p>", JSON_GET_INT(json, "age"));
+OUT("<p>Age: %s</p>", JSON_GET_STR(json, "age"));
 ```
