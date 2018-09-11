@@ -4,7 +4,7 @@
 
 Resets user password. *ci* is the *connection index* passed by the engine to `app_process_req`.
 
-Request must contain following parameters:
+Request must contain the following parameters:
 
 * email
 * passwd
