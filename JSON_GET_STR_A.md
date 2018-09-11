@@ -10,5 +10,6 @@ Pointer to the string. If the element of required *name* doesn't exist, empty st
 
 ### Example
 ```source.c++
-OUT("<p>0-th element: %s</p>", JSON_GET_STR_A(json, 0));
+for ( int i=0; i<JSON_COUNT(json); ++i )
+    OUT("<p>%d-th name: %s</p>", i, JSON_GET_STR_A(json, i));
 ```
