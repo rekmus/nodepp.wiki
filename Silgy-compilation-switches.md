@@ -70,6 +70,9 @@ g++ silgy_app.cpp silgy_eng.c silgy_lib.c ^
 -static
 ```
 
+### JSON_NO_AUTO_AMPERSANDS
+Don't add ampersands to [CALL_REST](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros.
+
 ### MEM_SMALL, MEM_MEDIUM, MEM_BIG, MEM_HUGE
 Sets the memory model.
 
