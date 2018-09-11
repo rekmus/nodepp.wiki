@@ -15,7 +15,7 @@ JSON_ADD_STR(json_req, "accountNo", "987654321");
 if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/getAccount") )
 {
     OUT("<p>Got response</p>");
-    // show received record
+    // show the whole received record
     OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
     // show some fields
     OUT("<p>Name: %s</p>", JSON_GET_STR(json_res, "name"));
