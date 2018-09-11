@@ -11,5 +11,5 @@ None
 ### Example
 ```source.c++
 JSON j={0};
-JSON_ADD_STR(j, "income", 12345.67);
+JSON_ADD_FLOAT(j, "income", 12345.67);
 ```
