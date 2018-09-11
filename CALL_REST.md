@@ -27,13 +27,14 @@ JSON json_res={0};
 
 JSON_ADD_STR(json_req, "accountNo", "987654321");
 
-if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/v1.0/getAccount") )
+if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/getAccount") )
 {
     OUT("<p>Got response</p>");
+    // show the whole received record
     OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
-    JSON owner={0};
-    JSON_GET_RECORD(json_res, "owner", owner);
-    OUT("<p>Owner's name: %s</p>", JSON_GET_STR(owner, "name"));
+    // show some fields
+    OUT("<p>Name: %s</p>", JSON_GET_STR(json_res, "name"));
+    OUT("<p>Balance: %.2f</p>", JSON_GET_FLOAT(json_res, "balance"));
 }
 else
 {
