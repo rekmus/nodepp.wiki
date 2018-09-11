@@ -2,7 +2,7 @@
 
 ### Description
 
-Removes a header.
+Removes a header used by [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST).
 
 ### Returns
 
