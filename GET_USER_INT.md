@@ -16,3 +16,7 @@ Returns OK or one of the error codes:
 long order_id=0;
 GET_USER_INT("last_order_id", &order_id);
 ```
+
+### Notes
+
+Requires [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switch.
