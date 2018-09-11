@@ -98,31 +98,31 @@ Name|Description
 Name|Description
 ----|----
 [JSON_ADD_STR](https://github.com/silgy/silgy/wiki/JSON_ADD_STR)|Adds string to JSON object
-[JSON_ADD_ARRAY_STR](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_STR)|Adds string to JSON array
+[JSON_ADD_STR_A](https://github.com/silgy/silgy/wiki/JSON_ADD_STR_A)|Adds string to JSON array
 [JSON_ADD_INT](https://github.com/silgy/silgy/wiki/JSON_ADD_INT)|Adds integer to JSON object
-[JSON_ADD_ARRAY_INT](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_INT)|Adds integer to JSON array
+[JSON_ADD_INT_A](https://github.com/silgy/silgy/wiki/JSON_ADD_INT_A)|Adds integer to JSON array
 [JSON_ADD_FLOAT](https://github.com/silgy/silgy/wiki/JSON_ADD_FLOAT)|Adds float to JSON object
-[JSON_ADD_ARRAY_FLOAT](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_FLOAT)|Adds float to JSON array
+[JSON_ADD_FLOAT_A](https://github.com/silgy/silgy/wiki/JSON_ADD_FLOAT_A)|Adds float to JSON array
 [JSON_ADD_BOOL](https://github.com/silgy/silgy/wiki/JSON_ADD_BOOL)|Adds bool to JSON object
-[JSON_ADD_ARRAY_BOOL](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_BOOL)|Adds bool to JSON array
+[JSON_ADD_BOOL_A](https://github.com/silgy/silgy/wiki/JSON_ADD_BOOL_A)|Adds bool to JSON array
 [JSON_ADD_RECORD](https://github.com/silgy/silgy/wiki/JSON_ADD_RECORD)|Adds JSON record to JSON object
-[JSON_ADD_ARRAY_RECORD](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_RECORD)|Adds JSON record to JSON array
+[JSON_ADD_RECORD_A](https://github.com/silgy/silgy/wiki/JSON_ADD_RECORD_A)|Adds JSON record to JSON array
 [JSON_ADD_ARRAY](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY)|Adds JSON array to JSON object
-[JSON_ADD_ARRAY_ARRAY](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_ARRAY)|Adds JSON array to JSON array
+[JSON_ADD_ARRAY_A](https://github.com/silgy/silgy/wiki/JSON_ADD_ARRAY_A)|Adds JSON array to JSON array
 [JSON_COUNT](https://github.com/silgy/silgy/wiki/JSON_COUNT)|Returns number of elements in JSON object
 [JSON_FROM_STRING](https://github.com/silgy/silgy/wiki/JSON_FROM_STRING)|Converts string to JSON object
 [JSON_GET_STR](https://github.com/silgy/silgy/wiki/JSON_GET_STR)|Gets string from JSON object
-[JSON_GET_ARRAY_STR](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_STR)|Gets string from JSON array
+[JSON_GET_STR_A](https://github.com/silgy/silgy/wiki/JSON_GET_STR_A)|Gets string from JSON array
 [JSON_GET_INT](https://github.com/silgy/silgy/wiki/JSON_GET_INT)|Gets integer from JSON object
-[JSON_GET_ARRAY_INT](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_INT)|Gets integer from JSON array
+[JSON_GET_INT_A](https://github.com/silgy/silgy/wiki/JSON_GET_INT_A)|Gets integer from JSON array
 [JSON_GET_FLOAT](https://github.com/silgy/silgy/wiki/JSON_GET_FLOAT)|Gets float from JSON object
-[JSON_GET_ARRAY_FLOAT](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_FLOAT)|Gets float from JSON array
+[JSON_GET_FLOAT_A](https://github.com/silgy/silgy/wiki/JSON_GET_FLOAT_A)|Gets float from JSON array
 [JSON_GET_BOOL](https://github.com/silgy/silgy/wiki/JSON_GET_BOOL)|Gets bool from JSON object
-[JSON_GET_ARRAY_BOOL](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_BOOL)|Gets bool from JSON array
+[JSON_GET_BOOL_A](https://github.com/silgy/silgy/wiki/JSON_GET_BOOL_A)|Gets bool from JSON array
 [JSON_GET_RECORD](https://github.com/silgy/silgy/wiki/JSON_GET_RECORD)|Gets JSON record from JSON object
-[JSON_GET_ARRAY_RECORD](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_RECORD)|Gets JSON record from JSON array
+[JSON_GET_RECORD_A](https://github.com/silgy/silgy/wiki/JSON_GET_RECORD_A)|Gets JSON record from JSON array
 [JSON_GET_ARRAY](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY)|Gets JSON array from JSON object
-[JSON_GET_ARRAY_ARRAY](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_ARRAY)|Gets JSON array from JSON array
+[JSON_GET_ARRAY_A](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_A)|Gets JSON array from JSON array
 [JSON_LOG_DBG](https://github.com/silgy/silgy/wiki/JSON_LOG_DBG)|Logs JSON object content on DBG level
 [JSON_LOG_INF](https://github.com/silgy/silgy/wiki/JSON_LOG_INF)|Logs JSON object content on INF level
 [JSON_RESET](https://github.com/silgy/silgy/wiki/JSON_RESET)|Removes all elements from JSON object
