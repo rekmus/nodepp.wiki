@@ -2,7 +2,7 @@
 
 ### Description
 
-Removes all REST headers.
+Removes all headers used by [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST).
 
 ### Returns
 
