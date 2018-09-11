@@ -20,6 +20,8 @@ and optionally:
 
 * keep
 
+*login* parameter can contain either login or email. Database lookup is case-insensitive.
+
 ### Returns
 
 Returns OK or one of the error codes:
