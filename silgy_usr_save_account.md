@@ -4,7 +4,7 @@
 
 Saves or deletes user account. *ci* is the *connection index* passed by the engine to `app_process_req`. Existing password (*opasswd*) must be present to make any changes to the user account.
 
-Request must contain following parameters:
+Request must contain the following parameters:
 
 * email
 * passwd
