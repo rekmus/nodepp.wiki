@@ -2,7 +2,7 @@
 
 ### Description
 
-Retrieves string value from JSON object.
+Retrieves string value from JSON object. If *name* is of different type (i.e. integer) then string representation will be returned.
 
 ### Returns
 
