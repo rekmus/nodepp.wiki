@@ -1,4 +1,4 @@
-### `int SET_USER_STR(const char *key, char *value)`
+### `int SET_USER_STR(const char *key, const char *value)`
 
 ### Description
 
