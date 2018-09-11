@@ -13,7 +13,7 @@ For more information see [RESTful calls from Silgy](https://github.com/silgy/sil
 
 ### Returns
 
-*true* if the full response content was read successfully, otherwise *false*.
+*true* if the full response content was read successfully, otherwise *false*. *res* will contain a JSON object from parsed response body.
 
 ### Example
 ```source.c++
