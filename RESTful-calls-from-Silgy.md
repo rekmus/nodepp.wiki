@@ -38,7 +38,7 @@ else
 
 2. Maximum JSON string length is JSON_BUFSIZE-1, which is currently 32 kB.
 
-3. Maximum JSON elements in one JSON structure is JSON_MAX_ELEMS, currently 50.
+3. Maximum JSON elements in one JSON structure is JSON_MAX_ELEMS, currently 100.
 
 4. Maximum JSON nesting levels is JSON_MAX_LEVELS, currently set to 4.
 
