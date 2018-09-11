@@ -17,11 +17,9 @@ if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/g
     OUT("<p>Got response</p>");
     // show received record
     OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
-    // parse the record and show some fields
-    JSON j_owner={0};
-    JSON_GET_RECORD(json_res, "owner", j_owner);
-    OUT("<p>Owner's title: %s</p>", JSON_GET_STR(j_owner, "title"));
-    OUT("<p>Owner's name: %s</p>", JSON_GET_STR(j_owner, "name"));
+    // show some fields
+    OUT("<p>Name: %s</p>", JSON_GET_STR(json_res, "name"));
+    OUT("<p>Balance: %.2f</p>", JSON_GET_FLOAT(json_res, "balance"));
 }
 else
 {
