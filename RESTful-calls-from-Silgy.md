@@ -1,83 +1,4 @@
-Silgy provides a simple RESTful calls facility. There is a couple of macros:
-
-### bool CALL_REST(void \*req, void \*res, const char \*method, const char \*url)
-
-### bool CALL_REST_RAW(void \*req, void \*res, const char \*method, const char \*url)
-
-The difference between these two is that REST_CALL automatically makes a conversion between Silgy internal JSON type and string and back, whereas CALL_REST_RAW takes request string and sends it plain, same for the response.
-
-Return value: TRUE if full response content was read successfully, otherwise FALSE.
-
-### REST_HEADER_SET(const char \*key, const char \*value)
-
-Add or overwrite a header.
-
-### REST_HEADER_UNSET(const char \*key)
-
-Remove a header.
-
-### REST_HEADERS_RESET
-
-Remove all REST headers.
-
-## JSON handling
-
-### char \*JSON_TO_STRING(JSON json)
-### char \*JSON_TO_STRING_PRETTY(JSON json)
-
-Return internal JSON record as a string.
-
-### char \*JSON_FROM_STRING(JSON json, const char \*src)
-
-Save JSON string as an internal Silgy JSON object.
-
-### JSON_ADD_STR(JSON json, const char \*name, const char \*src)
-
-Add string to JSON record.
-
-### JSON_ADD_INT(JSON json, const char \*name, long value)
-
-Add integer to JSON record.
-
-### JSON_ADD_FLOAT(JSON json, const char \*name, double value)
-
-Add long float to JSON record.
-
-### JSON_ADD_BOOL(JSON json, const char \*name, bool value)
-
-Add bool to JSON record.
-
-### JSON_ADD_RECORD(JSON json, const char \*name, JSON rec)
-
-Add JSON record to JSON record.
-
-### JSON_ADD_ARRAY(JSON json, const char \*name, JSON rec)
-
-Add array to JSON record.
-
-### char \*JSON_GET_STR(JSON json, const char \*name)
-
-Return string from JSON record. If *name* is of different type (i.e. integer) then string representation will be returned.
-
-### long JSON_GET_INT(JSON json, const char \*name)
-
-Return integer from JSON record.
-
-### double JSON_GET_FLOAT(JSON json, const char \*name)
-
-Return long float from JSON record.
-
-### bool JSON_GET_BOOL(JSON json, const char \*name)
-
-Return bool from JSON record.
-
-### JSON_GET_RECORD(JSON json, const char \*name, JSON rec)
-
-Return JSON record from JSON record.
-
-### JSON_GET_ARRAY(JSON json, const char \*name, JSON rec)
-
-Return array from JSON record.
+Silgy provides a simple RESTful calls facility. A couple of macros handle [JSON objects](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) and [HTTP calls](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest).
 
 ## Example
 ```source.c++
@@ -91,12 +12,13 @@ JSON json_res={0};
 
 JSON_ADD_STR(json_req, "accountNo", "987654321");
 
-if ( CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/v1.0/getAccount") )
+if ( CALL_REST(json_req, json_res, "GET", "example.com:8888/api/v1.0/accounts/getAccount") )
 {
     OUT("<p>Got response</p>");
     OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
     JSON owner={0};
     JSON_GET_RECORD(json_res, "owner", owner);
+    OUT("<p>Owner's title: %s</p>", JSON_GET_STR(owner, "title"));
     OUT("<p>Owner's name: %s</p>", JSON_GET_STR(owner, "name"));
 }
 else
