@@ -46,7 +46,7 @@ Name|Description
 [OUT](https://github.com/silgy/silgy/wiki/OUT)|Sends string to browser
 [OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN)|Sends binary data to browser
 [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER)|Sends standard HTML header to browser
-[OUT_HTML_FOOTER](https://github.com/silgy/silgy/wiki/OUT_HTML_FOOTER)|Sends standard HTML footer to browser
+[OUT_HTML_FOOTER](https://github.com/silgy/silgy/wiki/OUT_HTML_-FOOTER)|Sends standard HTML footer to browser
 [REDIRECT_TO_LANDING](https://github.com/silgy/silgy/wiki/REDIRECT_TO_LANDING)|Redirects browser to landing page
 [RES_CONTENT_DISPOSITION](https://github.com/silgy/silgy/wiki/RES_CONTENT_DISPOSITION)|Adds Content-Disposition to response header
 [RES_CONTENT_TYPE](https://github.com/silgy/silgy/wiki/RES_CONTENT_TYPE)|Sets response content type
