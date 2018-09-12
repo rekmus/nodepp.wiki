@@ -2,7 +2,7 @@
 
 ### Description
 
-Sends binary *data* to a browser. Typical usage would be to serve an image from the database.
+Writes binary *data* to output buffer. Typical usage would be to serve an image from the database.
 
 ### Returns
 
