@@ -108,7 +108,7 @@ mysql -u tfb --password=tfb tfb < users_tables.sql
 ```
 
 ## Compilation script
-Then of course, both [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) and [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switches must be present. Also, you need to add [silgy_usr.c](https://github.com/silgy/silgy/blob/master/src/silgy_usr.c) to compilation, and MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
+Both [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) and [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switches must be present. Also, you need to add [silgy_usr.c](https://github.com/silgy/silgy/blob/master/src/silgy_usr.c) to compilation, and MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
 ```sh
 #!/bin/sh
 
