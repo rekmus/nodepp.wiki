@@ -1,4 +1,4 @@
-### `void OUT_HTML_FOOTER`
+### `void OUT_HTML_ FOOTER`
 
 ### Description
 
@@ -13,5 +13,5 @@ None
 OUT_HTML_HEADER;
 OUT("<h1>%s</h1>", APP_WEBSITE);
 OUT("<h2>Welcome to my web app!</h2>");
-OUT_HTML_FOOTER;
+OUT_HTML_ FOOTER;
 ```
