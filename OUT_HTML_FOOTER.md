@@ -2,7 +2,7 @@
 
 ### Description
 
-Writes standard HTML footer to output buffer. It's just a closing `body` tag and closing `html` tag.
+Writes standard HTML footer to output buffer. That is, the closing `body` and `html` tags.
 
 ### Returns
 
