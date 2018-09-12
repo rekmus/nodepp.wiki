@@ -6,7 +6,7 @@ Converts JSON object to string.
 
 ### Returns
 
-Pointer to string.
+Pointer to NULL-terminated string.
 
 ### Example
 
