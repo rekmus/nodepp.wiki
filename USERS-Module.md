@@ -122,7 +122,7 @@ g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c \
 ```
 
 ## Sample code
-You can download [Toy Facebook project](https://github.com/silgy/tfb) as a template for typical web application with users.
+You can download [Toy Facebook project](https://github.com/silgy/tfb) as a template for a typical web application with users.
 
 ## Logged in user sessions in Silgy
 Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_login) call does the following:
