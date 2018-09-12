@@ -2,7 +2,7 @@
 
 ### Description
 
-Sends *string* to a browser. Optionally it takes additional arguments, as per [printf function family specification](https://en.wikipedia.org/wiki/Printf_format_string).  
+Writes *string* to output buffer. Optionally it takes additional arguments, as per [printf function family specification](https://en.wikipedia.org/wiki/Printf_format_string).  
 
 ### Returns
 
