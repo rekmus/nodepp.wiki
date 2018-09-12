@@ -2,7 +2,7 @@
 
 ### Description
 
-Writes standard HTML footer to output buffer. It's just a closing `body` tag and closing `html` tag, equivalent to:
+Writes standard HTML footer to output buffer. It's just a closing `body` tag and closing `html` tag, equivalent of:
 
 ```source.c++
 OUT("</body>");
