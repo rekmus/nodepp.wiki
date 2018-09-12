@@ -2,6 +2,8 @@
 
 ### Description
 
+NOTE: there shouldn't be a space between HTML_ and FOOTER but it's a GitHub Wiki bug that would cause this page to be attached to every Wiki page!
+
 Writes standard HTML footer to output buffer. That is, the closing `body` and `html` tags.
 
 ### Returns
