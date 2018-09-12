@@ -1,0 +1,13 @@
+### `char *JSON_TO_STRING_PRETTY(JSON json)`
+
+### Description
+
+Converts JSON object to prettified string.
+
+### Returns
+
+Pointer to NULL-terminated string.
+
+### Example
+
+See [JSON_ADD_STR_A](https://github.com/silgy/silgy/wiki/JSON_ADD_STR_A).
