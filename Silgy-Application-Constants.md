@@ -9,3 +9,4 @@ If not present in silgy_app.h, they will have their default values defined in si
 Macro|Description|Default
 -----|-----|-----
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER]() macro|Silgy Web Application
+APP_DOMAIN|Domain name, for example used in redirections with [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) compilation switch|
