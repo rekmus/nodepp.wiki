@@ -8,6 +8,8 @@
 
 ## [Functions and macros](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros)
 
+## [Application constants](https://github.com/silgy/silgy/wiki/Silgy-Application-Constants)
+
 ## [USERS Module](https://github.com/silgy/silgy/wiki/USERS-Module)
 
 ## [RESTful calls from Silgy](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy)
