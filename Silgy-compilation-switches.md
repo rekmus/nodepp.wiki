@@ -7,6 +7,12 @@ g++ silgy_app.cpp silgy_eng.c silgy_lib.c \
 -D MEM_SMALL -D HTTPS -D DBMYSQL ...
 ```
 
+**Starting from version 3.6 you can define the switches in [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h) instead, without modifying the m script.**
+
+```source.c++
+#define HTTPS
+```
+
 ### ASYNC
 Enable asynchronous module.
 
