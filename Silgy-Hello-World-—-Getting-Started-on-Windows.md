@@ -2,17 +2,17 @@
 I recommend free, open source [MinGW](http://mingw.org).
 
 ### 1. Create project folder
-I.e. `C:\cpp\silgy_app`
+I.e. `C:\projects\hello`
 
 ### 2. Download Silgy
-On the [Silgy project's main page](https://github.com/silgy/silgy/tree/master/src) click **Clone or download** button, then choose ZIP version, open it and unpack **src** folder to your project folder.
+On the [Silgy project's main page](https://github.com/silgy/silgy) click **Clone or download** button, then choose ZIP version, open it and unpack it to your folder.
 
 ### 3. Open a command line window
 
 ### 4. Go to your project folder (directory)
 and then src:
 ```source.sh
-cd \cpp\silgy_app\src
+cd \projects\hello\src
 ```
 
 ### 5. Compile:
@@ -22,7 +22,7 @@ m
 
 ### 6. Run:
 ```source.sh
-silgy_app
+silgy
 ```
 
 ### 7. Open browser and navigate to `localhost`
