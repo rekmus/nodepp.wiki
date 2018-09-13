@@ -33,20 +33,22 @@ Defaults    env_keep += "SILGYDIR"
 ### 4. In your project directory, create some others:
 ```source.sh
 cd web
-mkdir src      # all the sources from this repository's src
+mkdir src      # your application, mainly silgy_app.h, silgy_app.cpp and compilation script
+mkdir lib      # Silgy library
 mkdir bin      # executable(s), silgy.conf, blacklist.txt will be there
 mkdir res      # static resources like pictures, html-s, robots.txt etc.
 mkdir resmin   # resources to be minified (CSS and JS)
 mkdir logs     # peek there if there's something wrong
 ```
 
-### 5. Throw all the files from [src](https://github.com/silgy/silgy/tree/master/src) directory here to your src.
-If you are on Windows, click **Clone or download** button, then choose ZIP version, unpack it locally and copy content of **src** to your instance — I use WinSCP for this.
+### 5. Throw all the files from [src](https://github.com/silgy/silgy/tree/master/src) directory here to your src and the same for [lib](https://github.com/silgy/silgy/tree/master/lib).
+If you are on Windows, click **Clone or download** button, then choose ZIP version, unpack it locally and copy content of `src` and `lib` to your instance — I use WinSCP for this.
 
-Back to terminal window and **m** script must have executable flag turned on:
+Back to terminal window and **m** and **silgy** scripts must have executable flag turned on:
 ```source.sh
 cd src
 chmod u+x m
+chmod u+x silgy
 ```
 
 ### 6. Compile:
@@ -56,7 +58,7 @@ chmod u+x m
 
 ### 7. Run:
 ```source.sh
-sudo ../bin/silgy_app
+sudo silgy
 ```
 That's it. Your app should now be online.
 
