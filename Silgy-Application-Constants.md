@@ -8,20 +8,20 @@ If not present in silgy_app.h, they will have their default values defined in si
 
 Macro|Description|Default
 -----|-----|-----
-APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
-APP_DOMAIN|Domain name, for example used in redirections with [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) compilation switch|
-APP_KEYWORDS|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
-APP_IP|Application host IP used by IP-blocking by [BLACKLISTAUTOUPDATE](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#blacklistautoupdate)|
-APP_LOGIN_URI|Used for redirection when access to protected resource has been requested|login
-APP_DEF_AUTH_LEVEL|Default authorization level|AUTH_LEVEL_ANONYMOUS
 APP_ADMIN_EMAIL|Admin email|
 APP_CONTACT_EMAIL|Contact email|
-APP_SESID_LEN|Session id length used in cookies|15
+APP_DEF_AUTH_LEVEL|Default authorization level|AUTH_LEVEL_ANONYMOUS
+APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
+APP_DOMAIN|Domain name, for example used in redirections with [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) compilation switch|
+APP_IP|Application host IP used by IP-blocking by [BLACKLISTAUTOUPDATE](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#blacklistautoupdate)|
 APP_JSON_BUFSIZE|Maximum length of [JSON](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) string|32784
 APP_JSON_MAX_ELEMS|Maximum number of elements in [JSON object](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json)|100
 APP_JSON_MAX_LEVELS|Maximum number of levels in [JSON object](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json)|4
+APP_KEYWORDS|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
+APP_LOGIN_URI|Used for redirection when access to protected resource has been requested|login
 APP_MAX_STATICS|Maximum number of static resources|1000
 APP_MIN_USERNAME_LEN|Minimum user name length for [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|2
 APP_MIN_PASSWORD_LEN|Minimum password length for [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|5
+APP_SESID_LEN|Session id length used in cookies|15
 APP_VERSION|Displayed at the beginning of the log|
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
