@@ -8,6 +8,20 @@ If not present in silgy_app.h, they will have their default values defined in si
 
 Macro|Description|Default
 -----|-----|-----
-APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
-APP_DOMAIN|Domain name, for example used in redirections with [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) compilation switch|
 APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
+APP_DOMAIN|Domain name, for example used in redirections with [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) compilation switch|
+APP_KEYWORDS|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
+APP_IP|Application host IP used by IP-blocking by [BLACKLISTAUTOUPDATE](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#blacklistautoupdate)|
+APP_LOGIN_URI||
+APP_DEF_AUTH_LEVEL||
+APP_ADMIN_EMAIL||
+APP_CONTACT_EMAIL||
+APP_SESID_LEN||15
+APP_MAX_STATICS||1000
+APP_JSON_BUFSIZE||32784
+APP_JSON_MAX_ELEMS||100
+APP_JSON_MAX_LEVELS||4
+APP_MIN_USERNAME_LEN|Minimum user name length for USERS module|2
+APP_MIN_PASSWORD_LEN|Minimum password length for USERS module|5
+APP_VERSION|Displayed at the beginning of the log|
+APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
