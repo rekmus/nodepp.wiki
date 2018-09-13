@@ -38,7 +38,7 @@ mkdir lib      # Silgy library
 mkdir bin      # executable(s), silgy.conf, blacklist.txt will be there
 mkdir res      # static resources like pictures, html-s, robots.txt etc.
 mkdir resmin   # resources to be minified (CSS and JS)
-mkdir logs     # peek there if there's something wrong
+mkdir logs     # logs
 ```
 
 ### 5. Throw all the files from [src](https://github.com/silgy/silgy/tree/master/src) directory here to your src and the same for [lib](https://github.com/silgy/silgy/tree/master/lib).
@@ -58,7 +58,7 @@ chmod u+x silgy
 
 ### 7. Run:
 ```source.sh
-sudo silgy
+sudo ./silgy
 ```
 That's it. Your app should now be online.
 
