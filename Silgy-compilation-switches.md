@@ -11,6 +11,7 @@ g++ silgy_app.cpp silgy_eng.c silgy_lib.c \
 
 ```source.c++
 #define HTTPS
+#define DBMYSQL
 ```
 
 ### ASYNC
