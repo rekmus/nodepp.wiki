@@ -11,5 +11,5 @@ None
 ### Example
 ```source.c++
 OUT("<!DOCTYPE html>");
-OUT("<p>There are %d records in the table.</p>", records);
+OUT("<p>You have %d items in your basket.</p>", items);
 ```
