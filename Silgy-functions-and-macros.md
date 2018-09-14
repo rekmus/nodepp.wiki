@@ -26,12 +26,13 @@ Name|Description
 [HOST](https://github.com/silgy/silgy/wiki/HOST)|Compares request Host with string
 [QS](https://github.com/silgy/silgy/wiki/QS)|Retrieves param's value from query string
 [REQ](https://github.com/silgy/silgy/wiki/REQ)|Compares the first part of request URI with string
-[REQ_METHOD](https://github.com/silgy/silgy/wiki/REQ_METHOD)|Compares request method with string
 [REQ_BOT](https://github.com/silgy/silgy/wiki/REQ_BOT)|Answers whether request is from a bot
+[REQ_DATA](https://github.com/silgy/silgy/wiki/REQ_DATA)|Request payload
 [REQ_DELETE](https://github.com/silgy/silgy/wiki/REQ_DELETE)|Answers whether request method is DELETE
 [REQ_DSK](https://github.com/silgy/silgy/wiki/REQ_DSK)|Answers whether request is from desktop device
 [REQ_GET](https://github.com/silgy/silgy/wiki/REQ_GET)|Answers whether request method is GET
 [REQ_LANG](https://github.com/silgy/silgy/wiki/REQ_LANG)|User agent primary language
+[REQ_METHOD](https://github.com/silgy/silgy/wiki/REQ_METHOD)|Compares request method with string
 [REQ_MOB](https://github.com/silgy/silgy/wiki/REQ_MOB)|Answers whether request is from mobile device
 [REQ_POST](https://github.com/silgy/silgy/wiki/REQ_POST)|Answers whether request method is POST
 [REQ_PUT](https://github.com/silgy/silgy/wiki/REQ_PUT)|Answers whether request method is PUT
