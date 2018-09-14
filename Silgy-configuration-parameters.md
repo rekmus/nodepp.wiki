@@ -50,6 +50,7 @@ Apart from predefined parameters, you can add your own and read them in `app_ini
 
 Parameter|Description|Default
 -----|-----|-----
+ASYNCDefTimeout|Default timeout for [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC)|30
 blockedIPList|Blocked IP file|
 certChainFile|Certificate chain file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
 certFile|Certificate file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
