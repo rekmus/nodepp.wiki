@@ -23,7 +23,7 @@ int app_process_req(int ci)
     else if ( REQ_POST && REQ("getTransactionDetails") )
         CALL_ASYNC("getTransactionDetails", REQ_DATA);
     else
-        OUT("{errorCode: -1,errorMessage: \"This service does not exist here\"}");
+        OUT("{errorCode:-1,errorMessage:\"This service does not exist here\"}");
 
     return OK;
 }
