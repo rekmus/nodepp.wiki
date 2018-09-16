@@ -42,6 +42,6 @@ else
 
 4. Maximum JSON nesting levels is JSON_MAX_LEVELS, currently set to 4.
 
-5. There is JSON_POOL_SIZE (currently 100) for JSON sub-records internal storage.
+5. There is JSON_POOL_SIZE (currently 1000) for JSON sub-records internal storage.
 
 All the above can be in/de-creased, depending on your needs and available memory.
