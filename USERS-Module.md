@@ -117,9 +117,11 @@ echo Making silgy_app...
 g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c \
 -s -O3 \
 -D DBMYSQL -D USERS \
+-I/usr/include/mysql55 \
 -L/usr/lib64/mysql -lmysqlclient \
 -o ../bin/silgy_app
 ```
+At least this script works on AWS AMI distro, you may need to verify your paths if using something else.
 
 ## Sample code
 You can download [Toy Facebook project](https://github.com/silgy/tfb) as a template for a typical web application with users.
