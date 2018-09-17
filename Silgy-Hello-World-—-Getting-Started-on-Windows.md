@@ -25,7 +25,7 @@ m
 silgy
 ```
 
-### 7. Open browser and navigate to `localhost`
+### 7. Open browser and navigate to `localhost:8080`
 You should see something like this:
 
 <img src="https://minishare.com/show?p=v1EcflRY&i=2">
