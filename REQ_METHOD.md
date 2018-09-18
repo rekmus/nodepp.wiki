@@ -1,15 +1,13 @@
-### `bool REQ_METHOD(const char *string)`
+### `char *REQ_METHOD`
 
 ### Description
 
-Compares request method with *string*.
+Request method.
 
 ### Returns
 
-Returns *true* if request method matches *string*, otherwise *false*.
+Returns NULL-terminated string containing request method.
 
 ### Example
 ```source.c++
-if ( REQ_METHOD("OPTIONS") )
-    show_options(ci);
 ```
