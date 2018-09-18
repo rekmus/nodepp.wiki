@@ -32,7 +32,7 @@ Name|Description
 [REQ_DSK](https://github.com/silgy/silgy/wiki/REQ_DSK)|Answers whether request is from desktop device
 [REQ_GET](https://github.com/silgy/silgy/wiki/REQ_GET)|Answers whether request method is GET
 [REQ_LANG](https://github.com/silgy/silgy/wiki/REQ_LANG)|User agent primary language
-[REQ_METHOD](https://github.com/silgy/silgy/wiki/REQ_METHOD)|Compares request method with string
+[REQ_METHOD](https://github.com/silgy/silgy/wiki/REQ_METHOD)|Request method
 [REQ_MOB](https://github.com/silgy/silgy/wiki/REQ_MOB)|Answers whether request is from mobile device
 [REQ_POST](https://github.com/silgy/silgy/wiki/REQ_POST)|Answers whether request method is POST
 [REQ_PUT](https://github.com/silgy/silgy/wiki/REQ_PUT)|Answers whether request method is PUT
