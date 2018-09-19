@@ -52,6 +52,7 @@ Name|Description
 [RES_CONTENT_DISPOSITION](https://github.com/silgy/silgy/wiki/RES_CONTENT_DISPOSITION)|Adds Content-Disposition to response header
 [RES_CONTENT_TYPE](https://github.com/silgy/silgy/wiki/RES_CONTENT_TYPE)|Sets response content type
 [RES_DONT_CACHE](https://github.com/silgy/silgy/wiki/RES_DONT_CACHE)|Prevents response from being cached by browser
+[RES_KEEP_CONTENT](https://github.com/silgy/silgy/wiki/RES_KEEP_CONTENT)|Prevents response content from being reset on error
 [RES_LOCATION](https://github.com/silgy/silgy/wiki/RES_LOCATION)|Sets response location and changes its status to 303
 [RES_STATUS](https://github.com/silgy/silgy/wiki/RES_STATUS)|Sets response status
 
