@@ -10,6 +10,8 @@
 
 ## [Application constants](https://github.com/silgy/silgy/wiki/Silgy-Application-Constants)
 
+## [Error codes](https://github.com/silgy/silgy/wiki/Silgy-error-codes)
+
 ## [USERS Module](https://github.com/silgy/silgy/wiki/USERS-Module)
 
 ## [RESTful calls from Silgy](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy)
