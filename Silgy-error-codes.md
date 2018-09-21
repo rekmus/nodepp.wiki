@@ -39,7 +39,7 @@ ERR_EMAIL_TAKEN|23|Email has already been taken
 Macro|Value|Description
 -----|-----|-----
 ERR_INVALID_PASSWORD|30|Invalid password
-ERR_PASSWORD_TOO_SHORT|31|Password is shorter than MIN_PASSWD_LEN (overwriteable by APP_MIN_PASSWORD_LEN)
+ERR_PASSWORD_TOO_SHORT|31|Password is shorter than MIN_PASSWORD_LEN (overwriteable by APP_MIN_PASSWORD_LEN)
 
 ### Repeat password
 
