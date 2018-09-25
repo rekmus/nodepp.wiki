@@ -21,7 +21,7 @@ Then you need to either restart your shell session or execute above command.
 
 If you want to listen to the port below 1024, i.e. standard HTTP port 80, or HTTPS 443, you need to [add SILGYDIR to sudoers](https://github.com/silgy/silgy/wiki/How-to-add-SILGYDIR-to-sudoers).
 
-### 4. In your project directory, create some others:
+### 3. In your project directory, create some others:
 ```source.sh
 cd web
 mkdir src      # your application, mainly silgy_app.h, silgy_app.cpp and compilation script
@@ -32,7 +32,7 @@ mkdir resmin   # resources to be minified (CSS and JS)
 mkdir logs     # logs
 ```
 
-### 5. Throw all the files from [src](https://github.com/silgy/silgy/tree/master/src) directory here to your src and the same for [lib](https://github.com/silgy/silgy/tree/master/lib).
+### 4. Throw all the files from [src](https://github.com/silgy/silgy/tree/master/src) directory here to your src and the same for [lib](https://github.com/silgy/silgy/tree/master/lib).
 If you are on Windows, click **Clone or download** button, then choose ZIP version, unpack it locally and copy content of `src` and `lib` to your instance — I use WinSCP for this.
 
 Back to terminal window and **m** and **silgy** scripts must have executable flag turned on:
@@ -42,16 +42,16 @@ chmod u+x m
 chmod u+x silgy
 ```
 
-### 6. Compile:
+### 5. Compile:
 ```source.sh
 ./m
 ```
 
-### 7. Run:
+### 6. Run:
 ```source.sh
 sudo ./silgy
 ```
-That's it. Your app should now be online on the port 8080.
+That's it. Your app should now be online on the port 8080. To stop it, press Ctrl+C.
 
 In a 'no-hung-up mode' you'll be able to exit terminal after starting the app:
 ```source.sh
