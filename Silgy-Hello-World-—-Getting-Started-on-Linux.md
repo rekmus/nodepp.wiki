@@ -49,7 +49,7 @@ chmod u+x silgy
 
 ### 6. Run:
 ```source.sh
-sudo ./silgy
+./silgy
 ```
 That's it. Your app should now be online on the port 8080. To stop it, press Ctrl+C.
 
