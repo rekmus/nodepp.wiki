@@ -30,7 +30,7 @@ Defaults    env_keep += "SILGYDIR"
 ```
 (If you don't know **vi** editor yet, here is a [cheat sheet](http://www.atmos.albany.edu/daes/atmclasses/atm350/vi_cheat_sheet.pdf).)
 
-**Note: Step 3 is required only if you want to listen to the port below 1024, i.e. standard HTTP port 80, or HTTPS 443.**
+**Note: this step is required only if you want to listen to the port below 1024, i.e. standard HTTP port 80, or HTTPS 443.**
 
 ### 4. In your project directory, create some others:
 ```source.sh
