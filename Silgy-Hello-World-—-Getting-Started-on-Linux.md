@@ -19,8 +19,6 @@ export SILGYDIR=/home/ec2-user/web
 ```
 Then you need to either restart your shell session or execute above command.
 
-**Note: Step 3 is required if you want to listen to the port below 1024, i.e. standard HTTP port 80, or HTTPS 443.**
-
 ### 3. Add SILGYDIR to sudoers
 Without it *sudo* won't see it.
 ```source.sh
@@ -31,6 +29,8 @@ then find the block starting with `Defaults    env_reset` and add the new line l
 Defaults    env_keep += "SILGYDIR"
 ```
 (If you don't know **vi** editor yet, here is a [cheat sheet](http://www.atmos.albany.edu/daes/atmclasses/atm350/vi_cheat_sheet.pdf).)
+
+**Note: Step 3 is required only if you want to listen to the port below 1024, i.e. standard HTTP port 80, or HTTPS 443.**
 
 ### 4. In your project directory, create some others:
 ```source.sh
