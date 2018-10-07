@@ -65,6 +65,8 @@ create table users_p_resets (
     tries integer not null
 );
 
+create index users_p_resets_uid on users_p_resets (user_id);
+
 
 -- messages
 
