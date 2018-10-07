@@ -59,10 +59,10 @@ create table users_logins (
 -- password resets
 
 create table users_p_resets (
+    linkkey char(30) primary key,
     user_id integer,
-    linkkey char(30),
     created datetime not null,
-    primary key (user_id, linkkey)
+    tries integer not null
 );
 
 
