@@ -13,6 +13,7 @@ APP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/silgy/
 APP_DEF_AUTH_LEVEL|Default authorization level, see [silgy_set_auth_level](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_ANONYMOUS
 APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
 APP_DOMAIN|Domain name, used in redirections with [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) compilation switch and by the visits counter|
+APP_EMAIL_FROM_USER|Send an email with [silgy_email](https://github.com/silgy/silgy/wiki/silgy_email) as a specific user|noreply
 APP_IP|Application host IP used by IP-blocking by [BLACKLISTAUTOUPDATE](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#blacklistautoupdate)|
 APP_JSON_BUFSIZE|Maximum length of [JSON](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) string|65568
 APP_JSON_MAX_ELEMS|Maximum number of elements in [JSON objects](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json)|10
