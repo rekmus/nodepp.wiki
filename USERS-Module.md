@@ -98,7 +98,7 @@ create table users_messages (
 
 Let's suppose we want to create a database for [Toy Facebook](https://github.com/silgy/tfb).
 
-1. You need to have the path to MySQL bin added to your environment. In the command line you need to be able to invoke `mysql` command.
+1. You need to have the path to MySQL `bin` directory added to your environment. In the command line you need to be able to invoke `mysql` command.
 2. Log in to mysql command line tool:
 ```
 mysql -u root --password=mysqlrootpassword
