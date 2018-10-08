@@ -92,9 +92,12 @@ Name|Description
 ----|----
 [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST)|Makes RESTful call using JSON objects
 [CALL_REST_RAW](https://github.com/silgy/silgy/wiki/CALL_REST_RAW)|Makes RESTful call using plain strings
-[REST_HEADERS_RESET](https://github.com/silgy/silgy/wiki/REST_HEADERS_RESET)|Removes all previously set REST headers
+[CALL_REST_CONTENT_TYPE](https://github.com/silgy/silgy/wiki/CALL_REST_CONTENT_TYPE)|Returns last CALL_REST HTTP response status
+[CALL_REST_STATUS](https://github.com/silgy/silgy/wiki/CALL_REST_STATUS)|Returns last CALL_REST response Content-Type
+[REST_HEADER_PASS](https://github.com/silgy/silgy/wiki/REST_HEADER_PASS)|Passes request header onto CALL_REST headers
 [REST_HEADER_SET](https://github.com/silgy/silgy/wiki/REST_HEADER_SET)|Adds or overwrites REST header
 [REST_HEADER_UNSET](https://github.com/silgy/silgy/wiki/REST_HEADER_UNSET)|Removes REST header
+[REST_HEADERS_RESET](https://github.com/silgy/silgy/wiki/REST_HEADERS_RESET)|Removes all previously set REST headers
 
 
 ## JSON
