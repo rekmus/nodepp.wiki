@@ -58,6 +58,18 @@ create table users_logins (
 );
 
 
+-- account activations
+
+create table users_activations (
+    linkkey char(30) primary key,
+    user_id integer,
+    created datetime not null,
+    tries integer not null
+);
+
+create index users_activations_uid on users_activations (user_id);
+
+
 -- password resets
 
 create table users_p_resets (
