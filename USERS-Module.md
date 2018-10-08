@@ -21,14 +21,14 @@ create table users (
     passwd1 char(30) not null,
     passwd2 char(30) not null,
     about char(250) character set utf8,
-    status tinyint not null,    -- 0 = created, 1 = mail sent, 2 = mail confirmed, 3 = locked, 4 = pswd reset link sent
+    status tinyint not null,        -- 0 = inactive, 1 = active
     created datetime not null,
     last_login datetime,
     visits integer not null,
     settings integer not null,
-    ula_time datetime,          -- unsuccessful login attempt time
-    ula_cnt integer not null,   -- and count
-    deleted char(1) not null    -- 'Y' / 'N'
+    ula_time datetime,              -- unsuccessful login attempt time
+    ula_cnt integer not null,       -- and count
+    deleted char(1) not null        -- 'Y' / 'N'
 );
 
 create index users_login on users (login_u);
