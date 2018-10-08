@@ -14,7 +14,9 @@ In order to use USERS module, you need to have a MySQL database and the followin
 create table users (
     id integer auto_increment primary key,
     login char(30) character set utf8 not null,
+    login_u char(30) character set utf8 not null,  -- uppercase version
     email char(120) character set utf8,
+    email_u char(120) character set utf8,  -- uppercase version
     name char(60) character set utf8,
     passwd1 char(30) not null,
     passwd2 char(30) not null,
@@ -29,8 +31,8 @@ create table users (
     deleted char(1) not null    -- 'Y' / 'N'
 );
 
-create index users_login on users (login);
-create index users_email on users (email);
+create index users_login on users (login_u);
+create index users_email on users (email_u);
 
 
 -- user settings
