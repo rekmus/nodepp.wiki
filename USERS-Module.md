@@ -48,13 +48,12 @@ create table users_settings (
 -- user logins
 
 create table users_logins (
-    ip char(15),
+    sesid char(15) primary key,
     uagent char(120),
-    sesid char(15),
+    ip char(15),
     user_id integer not null,
     created datetime not null,
-    last_used datetime not null,
-    primary key (ip, uagent, sesid)
+    last_used datetime not null
 );
 
 
