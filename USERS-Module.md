@@ -63,8 +63,7 @@ create table users_logins (
 create table users_activations (
     linkkey char(30) primary key,
     user_id integer,
-    created datetime not null,
-    tries integer not null
+    created datetime not null
 );
 
 create index users_activations_uid on users_activations (user_id);
