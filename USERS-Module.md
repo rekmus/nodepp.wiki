@@ -66,8 +66,6 @@ create table users_activations (
     created datetime not null
 );
 
-create index users_activations_uid on users_activations (user_id);
-
 
 -- password resets
 
