@@ -25,4 +25,5 @@ APP_MIN_USERNAME_LEN|Minimum user name length for [USERS module](https://github.
 APP_MIN_PASSWORD_LEN|Minimum password length for [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|5
 APP_SESID_LEN|Session id length used in cookies|15
 APP_VERSION|Displayed at the beginning of the log|1.0
+APP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
