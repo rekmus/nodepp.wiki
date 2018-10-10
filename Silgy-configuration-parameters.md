@@ -59,7 +59,7 @@ dbName|MySQL database name when [DBMYSQL](https://github.com/silgy/silgy/wiki/Si
 dbPassword|MySQL database password when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
 dbPort|MySQL port number when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|0
 dbUser|MySQL databse user name when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
-httpPort|HTTP port to listen to|80
+httpPort|HTTP port to listen to. Ovewrittable by a command line argument.|80
 httpsPort|HTTPS port to listen to|443
 keyFile|Private key file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
 logCombined|0 = Common Log Format, 1 = Combined Log Format|0
