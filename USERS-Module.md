@@ -49,7 +49,7 @@ create table users_settings (
 
 create table users_logins (
     sesid char(15) primary key,
-    uagent char(120) not null,
+    uagent varchar(120) not null,
     ip char(15) not null,
     user_id integer not null,
     created datetime not null,
@@ -83,7 +83,7 @@ create index users_p_resets_uid on users_p_resets (user_id);
 create table users_messages (
     user_id integer,
     msg_id integer,
-    email char(120) character set utf8,
+    email varchar(120) character set utf8,
     message text character set utf8,    -- 64 kB limit
     created datetime not null,
     primary key (user_id, msg_id)
