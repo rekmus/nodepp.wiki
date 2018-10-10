@@ -29,11 +29,11 @@ Name|Description
 [REQ_BOT](https://github.com/silgy/silgy/wiki/REQ_BOT)|Answers whether request is from a bot
 [REQ_DATA](https://github.com/silgy/silgy/wiki/REQ_DATA)|Request payload
 [REQ_DELETE](https://github.com/silgy/silgy/wiki/REQ_DELETE)|Answers whether request method is DELETE
-[REQ_DSK](https://github.com/silgy/silgy/wiki/REQ_DSK)|Answers whether request is from desktop device
+[REQ_DSK](https://github.com/silgy/silgy/wiki/REQ_DSK)|Answers whether request is from desktop user agent
 [REQ_GET](https://github.com/silgy/silgy/wiki/REQ_GET)|Answers whether request method is GET
 [REQ_LANG](https://github.com/silgy/silgy/wiki/REQ_LANG)|User agent primary language
 [REQ_METHOD](https://github.com/silgy/silgy/wiki/REQ_METHOD)|Request method
-[REQ_MOB](https://github.com/silgy/silgy/wiki/REQ_MOB)|Answers whether request is from mobile device
+[REQ_MOB](https://github.com/silgy/silgy/wiki/REQ_MOB)|Answers whether request is from mobile user agent
 [REQ_POST](https://github.com/silgy/silgy/wiki/REQ_POST)|Answers whether request method is POST
 [REQ_PUT](https://github.com/silgy/silgy/wiki/REQ_PUT)|Answers whether request method is PUT
 [REQ_URI](https://github.com/silgy/silgy/wiki/REQ_URI)|Request URI
