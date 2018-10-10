@@ -20,7 +20,7 @@ create table users (
     name char(60) character set utf8,
     passwd1 char(30) not null,
     passwd2 char(30) not null,
-    about char(250) character set utf8,
+    about varchar(250) character set utf8,
     status tinyint not null,        -- 0 = inactive, 1 = active
     created datetime not null,
     last_login datetime,
@@ -40,7 +40,7 @@ create index users_email on users (email_u);
 create table users_settings (
     user_id integer,
     us_key char(15),
-    us_val char(60) character set utf8,
+    us_val varchar(250) character set utf8,
     primary key (user_id, us_key)
 );
 
