@@ -49,8 +49,8 @@ create table users_settings (
 
 create table users_logins (
     sesid char(15) primary key,
-    uagent char(120),
-    ip char(15),
+    uagent char(120) not null,
+    ip char(15) not null,
     user_id integer not null,
     created datetime not null,
     last_used datetime not null
@@ -61,7 +61,7 @@ create table users_logins (
 
 create table users_activations (
     linkkey char(30) primary key,
-    user_id integer,
+    user_id integer not null,
     created datetime not null
 );
 
@@ -70,7 +70,7 @@ create table users_activations (
 
 create table users_p_resets (
     linkkey char(30) primary key,
-    user_id integer,
+    user_id integer not null,
     created datetime not null,
     tries integer not null
 );
