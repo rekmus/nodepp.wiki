@@ -46,7 +46,7 @@ myParam2=someOtherValue
 
 Parameters are case sensitive.
 
-Apart from predefined parameters, you can add your own and read them in `app_init()` with [silgy_read_param()](https://github.com/silgy/silgy/wiki/silgy_read_param()).
+Apart from predefined parameters, you can add your own and read them in `app_init()` with [silgy_read_param_str()](https://github.com/silgy/silgy/wiki/silgy_read_param_str()) and [silgy_read_param_int()](https://github.com/silgy/silgy/wiki/silgy_read_param_int()).
 
 Parameter|Description|Default
 -----|-----|-----
@@ -66,3 +66,9 @@ logCombined|0 = Common Log Format, 1 = Combined Log Format|0
 logLevel|Log level corresponding to [logging macros](https://github.com/silgy/silgy#void-alwaysconst-char-str--void-errconst-char-str--void-warconst-char-str--void-infconst-char-str--void-dbgconst-char-str-): 0 = no log file, 1 = errors only, 2 = up to warnings, 3 = up to info, 4 = up to debug|3
 logToStdout|Log to stdout instead of a file|0
 test|When set to 1, there's a different behaviour when [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) is set, blocked IP list is ignored, as well as Upgrade-Insecure-Requests, and there's `_t` attached to a log file name|0
+usersRequireAccountActivation|Require user account activation via link emailed to user|0
+watcherLogLevel|Log level for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|0
+watcherLogToStdout|Log to stdout for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|0
+watcherLogRestart|Log level for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher) if restart is performed|3
+watcherStartCmd|Start command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystart
+watcherStopCmd|Stop command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystop
