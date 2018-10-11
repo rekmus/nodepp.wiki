@@ -71,6 +71,7 @@ Name|Description
 
 Name|Description
 ----|----
+[silgy_usr_activate](https://github.com/silgy/silgy/wiki/silgy_usr_activate)|Activates user account
 [silgy_usr_create_account](https://github.com/silgy/silgy/wiki/silgy_usr_create_account)|Creates user account
 [silgy_usr_email_registered](https://github.com/silgy/silgy/wiki/silgy_usr_email_registered)|Checks whether email is already registered
 [silgy_usr_login](https://github.com/silgy/silgy/wiki/silgy_usr_login)|Logs user in
