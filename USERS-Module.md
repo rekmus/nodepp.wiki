@@ -27,7 +27,7 @@ create table users (
     visits integer not null,
     settings integer not null,
     ula_time datetime,              -- unsuccessful login attempt time
-    ula_cnt integer not null,       -- and count
+    ula_cnt tinyint not null,       -- and count
     deleted char(1) not null        -- 'Y' / 'N'
 );
 
