@@ -115,9 +115,9 @@ mysql -u tfb --password=tfb
 create database tfb;
 quit
 ```
-6. Create tables. Save the SQL script from above to users_tables.sql file, and:
+6. Create tables. Save the SQL script from above to `users.sql` file, and:
 ```
-mysql -u tfb --password=tfb tfb < users_tables.sql
+mysql -u tfb --password=tfb tfb < users.sql
 ```
 
 ## Compilation script
