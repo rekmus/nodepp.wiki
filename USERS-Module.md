@@ -6,7 +6,7 @@ In order to use USERS module, you need to have a MySQL database and the followin
 
 ```sql
 -- ----------------------------------------------------------------------------
--- User tables
+-- Silgy user tables
 -- ----------------------------------------------------------------------------
 
 -- users
