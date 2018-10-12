@@ -62,7 +62,8 @@ create table users_logins (
 create table users_activations (
     linkkey char(30) primary key,
     user_id integer not null,
-    created datetime not null
+    created datetime not null,
+    activated char(1) not null
 );
 
 
