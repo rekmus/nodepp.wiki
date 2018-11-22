@@ -1,6 +1,6 @@
 I assume that you know how to log in to your Linux. If not, and you're on Windows, like me, I recommend installing [PuTTY](https://www.putty.org/) and [WinSCP](https://winscp.net/eng/index.php).
 
-I've managed to produce a **[step by step video tutorial](https://www.youtube.com/watch?v=OtatIkHQAzs)** on how to set Silgy Hello World up on a **free AWS EC2 instance**. It shows AWS part (creating an instance, assigning public IP address, connecting to it via WinSCP and PuTTY) as well as the below steps. Note, that Silgy has evolved since the video had been made, so there are small differences: `src` directory was split between `src` and `lib` and starting script is now called `silgy`. Also, starting script now uses port 8080, so there's no need to run it with sudo.
+I've managed to produce a **[step by step video tutorial](https://www.youtube.com/watch?v=OtatIkHQAzs)** on how to set Silgy Hello World up on a **free AWS EC2 instance**. It shows AWS part (creating an instance, assigning public IP address, connecting to it via WinSCP and PuTTY) as well as the below steps. Note, that Silgy evolved since the video had been made, so there are small differences: `src` directory was split between `src` and `lib` and starting script is now called `silgy`. Also, starting script now uses port 8080, so there's no need to run it with sudo.
 
 ### 0. Install C++ compiler
 ```source.sh
