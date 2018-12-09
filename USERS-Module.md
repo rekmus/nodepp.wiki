@@ -40,7 +40,8 @@ Both [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#db
 
 echo Making silgy_app...
 
-g++ silgy_app.cpp silgy_eng.c silgy_lib.c silgy_usr.c \
+g++ silgy_app.cpp \
+../lib/silgy_eng.c ../lib/silgy_lib.c ../lib/silgy_usr.c \
 -s -O3 \
 -D DBMYSQL -D USERS \
 -I/usr/include/mysql55 \
