@@ -27,6 +27,10 @@ Sample service module is [pretty simple](https://github.com/silgy/silgy/blob/mas
 
 Note that mq is only available on Linux/UNIX platforms. I'm experimenting with Windows IPC, however it's not ready yet.
 
+### ASYNC_AUSES
+
+Share application user session (auses) between main (gateway) and service modules.
+
 ### BLACKLISTAUTOUPDATE
 Automatically add malicious IPs to the file defined in *blockedIPList*.
 
