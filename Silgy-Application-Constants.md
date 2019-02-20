@@ -11,7 +11,7 @@ Macro|Description|Default
 APP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
 APP_ASYNC_ID|Unique integer needed when there's more than one Silgy application using [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#async) on the same machine|
 APP_ASYNC_MQ_MAXMSG|Max messages in message queue|10
-APP_ASYNC_REQ_MSG_SIZE|Request message size|4096
+APP_ASYNC_REQ_MSG_SIZE|Request message size|8192
 APP_ASYNC_RES_MSG_SIZE|Response message size|8192
 APP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
 APP_DEF_AUTH_LEVEL|Default authorization level, see [silgy_set_auth_level](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_ANONYMOUS
