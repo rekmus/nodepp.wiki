@@ -22,7 +22,7 @@ else if ( !CALL_REST_STATUS_OK )
 {
     WAR("getAccount status %d", CALL_REST_STATUS);
     OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
-    return ERR_REMOTE_CALL;
+    return ERR_REMOTE_CALL_STATUS;
 }
 
 // OK
