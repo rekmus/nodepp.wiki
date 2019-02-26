@@ -18,7 +18,7 @@ if ( !CALL_REST(json_req, json_res, "POST", "example.com:8888/api/v1.0/accounts/
     OUT("getAccount call failed");
     return ERR_REMOTE_CALL;
 }
-else if ( CALL_REST_STATUS != 200 )
+else if ( !CALL_REST_STATUS_OK )
 {
     WAR("getAccount status %d", CALL_REST_STATUS);
     OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(json_res));
