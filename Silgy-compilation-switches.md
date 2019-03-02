@@ -111,6 +111,16 @@ Note 2. Memory requirements heavily depend on your application profile, particul
 Memory: 13 216 kB (12.91 MB / 0.01 GB)
 ```
 
+### MSG_FORMAT_JSON
+By default, OUT_MSG_DESCRIPTION() macro sends message description to the browser in pipe-delimited format:
+```
+code|category|message
+```
+When this flag is set, it sends it in the following format:
+```
+{"code":0,"category":"OK","message":"OK"}
+```
+
 ### NO_IDENTITY
 By default Silgy introduces itself in HTTP headers, with `Server: Silgy`. Use this flag to disable this.
 
