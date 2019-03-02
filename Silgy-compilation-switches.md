@@ -2,7 +2,8 @@ Because speed is Silgy's priority, every possible decision is taken at a compile
 
 Add your switches to [m](https://github.com/silgy/silgy/blob/master/src/m) before compilation, i.e.:
 ```
-g++ silgy_app.cpp silgy_eng.c silgy_lib.c \
+g++ silgy_app.cpp \
+..\lib\silgy_eng.c ..\lib\silgy_lib.c \
 -s -O3 \
 -D MEM_SMALL -D HTTPS -D DBMYSQL ...
 ```
@@ -68,7 +69,8 @@ sudo yum install openssl-devel
 
 3. Add -D HTTPS and OpenSSL libraries to [m](https://github.com/silgy/silgy/blob/master/src/m), so it would look like this:
 ```
-g++ silgy_app.cpp silgy_eng.c silgy_lib.c \
+g++ silgy_app.cpp \
+..\lib\silgy_eng.c ..\lib\silgy_lib.c \
 -s -O3 \
 -D HTTPS \
 -lssl -lcrypto \
@@ -78,7 +80,8 @@ g++ silgy_app.cpp silgy_eng.c silgy_lib.c \
 ### ICONV
 Enable [silgy_convert()](https://github.com/silgy/silgy/wiki/silgy_convert). On Windows, you also need to add iconv library to [m.bat](https://github.com/silgy/silgy/blob/master/src/m.bat):
 ```
-g++ silgy_app.cpp silgy_eng.c silgy_lib.c ^
+g++ silgy_app.cpp ^
+..\lib\silgy_eng.c ..\lib\silgy_lib.c ^
 -s -O3 ^
 -D MEM_SMALL -D ICONV ^
 -lws2_32 -lpsapi -liconv ^
@@ -94,14 +97,16 @@ Sets the memory model.
 
 macro|max connections|max user sessions|recommended memory
 -----|--------------:|----------------:|-----------------:
-MEM_SMALL (default)|50|10|1GB
-MEM_MEDIUM|500|100|2GB
-MEM_BIG|2500|500|4GB
-MEM_HUGE|10000|2000|>4GB
+MEM_SMALL (default)|20|10|1GB
+MEM_MEDIUM|200|100|2GB
+MEM_BIG|1000|500|4GB
+MEM_HUGE|5000|2500|>4GB
 
 When all the connections or sessions are taken, the next request will receive status 503.
 
-Note that memory requirements heavily depend on your application profile, particularily on how much data you want to store in each user session. Current memory usage is printed at the beginning and at the end of each log file, like this:
+Note 1. Max connections will never exceed FD_SETSIZE-2.
+
+Note 2. Memory requirements heavily depend on your application profile, particularily on how much data you want to store in each user session. Current memory usage is printed at the beginning and at the end of each log file, like this:
 ```
 Memory: 13 216 kB (12.91 MB / 0.01 GB)
 ```
