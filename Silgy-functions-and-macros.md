@@ -147,6 +147,7 @@ Name|Description
 [silgy_filter_strict](https://github.com/silgy/silgy/wiki/silgy_filter_strict)|Converts string to be suitable for a file name
 [silgy_html_esc](https://github.com/silgy/silgy/wiki/silgy_html_esc)|HTML-escapes string
 [silgy_html_unesc](https://github.com/silgy/silgy/wiki/silgy_html_unesc)|HTML-unescapes string
+[silgy_message](https://github.com/silgy/silgy/wiki/silgy_message)|Returns an error message
 [silgy_minify](https://github.com/silgy/silgy/wiki/silgy_minify)|Minifies CSS or JS
 [silgy_random](https://github.com/silgy/silgy/wiki/silgy_random)|Generates random string
 [silgy_sql_esc](https://github.com/silgy/silgy/wiki/silgy_sql_esc)|SQL-escapes string
