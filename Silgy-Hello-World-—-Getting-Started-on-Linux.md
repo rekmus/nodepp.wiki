@@ -7,12 +7,14 @@ I've managed to produce a **[step by step video tutorial](https://www.youtube.co
 sudo yum install gcc-c++
 ```
 
-### 1. In your $HOME, create a project directory, i.e. web:  
+### 1. In your $HOME, create project directory, i.e. `web`:  
 ```source.sh
 mkdir web
 ```
 
-### 2. Unpack all the files from this repo to your project directory. On Windows, you can click **Clone or download** button, then ZIP version, unpack it locally and copy everything to your instance — I use WinSCP for this.
+### 2. Unpack all the files from this repo to your project directory
+
+On Windows, you can click **Clone or download** button, then ZIP version, unpack it locally and copy everything to your instance — I use WinSCP for this.
 
 Back to terminal window and **m** and **silgy** scripts must have executable flag turned on:
 ```source.sh
