@@ -23,9 +23,15 @@ void silgy_app_continue(int ci, const char *data)
     else if ( SVC("getCustomer") )
     {
         if ( ASYNC_ERR_CODE == ERR_ASYNC_TIMEOUT )
-            OUT("<p>Timeout</p>");
+        {
+            OUT("<p>getCustomer timeout</p>");
+            RES_STATUS(500);
+        }
         else if ( ASYNC_ERR_CODE == ERR_REMOTE_CALL )
-            OUT("<p>Call failed</p>");
+        {
+            OUT("<p>getCustomer call failed</p>");
+            RES_STATUS(500);
+        }
         else if ( ASYNC_ERR_CODE == ERR_REMOTE_CALL_STATUS )
             OUT("<p>Call response status wasn't successful</p>");
         else if ( ASYNC_ERR_CODE == OK )
