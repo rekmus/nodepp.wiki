@@ -24,4 +24,11 @@ The easiest way to complete this might be by opening new [silgy_app.cpp](https:/
 * `app_uses_reset` → `silgy_app_session_done`
 * `app_done` → `silgy_app_done`
 
+2. In `silgy_app_main` replace return values with corresponding [RES_STATUS()](https://github.com/silgy/silgy/wiki/RES_STATUS), i.e.:
+
+```source.c++
+return ERR_NOT_FOUND;  // old code
+RES_STATUS(404);  // new code
+```
+
 ## silgy_services.cpp
