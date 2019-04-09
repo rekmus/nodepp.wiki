@@ -2,7 +2,7 @@
 
 ### Description
 
-Called after [CALL_ASYNC()](https://github.com/silgy/silgy/wiki/CALL_ASYNC) when response has been received from the silgy_svc process. *data* is the data returned from the async service. silgy_app_continue is the last stop before building HTTP response header and writing response back to user agent.
+Called after [CALL_ASYNC()](https://github.com/silgy/silgy/wiki/CALL_ASYNC) when response has been received from the silgy_svc process. *data* is the data returned from the async service. `silgy_app_continue` is the last stop before building HTTP response header and writing response back to user agent.
 
 ### Returns
 
@@ -10,6 +10,19 @@ None
 
 ### Example
 ```source.c++
+void silgy_app_continue(int ci, const char *data)
+{
+    if ( ASYNC_ERR_CODE == ERR_ASYNC_TIMEOUT )
+        OUT("<p>Timeout</p>");
+    else if ( ASYNC_ERR_CODE == ERR_REMOTE_CALL )
+        OUT("<p>Call failed</p>");
+    else if ( ASYNC_ERR_CODE == ERR_REMOTE_CALL_STATUS )
+        OUT("<p>Call response status wasn't successful</p>");
+    else if ( ASYNC_ERR_CODE == OK )
+        OUT("<p>%s</p>", data);
+
+    gen_footer(ci);
+}
 ```
 
 ### Notes
