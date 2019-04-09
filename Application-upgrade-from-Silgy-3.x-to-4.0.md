@@ -33,4 +33,13 @@ RES_STATUS(404);  // new code
 
 3. `app_uses_reset` was using user session index (`usi`). Now `silgy_app_session_done` uses connection index (`ci`), so you can use `US` and `AUS` macros like in any other function. Additionally, you don't need to reset any data in engine session (`US`) as this will be zero-ed by the engine.
 
+4. If you were using `app_gen_page_msg` to render your own custom error page, it's now
+
+```source.c++
+void silgy_app_error_page(int ci, int code);
+```
+and requires APP_ERROR_PAGE to be defined.
+
+5. If you were using `app_get_msg_str` to generate your custom error messages, you now need to add them in `silgy_app_init` using [silgy_add_message()](https://github.com/silgy/silgy/wiki/silgy_add_message).
+
 ## silgy_services.cpp
