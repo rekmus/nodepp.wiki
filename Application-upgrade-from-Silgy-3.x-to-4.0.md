@@ -8,10 +8,14 @@ Silgy started in 2015 as a backbone for my web application and has since evolved
 
 If you had any trouble with this process, I'll gladly help at silgy.help@gmail.com.
 
+Most application will probably require only first two steps.
+
 ## silgy_app.cpp
 
 1. Engine callbacks names & signatures
 
-* 
+The easiest way to complete this might be by opening new [silgy_app.cpp](https://github.com/silgy/silgy/blob/v4.0/src/silgy_app.cpp) and copying and pasting new functions' names with their signatures.
+
+* int app_process_req(int ci) → void silgy_app_main(int ci)
 
 ## silgy_services.cpp
