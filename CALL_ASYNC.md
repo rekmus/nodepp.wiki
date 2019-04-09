@@ -4,7 +4,7 @@
 
 Calls *service* defined in [silgy_svc.cpp](https://github.com/silgy/silgy/blob/master/src/silgy_svc.cpp) with default timeout (ASYNC_DEF_TIMEOUT, currently 30 seconds). When the response arrives or timeout passes, [silgy_app_continue()](https://github.com/silgy/silgy/wiki/silgy_app_continue) will be called with the same *service* ‒ to be checked with [SVC](https://github.com/silgy/silgy/wiki/SVC).
 
-Timeout refers to the maximum time the engine will be waiting for a response, and not to the ASYNC_CALL itself, as it places request in the message queue opened in non-blocking mode and returns immediately.
+Timeout refers to the maximum time the engine will be waiting for a response, and not to the CALL_ASYNC itself, as it places request in the message queue opened in non-blocking mode and returns immediately.
 
 ### Returns
 
