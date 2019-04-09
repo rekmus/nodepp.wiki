@@ -1,3 +1,7 @@
+## 5 steps to Silgy 4.0
+
+Silgy 4.0 API is more clear and consistent than the previous one. But it also means that it's not backward compatible. Differences are slight but nevertheless the applications need to be converted.
+
 This is the short guide to help you with converting existing Silgy application to version 4.0.
 
 Silgy started in 2015 as a backbone for my web application and has since evolved to a more serious framework. I've written about a dozen other applications with Silgy and I believe it's now mature enough and that it was right thing to do, that is ‒ to rethink its API to be more clear, consistent and easy googleable.
@@ -5,5 +9,9 @@ Silgy started in 2015 as a backbone for my web application and has since evolved
 If you had any trouble with this process, I'll gladly help at silgy.help@gmail.com.
 
 ## silgy_app.cpp
+
+1. Engine callbacks names & signatures
+
+* 
 
 ## silgy_services.cpp
