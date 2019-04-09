@@ -40,6 +40,6 @@ void silgy_app_error_page(int ci, int code);
 ```
 and requires APP_ERROR_PAGE to be defined.
 
-5. If you were using `app_get_msg_str` to generate your custom error messages, you now need to add them in `silgy_app_init` using [silgy_add_message()](https://github.com/silgy/silgy/wiki/silgy_add_message).
+5. If you were using `app_get_msg_str` to generate your custom error messages, you now need to add them in [silgy_app_init()](https://github.com/silgy/silgy/wiki/silgy_app_init) using [silgy_add_message()](https://github.com/silgy/silgy/wiki/silgy_add_message).
 
 ## silgy_services.cpp
