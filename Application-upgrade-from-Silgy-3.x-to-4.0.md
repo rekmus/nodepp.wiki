@@ -1,6 +1,6 @@
-This is a short guide to help with converting existing Silgy application to version 4.0.
+This is the short guide to help you with converting existing Silgy application to version 4.0.
 
-Silgy started in 2015 as a backbone for my web application and has since evolved to a more serious framework. I believe it was a right thing to do, that is ‒ to rethink its API to be more clear and consistent.
+Silgy started in 2015 as a backbone for my web application and has since evolved to a more serious framework. I've written about a dozen other applications with Silgy and I believe it's now mature enough and that it was right thing to do, that is ‒ to rethink its API to be more clear, consistent and easy googleable.
 
 If you had any trouble with this process, I'll gladly help at silgy.help@gmail.com.
 
