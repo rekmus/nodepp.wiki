@@ -33,8 +33,18 @@ quit
 mysql -u tfb --password=tfb tfb < users.sql
 ```
 
+## silgy_app.h
+
+Both [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) and [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) switches must be defined:
+
+```source.c++
+#define DBMYSQL
+#define USERS
+```
+
 ## Compilation script
-Both [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) and [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) switches must be present. Also, you need to add MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
+
+Add MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
 ```sh
 #!/bin/sh
 
