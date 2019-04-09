@@ -31,4 +31,6 @@ return ERR_NOT_FOUND;  // old code
 RES_STATUS(404);  // new code
 ```
 
+3. 'app_uses_reset' was using user session index (`usi`). Now `silgy_app_session_done` uses connection index (`ci`), so you can use `US` and `AUS` macros like in any other function. Additionally, you don't need to reset any data in engine session (`US`) as this will be zero-ed by the engine.
+
 ## silgy_services.cpp
