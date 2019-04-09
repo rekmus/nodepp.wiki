@@ -81,6 +81,7 @@ Name|Description
 [CALL_ASYNC_NR](https://github.com/silgy/silgy/wiki/CALL_ASYNC_NR)|Calls asynchronous service without response
 [CALL_ASYNC_TM](https://github.com/silgy/silgy/wiki/CALL_ASYNC_TM)|Calls asynchronous service with specific timeout
 [SVC](https://github.com/silgy/silgy/wiki/SVC)|Compares service name with string
+[ASYNC_ERR_CODE](https://github.com/silgy/silgy/wiki/ASYNC_ERR_CODE)|Error code passed from CALL_ASYNC
 
 
 ## Users
