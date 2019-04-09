@@ -2,6 +2,7 @@
 
 Name|Description
 ----|----
+[silgy_add_message](https://github.com/silgy/silgy/wiki/silgy_add_message)|Adds error message
 [silgy_add_to_static_res](https://github.com/silgy/silgy/wiki/silgy_add_to_static_res)|Adds string to static resources
 [silgy_read_param_int](https://github.com/silgy/silgy/wiki/silgy_read_param_int)|Reads integer parameter from silgy.conf
 [silgy_read_param_str](https://github.com/silgy/silgy/wiki/silgy_read_param_str)|Reads string parameter from silgy.conf
@@ -149,6 +150,7 @@ Name|Description
 [silgy_html_esc](https://github.com/silgy/silgy/wiki/silgy_html_esc)|HTML-escapes string
 [silgy_html_unesc](https://github.com/silgy/silgy/wiki/silgy_html_unesc)|HTML-unescapes string
 [silgy_message](https://github.com/silgy/silgy/wiki/silgy_message)|Returns an error message
+[silgy_message_lang](https://github.com/silgy/silgy/wiki/silgy_message_lang)|Returns an error message in User Agent primary language
 [silgy_minify](https://github.com/silgy/silgy/wiki/silgy_minify)|Minifies CSS or JS
 [silgy_random](https://github.com/silgy/silgy/wiki/silgy_random)|Generates random string
 [silgy_sql_esc](https://github.com/silgy/silgy/wiki/silgy_sql_esc)|SQL-escapes string
