@@ -2,9 +2,15 @@
 
 ### Description
 
+Called when closing anonymous user session.
+
+After calling this function the session memory will be zero-ed, so there's no need to clear user session members here.
+
+There's no guarantee that *ci* indicates the actual connection, as it may be called well after user agent had disconnected (as timeouted session). It's provided only for a convenience, to be able to use usual macros accessing session data, i.e. [US](https://github.com/silgy/silgy/wiki/US), [AUS](https://github.com/silgy/silgy/wiki/AUS).
 
 ### Returns
 
+None
 
 ### Example
 ```source.c++
