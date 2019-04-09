@@ -6,6 +6,8 @@ Called after [CALL_ASYNC()](https://github.com/silgy/silgy/wiki/CALL_ASYNC) when
 
 [SVC](https://github.com/silgy/silgy/wiki/SVC) macro can be used for dispatching.
 
+[ASYNC_ERR_CODE](https://github.com/silgy/silgy/wiki/ASYNC_ERR_CODE) can be used to determine the error code set by the service.
+
 ### Returns
 
 None
