@@ -34,7 +34,7 @@ mysql -u tfb --password=tfb tfb < users.sql
 ```
 
 ## Compilation script
-Both [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) and [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switches must be present. Also, you need to add [silgy_usr.c](https://github.com/silgy/silgy/blob/master/src/silgy_usr.c) to compilation, and MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
+Both [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) and [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) switches must be present. Also, you need to add MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
 ```sh
 #!/bin/sh
 
@@ -43,7 +43,6 @@ echo Making silgy_app...
 g++ silgy_app.cpp \
 ../lib/silgy_eng.c ../lib/silgy_lib.c ../lib/silgy_usr.c \
 -s -O3 \
--D DBMYSQL -D USERS \
 -I/usr/include/mysql55 \
 -L/usr/lib64/mysql -lmysqlclient \
 -o ../bin/silgy_app
@@ -59,11 +58,19 @@ Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_log
 * Adds record to users_logins table,
 * Adds **ls** cookie to the response,
 * Updates users.visits and users.last_login.
+
 ### Keep Me Logged In
+
 Adding *keep=on* to the login request will set **ls** cookie expiration to date to +30 days. Therefore — until you call [silgy_usr_logout()](https://github.com/silgy/silgy/wiki/silgy_usr_logout) — every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as "logged in". Note that silgy_usr_logout() removes all records that belong to the user so it will log them out from every device.
+
 ### Otherwise
+
 Without *keep=on* cookie does not have expiration time, so by default it will expire by the end of the current browser session.
+
 ### Caching
+
 Logged in sessions are cached for 30 minutes after last activity. Within this range there is no need to query users_logins table.
+
 ### Unsuccessful logins
+
 Unsuccessful login count and time is stored in `users.ula_cnt` and `users.ula_time`. User can try 3 times without negative consequences. Then, to prevent brute-force attacks, the fourth attempt requires waiting for 1 minute, fifth — for 10 minutes, sixth — for 1 hour.
