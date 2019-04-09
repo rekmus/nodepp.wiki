@@ -2,7 +2,7 @@
 
 ### Description
 
-Adds error message. It then can be retrieved with [silgy_message](https://github.com/silgy/silgy/wiki/silgy_message) and [silgy_message_lang](https://github.com/silgy/silgy/wiki/silgy_message_lang). *lang* and *message* have to be the NULL-terminated strings.
+Adds error message. It then can be retrieved with [silgy_message](https://github.com/silgy/silgy/wiki/silgy_message) and [silgy_message_lang](https://github.com/silgy/silgy/wiki/silgy_message_lang).
 
 ### Returns
 
