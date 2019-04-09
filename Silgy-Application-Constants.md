@@ -31,3 +31,6 @@ APP_SESID_LEN|Session id length used in cookies|15
 APP_VERSION|Displayed at the beginning of the log|1.0
 APP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
+CONN_TIMEOUT|Connection timeout (seconds)|180
+LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
+USES_TIMEOUT|Anonymous session timeout (seconds)|300
