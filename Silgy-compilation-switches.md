@@ -1,21 +1,19 @@
 Because speed is Silgy's priority, every possible decision is taken at a compile time rather than at runtime. Therefore, unless you specify you want to use some features, they won't be in your executable.
 
-Add your switches to [m](https://github.com/silgy/silgy/blob/master/src/m) before compilation, i.e.:
-```
-g++ silgy_app.cpp \
-..\lib\silgy_eng.c ..\lib\silgy_lib.c \
--s -O3 \
--D MEM_SMALL -D HTTPS -D DBMYSQL ...
-```
-
-or
-
-**Starting from version 3.6 you can define the switches in [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h) instead, without modifying the m script.**
+Define the switches in [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h):
 
 ```source.c++
 #define HTTPS
 #define DBMYSQL
 ```
+
+### APP_ERROR_PAGE
+Render your own error page. You also need to define:
+
+```source.c++
+void silgy_app_error_page(int ci, int code)
+```
+in `silgy_app.cpp`.
 
 ### ASYNC
 Enable asynchronous module.
@@ -81,9 +79,8 @@ g++ silgy_app.cpp \
 Enable [silgy_convert()](https://github.com/silgy/silgy/wiki/silgy_convert). On Windows, you also need to add iconv library to [m.bat](https://github.com/silgy/silgy/blob/master/src/m.bat):
 ```
 g++ silgy_app.cpp ^
-..\lib\silgy_eng.c ..\lib\silgy_lib.c ^
+..\lib\silgy_eng.c ..\lib\silgy_lib.c ..\lib\silgy_usr.c ^
 -s -O3 ^
--D MEM_SMALL -D ICONV ^
 -lws2_32 -lpsapi -liconv ^
 -o silgy_app ^
 -static
