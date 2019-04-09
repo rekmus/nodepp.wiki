@@ -2,9 +2,11 @@
 
 ### Description
 
+Called when new anonymous user session starts.
 
 ### Returns
 
+*true* if everything OK. Returning *false* will cause the session to be closed and [silgy_app_session_done()](https://github.com/silgy/silgy/wiki/silgy_app_session_done) will be called. Response status will be set to 500.
 
 ### Example
 ```source.c++
