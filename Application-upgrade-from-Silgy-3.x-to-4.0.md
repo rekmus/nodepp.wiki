@@ -8,7 +8,7 @@ Silgy started in 2015 as a backbone for my web application and has since evolved
 
 If you had any trouble with this process, I'll gladly help at silgy.help@gmail.com.
 
-Most application will probably require only first two steps.
+Most applications will probably require only first two steps.
 
 ## silgy_app.cpp
 
@@ -16,6 +16,12 @@ Most application will probably require only first two steps.
 
 The easiest way to complete this might be by opening new [silgy_app.cpp](https://github.com/silgy/silgy/blob/v4.0/src/silgy_app.cpp) and copying and pasting new functions' names with their signatures.
 
-* int app_process_req(int ci) → void silgy_app_main(int ci)
+* `app_process_req` → `silgy_app_main`
+* `app_async_done` → `silgy_app_continue`
+* `app_init` → `silgy_app_init`
+* `app_uses_init` → `silgy_app_session_init`
+* `app_luses_init` → `silgy_app_user_login`
+* `app_uses_reset` → `silgy_app_session_done`
+* `app_done` → `silgy_app_done`
 
 ## silgy_services.cpp
