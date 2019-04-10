@@ -15,7 +15,6 @@ Most applications will probably require only the first three steps.
     The easiest way to complete this might be by opening new [silgy_app.cpp](https://github.com/silgy/silgy/blob/v4.0/src/silgy_app.cpp) and copying and pasting new functions' names with their signatures.
 
     * `app_process_req` → `silgy_app_main`
-    * `app_async_done` → `silgy_app_continue`
     * `app_init` → `silgy_app_init`
     * `app_uses_init` → `silgy_app_session_init`
     * `app_luses_init` → `silgy_app_user_login`
@@ -51,4 +50,29 @@ Most applications will probably require only the first three steps.
 
 1. If you were using `app_get_msg_str()` to provide your error messages, you now need to add them in [silgy_app_init()](https://github.com/silgy/silgy/wiki/silgy_app_init) using [silgy_add_message()](https://github.com/silgy/silgy/wiki/silgy_add_message).
 
-## silgy_services.cpp
+
+## ASYNC
+
+If you are using ASYNC module, there are couple of additional steps:
+
+### silgy_app
+
+1. Rename **app_async_done** to **[silgy_app_continue](https://github.com/silgy/silgy/wiki/silgy_app_continue)**.
+
+1. Replace macro `S` with [SVC](https://github.com/silgy/silgy/wiki/SVC).
+
+1. Replace `err_code` with `ASYNC_ERR_CODE`.
+
+### silgy_svc
+
+1. Rename **silgy_services.cpp** to **silgy_svc.cpp**. Remember about [ms](https://github.com/silgy/silgy/blob/master/src/ms) script.
+
+1. Rename engine callbacks & update signatures
+
+    * `services_init` → `silgy_svc_init`
+    * `service_app_process_req` → `silgy_svc_main`
+    * `services_done` → `silgy_svc_done`
+
+1. Replace macro `S` with [SVC](https://github.com/silgy/silgy/wiki/SVC).
+
+1. Replace returns with setting the ASYNC_ERR_CODE.
