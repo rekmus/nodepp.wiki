@@ -1,4 +1,4 @@
-﻿﻿### `bool REQ(const char *string)`
+﻿### `bool REQ(const char *string)`
 
 ### Description
 
