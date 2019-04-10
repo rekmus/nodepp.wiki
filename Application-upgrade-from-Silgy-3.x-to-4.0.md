@@ -10,7 +10,7 @@ Most applications will probably require only the first three steps.
 
 ## silgy_app.cpp
 
-1. Engine callbacks names & signatures
+1. Rename engine callbacks & update signatures
 
     The easiest way to complete this might be by opening new [silgy_app.cpp](https://github.com/silgy/silgy/blob/v4.0/src/silgy_app.cpp) and copying and pasting new functions' names with their signatures.
 
@@ -35,13 +35,13 @@ Most applications will probably require only the first three steps.
 
 1. If you were using `app_gen_page_msg()` to render your own custom error page, you need now to define:
 
-```source.c++
-void silgy_app_error_page(int ci, int code)
-{
-    // your code here
-}
-```
-You also need to add APP_ERROR_PAGE switch to `silgy_app.h`.
+    ```source.c++
+    void silgy_app_error_page(int ci, int code)
+    {
+        // your code here
+    }
+    ```
+    You also need to add APP_ERROR_PAGE switch to `silgy_app.h`.
 
 1. If you were using `app_get_msg_str()` to supply your error messages, you now need to add them in [silgy_app_init()](https://github.com/silgy/silgy/wiki/silgy_app_init) using [silgy_add_message()](https://github.com/silgy/silgy/wiki/silgy_add_message).
 
