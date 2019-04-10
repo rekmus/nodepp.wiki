@@ -54,7 +54,7 @@ There are two data sets holding session information:
     } usession_t;
     ```
 
-Structure members can be accessed using [US](https://github.com/silgy/silgy/wiki/US) macro.
+    Structure members can be accessed using [US](https://github.com/silgy/silgy/wiki/US) macro.
 
 2. Application, defined in silgy_app.h
 
@@ -66,7 +66,7 @@ Structure members can be accessed using [US](https://github.com/silgy/silgy/wiki
 
     This part is meant to be extended by a framework user.
 
-Structure members can be accessed using [AUS](https://github.com/silgy/silgy/wiki/AUS) macro.
+    Structure members can be accessed using [AUS](https://github.com/silgy/silgy/wiki/AUS) macro.
 
 ## ASYNC requests
 
