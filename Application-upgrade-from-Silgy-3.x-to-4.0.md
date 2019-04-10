@@ -75,4 +75,4 @@ If you are using ASYNC module, there are couple of additional steps:
 
 1. Replace macro `S` with [SVC](https://github.com/silgy/silgy/wiki/SVC).
 
-1. Replace returns with setting the ASYNC_ERR_CODE.
+1. Replace silgy_svc_main's returns with setting the ASYNC_ERR_CODE.
