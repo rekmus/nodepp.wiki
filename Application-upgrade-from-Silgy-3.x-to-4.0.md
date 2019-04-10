@@ -12,24 +12,24 @@ Most applications will probably require only the first three steps.
 
 1. Engine callbacks names & signatures
 
-The easiest way to complete this might be by opening new [silgy_app.cpp](https://github.com/silgy/silgy/blob/v4.0/src/silgy_app.cpp) and copying and pasting new functions' names with their signatures.
+    The easiest way to complete this might be by opening new [silgy_app.cpp](https://github.com/silgy/silgy/blob/v4.0/src/silgy_app.cpp) and copying and pasting new functions' names with their signatures.
 
-* `app_process_req` → `silgy_app_main`
-* `app_async_done` → `silgy_app_continue`
-* `app_init` → `silgy_app_init`
-* `app_uses_init` → `silgy_app_session_init`
-* `app_luses_init` → `silgy_app_user_login`
-* `app_uses_reset` → `silgy_app_session_done`
-* `app_done` → `silgy_app_done`
+    * `app_process_req` → `silgy_app_main`
+    * `app_async_done` → `silgy_app_continue`
+    * `app_init` → `silgy_app_init`
+    * `app_uses_init` → `silgy_app_session_init`
+    * `app_luses_init` → `silgy_app_user_login`
+    * `app_uses_reset` → `silgy_app_session_done`
+    * `app_done` → `silgy_app_done`
 
 1. You need to add a definition for [silgy_app_user_logout()](https://github.com/silgy/silgy/wiki/silgy_app_user_logout).
 
 1. In `silgy_app_main` replace return values with corresponding [RES_STATUS()](https://github.com/silgy/silgy/wiki/RES_STATUS), i.e.:
 
-```source.c++
-return ERR_NOT_FOUND;  // old code
-RES_STATUS(404);       // new code
-```
+    ```source.c++
+    return ERR_NOT_FOUND;  // old code
+    RES_STATUS(404);       // new code
+    ```
 
 1. `app_uses_reset` was using user session index (`usi`). Now `silgy_app_session_done` uses connection index (`ci`), so you can use `US` and `AUS` macros like in any other function. Additionally, you don't need to reset any data in engine session (`US`) as this will be zero-ed by the engine.
 
