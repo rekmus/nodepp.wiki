@@ -76,6 +76,8 @@ These terms are used to indicate session state change.
 
 * Downgrade means switching the session state back to *anonymous*. The engine then calls [silgy_app_user_logout()](https://github.com/silgy/silgy/wiki/silgy_app_user_logout).
 
+[LOGGED](https://github.com/silgy/silgy/wiki/LOGGED) macro can be used to check whether current session is in *logged in* state.
+
 ## ASYNC requests
 
 Engine user session is always shared between the master (gateway) process (silgy_app) and the services (silgy_svc). For the application part to be shared, ASYNC_AUSES needs to be defined in silgy_app.h. In this case, make sure the message queue buffers are large enough if your ausession_t is large. Those can be set using APP_ASYNC_REQ_MSG_SIZE and APP_ASYNC_RES_MSG_SIZE.
