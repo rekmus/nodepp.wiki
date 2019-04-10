@@ -1,4 +1,4 @@
-### `AUS`
+### `ausession_t AUS`
 
 ### Description
 
