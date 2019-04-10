@@ -1,4 +1,4 @@
-﻿### `bool LOGGED`
+### `bool LOGGED`
 
 ### Description
 

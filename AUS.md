@@ -1,4 +1,4 @@
-﻿﻿### `AUS`
+### `AUS`
 
 ### Description
 
