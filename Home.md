@@ -10,6 +10,8 @@
 
 ## [Application constants](https://github.com/silgy/silgy/wiki/Silgy-Application-Constants)
 
+## [Sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy)
+
 ## [Error codes](https://github.com/silgy/silgy/wiki/Silgy-error-codes)
 
 ## [USERS Module](https://github.com/silgy/silgy/wiki/USERS-Module)
