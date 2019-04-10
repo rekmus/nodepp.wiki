@@ -22,16 +22,22 @@ Most applications will probably require only the first three steps.
     * `app_uses_reset` → `silgy_app_session_done`
     * `app_done` → `silgy_app_done`
 
-1. You need to add a definition for [silgy_app_user_logout()](https://github.com/silgy/silgy/wiki/silgy_app_user_logout).
+1. You need to add a definition for [silgy_app_user_logout()](https://github.com/silgy/silgy/wiki/silgy_app_user_logout):
 
-1. In `silgy_app_main` replace return values with corresponding [RES_STATUS()](https://github.com/silgy/silgy/wiki/RES_STATUS), i.e.:
+    ```source.c++
+    void silgy_app_user_logout(int ci)
+    {
+    }
+    ```
+
+1. In `silgy_app_main()` replace return values with corresponding [RES_STATUS()](https://github.com/silgy/silgy/wiki/RES_STATUS), i.e.:
 
     ```source.c++
     return ERR_NOT_FOUND;  // old code
     RES_STATUS(404);       // new code
     ```
 
-1. `app_uses_reset` was using user session index (`usi`). Now `silgy_app_session_done` uses connection index (`ci`), so you can use `US` and `AUS` macros like in any other function. Additionally, you don't need to reset any data in engine session (`US`) as this will be zero-ed by the engine.
+1. `app_uses_reset()` was using user session index (`usi`). Now `silgy_app_session_done()` uses connection index (`ci`), so you can use `US` and `AUS` macros like in any other function. Additionally, you don't need to reset any data in engine session (`US`) as this will be zero-ed by the engine.
 
 1. If you were using `app_gen_page_msg()` to render your own custom error page, you need now to define:
 
@@ -43,6 +49,6 @@ Most applications will probably require only the first three steps.
     ```
     You also need to add APP_ERROR_PAGE switch to `silgy_app.h`.
 
-1. If you were using `app_get_msg_str()` to supply your error messages, you now need to add them in [silgy_app_init()](https://github.com/silgy/silgy/wiki/silgy_app_init) using [silgy_add_message()](https://github.com/silgy/silgy/wiki/silgy_add_message).
+1. If you were using `app_get_msg_str()` to provide your error messages, you now need to add them in [silgy_app_init()](https://github.com/silgy/silgy/wiki/silgy_app_init) using [silgy_add_message()](https://github.com/silgy/silgy/wiki/silgy_add_message).
 
 ## silgy_services.cpp
