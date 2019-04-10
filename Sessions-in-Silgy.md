@@ -27,4 +27,40 @@ Static resources always have AUTH_LEVEL_NONE.
 
 ## Session data structures
 
-There are two data sets holding session information: engine ‒ `usession_t` and application ‒ `ausession_t`.
+There are two data sets holding session information:
+
+1. Engine, defined in silgy.h
+
+    ```source.c++
+    typedef struct {
+        char    sesid[SESID_LEN+1];
+        char    ip[INET_ADDRSTRLEN];
+        char    uagent[MAX_VALUE_LEN+1];
+        char    referer[MAX_VALUE_LEN+1];
+        char    lang[LANG_LEN+1];
+        bool    logged;
+        long    uid;
+        char    login[LOGIN_LEN+1];
+        char    email[EMAIL_LEN+1];
+        char    name[UNAME_LEN+1];
+        char    phone[PHONE_LEN+1];
+        char    about[ABOUT_LEN+1];
+        char    login_tmp[LOGIN_LEN+1];
+        char    email_tmp[EMAIL_LEN+1];
+        char    name_tmp[UNAME_LEN+1];
+        char    phone_tmp[PHONE_LEN+1];
+        char    about_tmp[ABOUT_LEN+1];
+        time_t  last_activity;
+    } usession_t;
+    ```
+
+2. Application, defined in silgy_app.h
+
+    ```source.c++
+    typedef struct {
+        int id;
+    } ausession_t;
+    ```
+
+    This part is meant to be extended by a framework user.
+
