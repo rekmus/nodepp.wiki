@@ -54,8 +54,6 @@ There are two data sets holding session information:
     } usession_t;
     ```
 
-    Structure members can be accessed using [US](https://github.com/silgy/silgy/wiki/US) macro.
-
 2. Application, defined in silgy_app.h
 
     ```source.c++
@@ -66,7 +64,9 @@ There are two data sets holding session information:
 
     This part is meant to be extended by a framework user.
 
-    Structure members can be accessed using [AUS](https://github.com/silgy/silgy/wiki/AUS) macro.
+## Session vs Connection
+
+If a session has been created, every active connection keeps the pointer to it. Therefore, connection index (`ci`) can be used to access current session data. [US](https://github.com/silgy/silgy/wiki/US) and [AUS](https://github.com/silgy/silgy/wiki/AUS) macros are provided for this.
 
 ## ASYNC requests
 
