@@ -23,17 +23,6 @@ Name|Description
 [silgy_set_auth_level](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|Sets required authorization level for a resource
 
 
-## Logging
-
-Name|Description
-----|----
-[ALWAYS](https://github.com/silgy/silgy/wiki/ALWAYS)|Write string to log if logLevel > 0
-[ERR](https://github.com/silgy/silgy/wiki/ERR)|Write string to log as ERROR if logLevel > 0
-[WAR](https://github.com/silgy/silgy/wiki/WAR)|Write string to log as WARNING if logLevel > 1
-[INF](https://github.com/silgy/silgy/wiki/INF)|Write string to log if logLevel > 2
-[DBG](https://github.com/silgy/silgy/wiki/DBG)|Write string to log if logLevel > 3
-
-
 ## Request
 
 Name|Description
@@ -71,6 +60,25 @@ Name|Description
 [RES_KEEP_CONTENT](https://github.com/silgy/silgy/wiki/RES_KEEP_CONTENT)|Prevents response content from being reset on error
 [RES_LOCATION](https://github.com/silgy/silgy/wiki/RES_LOCATION)|Sets response location and changes its status to 303
 [RES_STATUS](https://github.com/silgy/silgy/wiki/RES_STATUS)|Sets response status
+
+
+## Session
+
+Name|Description
+----|----
+[US](https://github.com/silgy/silgy/wiki/US)|Engine user session structure
+[AUS](https://github.com/silgy/silgy/wiki/AUS)|Application user session structure
+
+
+## Logging
+
+Name|Description
+----|----
+[ALWAYS](https://github.com/silgy/silgy/wiki/ALWAYS)|Write string to log if logLevel > 0
+[ERR](https://github.com/silgy/silgy/wiki/ERR)|Write string to log as ERROR if logLevel > 0
+[WAR](https://github.com/silgy/silgy/wiki/WAR)|Write string to log as WARNING if logLevel > 1
+[INF](https://github.com/silgy/silgy/wiki/INF)|Write string to log if logLevel > 2
+[DBG](https://github.com/silgy/silgy/wiki/DBG)|Write string to log if logLevel > 3
 
 
 ## Asynchronous services
