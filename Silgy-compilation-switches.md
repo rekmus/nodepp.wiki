@@ -18,11 +18,11 @@ in `silgy_app.cpp`.
 ### ASYNC
 Enable asynchronous module.
 
-Asynchronous module provides communication between main [silgy_app](https://github.com/silgy/silgy/blob/master/src/silgy_app.cpp) process and [silgy_services](https://github.com/silgy/silgy/blob/master/src/silgy_services.cpp) process(es).
+Asynchronous module provides communication between main [silgy_app](https://github.com/silgy/silgy/blob/master/src/silgy_app.cpp) process and [silgy_svc](https://github.com/silgy/silgy/blob/master/src/silgy_svc.cpp) process(es).
 
-If defined, the server opens two queues at the start: one for requests, one for responses. Then the app can use [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros to call the services defined in [silgy_services.cpp](https://github.com/silgy/silgy/blob/master/src/silgy_services.cpp), and [app_async_done()](https://github.com/silgy/silgy#void-app_async_doneint-ci-const-char-service-const-char-data-int-err_code) will be called when the response arrives.
+If defined, the server opens two queues at the start: one for requests, one for responses. Then the app can use [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros to call the services defined in [silgy_svc.cpp](https://github.com/silgy/silgy/blob/master/src/silgy_svc.cpp), and [silgy_app_continue()](https://github.com/silgy/silgy/wiki/silgy_app_continue) will be called when the response arrives.
 
-Sample service module is [pretty simple](https://github.com/silgy/silgy/blob/master/src/silgy_services.cpp). Compile it with [ms](https://github.com/silgy/silgy/blob/master/src/ms) script.
+Sample service module is [pretty simple](https://github.com/silgy/silgy/blob/master/src/silgy_svc.cpp). Compile it with [ms](https://github.com/silgy/silgy/blob/master/src/ms) script.
 
 Note that mq is only available on Linux/UNIX platforms. I'm experimenting with Windows IPC, however it's not ready yet.
 
@@ -68,7 +68,7 @@ sudo yum install openssl-devel
 3. Add -D HTTPS and OpenSSL libraries to [m](https://github.com/silgy/silgy/blob/master/src/m), so it would look like this:
 ```
 g++ silgy_app.cpp \
-..\lib\silgy_eng.c ..\lib\silgy_lib.c \
+../lib/silgy_eng.c ../lib/silgy_lib.c ../lib/silgy_usr.c \
 -s -O3 \
 -D HTTPS \
 -lssl -lcrypto \
