@@ -64,3 +64,6 @@ There are two data sets holding session information:
 
     This part is meant to be extended by a framework user.
 
+## ASYNC requests
+
+Engine user session is always shared between the master (gateway) process (silgy_app) and the services (silgy_svc). For the application part to be shared, ASYNC_AUSES needs to be defined in silgy_app.h. In this case, make sure the message queue buffers are large enough if your ausession_t is large. Those can be set using APP_ASYNC_REQ_MSG_SIZE and APP_ASYNC_RES_MSG_SIZE.
