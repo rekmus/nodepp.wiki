@@ -2,7 +2,7 @@
 
 ### Description
 
-For use in silgy_app_continue() and silgy_svc_main(). Compares service name with *string*.
+For use in [silgy_app_continue()](https://github.com/silgy/silgy/wiki/silgy_app_continue) and silgy_svc_main(). Compares service name with *string*.
 
 ### Returns
 
