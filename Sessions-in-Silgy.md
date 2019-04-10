@@ -81,4 +81,11 @@ These terms are used to indicate session state change.
 
 ## ASYNC requests
 
-Engine user session is always shared between the master (gateway) process (silgy_app) and the services (silgy_svc). For the application part to be shared, ASYNC_AUSES needs to be defined in silgy_app.h. In this case, make sure the message queue buffers are large enough if your ausession_t is large. Those can be set using APP_ASYNC_REQ_MSG_SIZE and APP_ASYNC_RES_MSG_SIZE.
+Engine user session is always shared between the master (gateway) process (silgy_app) and the services (silgy_svc). For the application part to be shared, ASYNC_AUSES needs to be defined in silgy_app.h. In this case, make sure the message queue buffers are large enough if your ausession_t is large. Those can be set using APP_ASYNC_REQ_MSG_SIZE and APP_ASYNC_RES_MSG_SIZE. Current structures' sizes are always logged at startup, i.e.:
+
+```
+ASYNC req.hdr size = 2568 B (2 kB / 0.00 MB)
+ASYNC req     size = 8192 B (8 kB / 0.01 MB)
+ASYNC res.hdr size = 1672 B (1 kB / 0.00 MB)
+ASYNC res     size = 8192 B (8 kB / 0.01 MB)
+```
