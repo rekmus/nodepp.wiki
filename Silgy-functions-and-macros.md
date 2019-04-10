@@ -66,6 +66,7 @@ Name|Description
 
 Name|Description
 ----|----
+[LOGGED](https://github.com/silgy/silgy/wiki/LOGGED)|Tells whether current session is logged in or not
 [US](https://github.com/silgy/silgy/wiki/US)|Engine user session structure
 [AUS](https://github.com/silgy/silgy/wiki/AUS)|Application user session structure
 
