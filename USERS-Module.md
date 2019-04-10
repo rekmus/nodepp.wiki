@@ -63,6 +63,9 @@ At least this script works on AWS AMI distro, you may need to verify your paths 
 You can download [Toy Facebook project](https://github.com/silgy/tfb) as a template for a typical web application with users.
 
 ## Logged in user sessions in Silgy
+
+You may want to learn about [sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy) first.
+
 Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_login) call does the following:
 * Sets the **uses** array record values (accessible via US macro),
 * Adds record to users_logins table,

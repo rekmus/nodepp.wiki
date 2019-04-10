@@ -12,7 +12,7 @@ Most applications will probably require only the first three steps.
 
 1. Rename engine callbacks & update signatures
 
-    The easiest way to complete this might be by opening new [silgy_app.cpp](https://github.com/silgy/silgy/blob/v4.0/src/silgy_app.cpp) and copying and pasting new functions' names with their signatures.
+    The easiest way to complete this might be by opening new [silgy_app.cpp](https://github.com/silgy/silgy/blob/master/src/silgy_app.cpp) and copying and pasting new functions' names with their signatures.
 
     * `app_process_req` → `silgy_app_main`
     * `app_init` → `silgy_app_init`
@@ -36,7 +36,7 @@ Most applications will probably require only the first three steps.
     RES_STATUS(404);       // new code
     ```
 
-1. `app_uses_reset()` was using user session index (`usi`). Now `silgy_app_session_done()` uses connection index (`ci`), so you can use `US` and `AUS` macros like in any other function. Additionally, you don't need to reset any data in engine session (`US`) as this will be zero-ed by the engine.
+1. `app_uses_reset()` was using user session index (`usi`). Now `silgy_app_session_done()` uses connection index (`ci`), so you can use [US](https://github.com/silgy/silgy/wiki/US) and [AUS](https://github.com/silgy/silgy/wiki/AUS) macros like in any other function. Additionally, you don't need to reset any data in engine session (`US`) as this will be zero-ed by the engine.
 
 1. If you were using `app_gen_page_msg()` to render your own custom error page, you need now to define:
 
