@@ -68,6 +68,14 @@ There are two data sets holding session information:
 
 If a session has been created, every active connection keeps the pointer to it. Therefore, connection index (`ci`) can be used to access current session data. [US](https://github.com/silgy/silgy/wiki/US) and [AUS](https://github.com/silgy/silgy/wiki/AUS) macros are provided for this.
 
+## Upgrading / downgrading the session
+
+These terms are used to indicate session state change.
+
+* Upgrade means switching the session state to *logged in*, after successful authentication. The engine then calls [silgy_app_user_login()](https://github.com/silgy/silgy/wiki/silgy_app_user_login).
+
+* Downgrade means switching the session state back to *anonymous*. The engine then calls [silgy_app_user_logout()](https://github.com/silgy/silgy/wiki/silgy_app_user_logout).
+
 ## ASYNC requests
 
 Engine user session is always shared between the master (gateway) process (silgy_app) and the services (silgy_svc). For the application part to be shared, ASYNC_AUSES needs to be defined in silgy_app.h. In this case, make sure the message queue buffers are large enough if your ausession_t is large. Those can be set using APP_ASYNC_REQ_MSG_SIZE and APP_ASYNC_RES_MSG_SIZE.
