@@ -12,11 +12,9 @@ sudo yum install gcc-c++
 mkdir web
 ```
 
-### 2. Unpack all the files from this repo to your project directory
+### 2. Clone or unpack all the files from this repo to your project directory
 
-On Windows, you can click **Clone or download** button, then ZIP version, unpack it locally and copy everything to your instance — I use WinSCP for this.
-
-Back to terminal window and **m** and **silgy** scripts must have executable flag turned on:
+**m** and **silgy** scripts must have executable flags:
 ```source.sh
 cd src
 chmod u+x m
