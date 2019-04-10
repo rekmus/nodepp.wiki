@@ -1,6 +1,6 @@
 ﻿﻿### `bool REQ(const char *string)`
 
-### Description
+### Descriptio
 
 Compares the first part of request URI with *string*. 'First part' means everything until **/** or **?**, for example:
 
