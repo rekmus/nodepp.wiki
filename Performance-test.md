@@ -71,4 +71,4 @@ The results, grouped by the methods sets:
 
 ## Conclusion
 
-Although there was no clear performance winner, with both versions hovering around 37 μs (actually combined averages are 39 and 35.5 μs), yet there is a clear difference in memory usage in favour of recv/send. This set is also more portable, as for example we can't use read/write for sockets on Windows.
+Although there was no clear performance winner, with both versions hovering around 37 μs (actually combined averages are 39 and 35.5 μs), yet there is clear difference in memory usage in favour of recv/send. This set is also more portable, as for example we can't use read/write for sockets on Windows.
