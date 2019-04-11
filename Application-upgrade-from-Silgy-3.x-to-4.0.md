@@ -36,7 +36,7 @@ Most applications will probably require only the first three steps.
     RES_STATUS(404);       // new code
     ```
 
-1. `app_uses_reset()` was using user session index (`usi`). Now `silgy_app_session_done()` uses connection index (`ci`), so you can use [US](https://github.com/silgy/silgy/wiki/US) and [AUS](https://github.com/silgy/silgy/wiki/AUS) macros like in any other function. Additionally, you don't need to reset any data in engine session (`US`) as this will be zero-ed by the engine. You can read more about the [sessions in Silgy here](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy).
+1. `app_uses_reset()` was using user session index (`usi`). Now `silgy_app_session_done()` uses connection index (`ci`), so you can use [US](https://github.com/silgy/silgy/wiki/US) and [AUS](https://github.com/silgy/silgy/wiki/AUS) macros like in any other function. Additionally, you don't need to reset any data in engine session (`US`) as this will be zero-ed by the engine. You can read more about [sessions in Silgy here](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy).
 
 1. If you were using `app_gen_page_msg()` to render your own custom error page, you need now to define:
 
