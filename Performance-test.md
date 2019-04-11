@@ -10,8 +10,8 @@ Silgy version: 4.0.1
 
 There were two Silgy apps:
 
-1. Server: Silgy Hello World as it was, and with tweaked engine version (with recv/send instead of read/write), running in user space (as `ec2-user`)
-2. Client: [perf](https://github.com/silgy/perf) with 10 `silgy_svc` processes, started as `root`
+1. Server: Silgy Hello World as it was, and with tweaked engine version (with recv/send instead of read/write), started by `ec2-user`
+2. Client: [perf](https://github.com/silgy/perf) with 10 `silgy_svc` processes, started by `root`
 
 There were 4 tests, every time with freshly started server:
 
