@@ -1,4 +1,4 @@
-Purpose: determine the better perfoming socket reading/writing methods: **read**/**write** or **recv**/send**.
+Purpose: determine the better perfoming socket reading/writing methods: **read**/**write** or **recv**/**send**.
 
 Silgy version: 4.0.1
 
@@ -11,10 +11,54 @@ There were two Silgy apps:
 
 There were 4 tests:
 
-1. Engine with read/write queried by 10 simultaneous batches @ 100 requests each
+1. Engine with read/write queried by 10 simultaneous batches @ 100 requests each, 3 series
 
-2. Engine with recv/send queried by 10 simultaneous batches @ 100 requests each
+2. Engine with recv/send queried by 10 simultaneous batches @ 100 requests each, 3 series
 
-3. Engine with read/write queried by 10 simultaneous batches @ 200 requests each
+3. Engine with read/write queried by 10 simultaneous batches @ 200 requests each, 3 series
 
-4. Engine with recv/send queried by 10 simultaneous batches @ 200 requests each
+4. Engine with recv/send queried by 10 simultaneous batches @ 200 requests each, 3 series
+
+The results, grouped by methods sets:
+
+```
+read/write ――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+
+
+--------------------------------------------------
+Memory: 4 880 kB (4.77 MB / 0.00 GB)
+--------------------------------------------------
+
+            req: 3000
+        average: 0.041 ms
+connections HWM: 10
+
+
+--------------------------------------------------
+Memory: 5 048 kB (4.93 MB / 0.00 GB)
+--------------------------------------------------
+
+            req: 6000
+        average: 0.037 ms
+connections HWM: 10
+
+
+recv/send ――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+
+--------------------------------------------------
+Memory: 4 788 kB (4.68 MB / 0.00 GB)
+--------------------------------------------------
+
+            req: 3000
+        average: 0.032 ms
+connections HWM: 10
+
+
+--------------------------------------------------
+Memory: 4 788 kB (4.68 MB / 0.00 GB)
+--------------------------------------------------
+
+            req: 6000
+        average: 0.039 ms
+connections HWM: 10
+```
