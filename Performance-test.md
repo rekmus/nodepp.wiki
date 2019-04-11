@@ -1,4 +1,8 @@
-Purpose: determine the better perfoming socket reading/writing methods: **read**/**write** or **recv**/**send**.
+## Purpose
+
+Determine the better perfoming socket reading/writing methods: **read**/**write** or **recv**/**send**.
+
+## Specs
 
 Silgy version: 4.0.1
 
@@ -18,6 +22,8 @@ There were 4 tests, every time with freshly started server:
 3. read/write version queried by 10 simultaneous batches @ 200 requests each, 3 series
 
 4. recv/send version queried by 10 simultaneous batches @ 200 requests each, 3 series
+
+## Results
 
 The results, grouped by the methods sets:
 
@@ -61,5 +67,7 @@ Memory: 4 788 kB (4.68 MB / 0.00 GB)
         average: 0.039 ms
 connections HWM: 10
 ```
+
+## Conclusion
 
 Although there was no clear performance winner ‒ both versions hover around 37 μs, yet there is a clear difference in memory usage in favour of recv/send. This set is also more portable, as for example we can't use read/write on Windows.
