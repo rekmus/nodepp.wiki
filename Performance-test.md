@@ -9,15 +9,15 @@ There were two Silgy apps:
 1. Server: Silgy Hello World as it is
 2. Client: [perf](https://github.com/silgy/perf) with 10 silgy_svc processes
 
-There were 4 tests:
+There were 4 tests, every time with freshly started server:
 
-1. Engine with read/write queried by 10 simultaneous batches @ 100 requests each, 3 series
+1. read/write version queried by 10 simultaneous batches @ 100 requests each, 3 series
 
-2. Engine with recv/send queried by 10 simultaneous batches @ 100 requests each, 3 series
+2. recv/send version queried by 10 simultaneous batches @ 100 requests each, 3 series
 
-3. Engine with read/write queried by 10 simultaneous batches @ 200 requests each, 3 series
+3. read/write version queried by 10 simultaneous batches @ 200 requests each, 3 series
 
-4. Engine with recv/send queried by 10 simultaneous batches @ 200 requests each, 3 series
+4. recv/send version queried by 10 simultaneous batches @ 200 requests each, 3 series
 
 The results, grouped by the methods sets:
 
