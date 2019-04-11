@@ -61,3 +61,5 @@ Memory: 4 788 kB (4.68 MB / 0.00 GB)
         average: 0.039 ms
 connections HWM: 10
 ```
+
+Although there was no clear performance winner ‒ both versions hover around 37 μs, yet there is a clear difference in memory usage in favour of recv/send. This set is also more portable, as for example we can't use read/write on Windows.
