@@ -2,7 +2,7 @@ Purpose: determine the better perfoming socket reading/writing methods: **read**
 
 Silgy version: 4.0.1
 
-Machine: AWS EC2 t2.micro
+Machine: AWS [EC2](https://aws.amazon.com/ec2/instance-types) t2.micro (1 vCPU ‒ Intel Xeon, 1 GB RAM)
 
 There were two Silgy apps:
 
@@ -19,11 +19,10 @@ There were 4 tests:
 
 4. Engine with recv/send queried by 10 simultaneous batches @ 200 requests each, 3 series
 
-The results, grouped by methods sets:
+The results, grouped by the methods sets:
 
 ```
 read/write ――――――――――――――――――――――――――――――――――――――――――――――――――――――――
-
 
 --------------------------------------------------
 Memory: 4 880 kB (4.77 MB / 0.00 GB)
