@@ -4,13 +4,13 @@ Determine the better perfoming socket reading/writing methods: **read**/**write*
 
 ## Specs
 
-Silgy version: 4.0.1
-
 Machine: AWS [EC2](https://aws.amazon.com/ec2/instance-types) t2.micro (1 vCPU ‒ Intel Xeon, 1 GB RAM)
+
+Silgy version: 4.0.1
 
 There were two Silgy apps:
 
-1. Server: Silgy Hello World as it is
+1. Server: Silgy Hello World as it was, and with tweaked engine version (with recv/send instead of read/write)
 2. Client: [perf](https://github.com/silgy/perf) with 10 `silgy_svc` processes
 
 There were 4 tests, every time with freshly started server:
@@ -70,4 +70,4 @@ connections HWM: 10
 
 ## Conclusion
 
-Although there was no clear performance winner ‒ both versions hover around 37 μs, yet there is a clear difference in memory usage in favour of recv/send. This set is also more portable, as for example we can't use read/write on Windows.
+Although there was no clear performance winner ‒ both versions hover around 37 μs, yet there is a clear difference in memory usage in favour of recv/send. This set is also more portable, as for example we can't use read/write for sockets on Windows.
