@@ -6,8 +6,8 @@ Machine: AWS [EC2](https://aws.amazon.com/ec2/instance-types) t2.micro (1 vCPU â
 
 There were two Silgy apps:
 
-1. Hello World as it is
-2. [perf](https://github.com/silgy/perf) with 10 silgy_svc processes
+1. Server: Silgy Hello World as it is
+2. Client: [perf](https://github.com/silgy/perf) with 10 silgy_svc processes
 
 There were 4 tests:
 
