@@ -65,7 +65,7 @@ else
 }
 ```
 
-Client-side JavaScript with JSON option:
+JSON version:
 
 ```javascript
 let x = new XMLHttpRequest();
