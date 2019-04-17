@@ -8,7 +8,7 @@
 
 ## [Functions and macros](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros)
 
-## [Application constants](https://github.com/silgy/silgy/wiki/Silgy-Application-Constants)
+## [Switches and constants](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants)
 
 ## [Sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy)
 
