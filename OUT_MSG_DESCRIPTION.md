@@ -12,7 +12,7 @@ If MSG_FORMAT_JSON is not defined (default), it uses pipe-delimited format:
 
 If MSG_FORMAT_JSON is defined, it writes the following object:
 
-```
+```json
 {"code":4,"category":"err","message":"Page not found"}
 ```
 
