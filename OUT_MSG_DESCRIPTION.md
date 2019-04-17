@@ -43,6 +43,8 @@ Client-side JavaScript:
 let x = new XMLHttpRequest();
 
 // do_login request...
+// ...
+// when ready:
 
 if ( x.responseText.length > 0 )
 {
