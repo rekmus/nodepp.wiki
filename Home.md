@@ -2,13 +2,13 @@
 
 ## [Hello World — Getting Started on Windows](https://github.com/silgy/silgy/wiki/Silgy-Hello-World-%E2%80%94-Getting-Started-on-Windows)
 
-## [Compilation switches](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches)
-
 ## [Configuration parameters](https://github.com/silgy/silgy/wiki/Silgy-configuration-parameters)
 
 ## [Functions and macros](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros)
 
 ## [Switches and constants](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants)
+
+## [Compilation switches (to be merged with Switches and constants)](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches)
 
 ## [Sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy)
 
