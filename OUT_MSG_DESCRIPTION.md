@@ -37,7 +37,7 @@ else if ( REQ("do_login") )    /* via AJAX */
 }
 ```
 
-Client-side JavaScript:
+Client-side JavaScript with JSON option:
 
 ```javascript
 let x = new XMLHttpRequest();
