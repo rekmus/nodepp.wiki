@@ -1,18 +1,19 @@
-Silgy engine and library use a number of constants, defined as macros in the header files. You can use [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h) to redefine some of them, like for example minimum username and password length:
+Silgy engine and library use a number of switches and constants, defined as macros in the header files. You can use [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h) to turn some of them on, or redefine them, like for example minimum username and password length:
 
 ```
 #define APP_MIN_USERNAME_LEN  2
 #define APP_MIN_PASSWORD_LEN  0
+#define ASYNC
 ```
-If not present in silgy_app.h, they will have their default values defined in silgy.h and silgy_lib.h.
+If not present in silgy_app.h, they will have their default values defined in silgy.h, silgy_lib.h and silgy_usr.h.
 
 Macro|Description|Default
 -----|-----|-----
 APP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
 APP_ASYNC_ID|Unique integer needed when there's more than one Silgy application using [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#async) on the same machine|
 APP_ASYNC_MQ_MAXMSG|Max messages in message queue|10
-APP_ASYNC_REQ_MSG_SIZE|Request message size|8192
-APP_ASYNC_RES_MSG_SIZE|Response message size|8192
+APP_ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
+APP_ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 APP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
 APP_DEF_AUTH_LEVEL|Default authorization level, see [silgy_set_auth_level](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_ANONYMOUS
 APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
