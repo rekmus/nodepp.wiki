@@ -125,7 +125,7 @@ Memory: 13 216 kB (12.91 MB / 0.01 GB)
 
 ### MSG_FORMAT_JSON
 
-By default, OUT_MSG_DESCRIPTION() macro sends message description to the browser in pipe-delimited format:
+By default, [OUT_MSG_DESCRIPTION()](https://github.com/silgy/silgy/wiki/OUT_MSG_DESCRIPTION) macro sends message description to the browser in pipe-delimited format:
 ```
 code|category|message
 ```
