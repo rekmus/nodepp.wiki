@@ -16,6 +16,15 @@ If MSG_FORMAT_JSON is defined, it writes the following object:
 {"code":4,"category":"err","message":"Page not found"}
 ```
 
+Category may be used to use different colors for the messages. Categories are defined in silgy.h:
+
+```source.c++
+#define MSG_CAT_OK                      "OK"
+#define MSG_CAT_ERROR                   "err"
+#define MSG_CAT_WARNING                 "war"
+#define MSG_CAT_MESSAGE                 "msg"
+```
+
 ### Returns
 
 None
