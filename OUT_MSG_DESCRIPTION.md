@@ -4,6 +4,18 @@
 
 Writes error code, category and description to output buffer.
 
+If MSG_FORMAT_JSON is not defined (default), it uses pipe-delimited format:
+
+```
+4|err|Page not found
+```
+
+If MSG_FORMAT_JSON is defined, it writes the following object:
+
+```
+{"code":4,"category":"err","message":"Page not found"}
+```
+
 ### Returns
 
 None
@@ -22,5 +34,31 @@ else if ( REQ("do_login") )    /* via AJAX */
 {
     ret = silgy_usr_login(ci);
     OUT_MSG_DESCRIPTION(ret);
+}
+```
+
+Client-side JavaScript:
+
+```javascript
+let x = new XMLHttpRequest();
+
+// do_login request...
+
+if ( x.responseText.length > 0 )
+{
+    let r = JSON.parse(x.responseText);
+
+    if ( r.code != 0 )  // error -- show message
+    {
+        show_msg(r.message);
+    }
+    else    // ok -- redirect
+    {
+        window.location.href = "dashboard";
+    }
+}
+else
+{
+    show_msg("No response");
 }
 ```
