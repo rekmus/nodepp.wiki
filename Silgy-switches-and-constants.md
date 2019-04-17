@@ -3,6 +3,7 @@ Silgy engine and library use a number of switches and constants, defined as macr
 ```
 #define APP_MIN_USERNAME_LEN  2
 #define APP_MIN_PASSWORD_LEN  0
+
 #define ASYNC
 ```
 If not present in silgy_app.h, they will have their default values defined in silgy.h, silgy_lib.h and silgy_usr.h.
