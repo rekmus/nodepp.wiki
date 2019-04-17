@@ -37,12 +37,40 @@ else if ( REQ("do_login") )    /* via AJAX */
 }
 ```
 
+Client-side JavaScript:
+
+```javascript
+let x = new XMLHttpRequest();
+
+// "do_login" request...
+// ...
+// when ready:
+
+if ( x.responseText.length > 0 )
+{
+    let r = x.responseText.split("|");
+
+    if ( r[0] != "0" )  // error -- show message
+    {
+        show_msg(r[2]);
+    }
+    else    // ok -- redirect
+    {
+        window.location.href = "dashboard";
+    }
+}
+else
+{
+    show_msg("No response");
+}
+```
+
 Client-side JavaScript with JSON option:
 
 ```javascript
 let x = new XMLHttpRequest();
 
-// do_login request...
+// "do_login" request...
 // ...
 // when ready:
 
