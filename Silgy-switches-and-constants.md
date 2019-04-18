@@ -36,5 +36,5 @@ APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.c
 CONN_TIMEOUT|Connection timeout (seconds)|180
 HSTS_MAX_AGE|HSTS max-age parameter|31536000
 LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
-NO_HSTS|Turn HSTS off|*defined*
+NO_HSTS|Turn HSTS off|
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
