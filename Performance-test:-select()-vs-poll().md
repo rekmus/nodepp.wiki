@@ -1,6 +1,6 @@
 ## Purpose
 
-Determine the difference between two file descriptors monitoring methods: **select()** vs **poll()**.
+Determine the performance difference between two file descriptors monitoring methods: **select()** vs **poll()**.
 
 ## Specs
 
