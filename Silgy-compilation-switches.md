@@ -141,7 +141,7 @@ By default Silgy introduces itself in HTTP headers, with `Server: Silgy`. Use th
 
 ### OUTCHECKREALLOC, OUTCHECK, OUTFAST
 
-Sets the [OUT](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Initially, all the output buffers are of OUT_BUFSIZE size (currently 256 kB) and they may or may not be resized if necessary.
+Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Initially, all the output buffers are of OUT_BUFSIZE size (currently 256 kB) and they may or may not be resized if necessary.
 
 macro|notes
 -----|-----
