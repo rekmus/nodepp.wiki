@@ -101,7 +101,7 @@ g++ silgy_app.cpp ^
 
 ### JSON_NO_AUTO_AMPERSANDS
 
-Don't add ampersands to [CALL_REST](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros.
+Don't add ampersands to [CALL_REST()](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON_xxx](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros.
 
 ### MEM_TINY, MEM_SMALL, MEM_MEDIUM, MEM_LARGE, MEM_HUGE
 
