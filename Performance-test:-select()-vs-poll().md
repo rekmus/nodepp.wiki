@@ -27,8 +27,8 @@ There were 2 tests, both with freshly started server:
 
         Average = 0.19 ms
 
-        24161 per second
-        19196 per second
+        24161 per second  
+        19196 per second  
         19987 per second
 
     * server's point of view:
@@ -49,8 +49,8 @@ There were 2 tests, both with freshly started server:
 
         Average = 0.19 ms
 
-        17441 per second
-        18956 per second
+        17441 per second  
+        18956 per second  
         18166 per second
 
     * server's point of view:
@@ -67,5 +67,4 @@ There were 2 tests, both with freshly started server:
 
 ## Conclusion
 
-As expected, poll() allows slightly better performance, as it does not require building FD_SET, nor resetting timeout before each call, as select() does.
-The difference however is not a huge one, below 10%.
+As expected, poll() allows slightly better performance, as it does not require building FD_SET, nor resetting timeout before each call, as select() does. The difference however is not a huge one, below 10%.
