@@ -103,15 +103,16 @@ g++ silgy_app.cpp ^
 
 Don't add ampersands to [CALL_REST](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros.
 
-### MEM_SMALL, MEM_MEDIUM, MEM_BIG, MEM_HUGE
+### MEM_TINY, MEM_SMALL, MEM_MEDIUM, MEM_LARGE, MEM_HUGE
 
 Sets the memory model.
 
 macro|max connections|max user sessions|memory used by Silgy Hello World
 -----|--------------:|----------------:|-----------------:
+MEM_TINY|20|10|20 MB (0.02 GB)
 MEM_SMALL (default)|20|10|23.45 MB (0.02 GB)
 MEM_MEDIUM|200|100|74.56 MB (0.07 GB)
-MEM_BIG|1000|500|290.53 MB (0.28 GB)
+MEM_LARGE|1000|500|290.53 MB (0.28 GB)
 MEM_HUGE|5000|2500|1 370.35 MB (1.34 GB)
 
 When all the connections or sessions are taken, the next request will receive status 503.
