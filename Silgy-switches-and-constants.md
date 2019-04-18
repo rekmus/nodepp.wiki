@@ -34,5 +34,7 @@ APP_VERSION|Displayed at the beginning of the log|1.0
 APP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
 CONN_TIMEOUT|Connection timeout (seconds)|180
+HSTS_MAX_AGE|HSTS max-age parameter|31536000
 LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
+NO_HSTS|Turn HSTS off|*defined*
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
