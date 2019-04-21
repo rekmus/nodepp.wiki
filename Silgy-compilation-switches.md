@@ -56,10 +56,6 @@ By default, when there's a plain `GET /` request, and `res/index.html` is presen
 
 By default, Silgy engine rescans `res` and `resmin` directories every 60 seconds, rereading the files when changed. Use this flag to disable this.
 
-### DONT_RESET_AUS_ON_LOGOUT
-
-By default, Silgy engine calls app_uses_reset() upon explicit user logout. Use this flag to disable it.
-
 ### DUMP
 
 Highest level debug output. Use with care, as this may produce quite a huge log files.
