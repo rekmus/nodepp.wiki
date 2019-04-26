@@ -105,7 +105,7 @@ Sets the memory model.
 
 macro|max connections|max user sessions|Approx. Silgy Hello World usage (MB)
 -----|--------------:|----------------:|-----------------:
-MEM_TINY|10|5|20
+MEM_TINY|10|5|11
 MEM_SMALL (default)|20|10|24
 MEM_MEDIUM|200|100|75
 MEM_LARGE|1000|500|290
