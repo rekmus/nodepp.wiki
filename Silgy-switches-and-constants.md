@@ -2,7 +2,7 @@ Silgy engine and library use a number of switches and constants, defined as macr
 
 ```
 #define APP_MIN_USERNAME_LEN  3
-#define APP_MIN_PASSWORD_LEN  0
+#define APP_MIN_PASSWORD_LEN  8
 
 #define ASYNC
 ```
