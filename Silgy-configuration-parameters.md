@@ -72,3 +72,4 @@ watcherLogToStdout|Log to stdout for [silgy_watcher](https://github.com/silgy/si
 watcherLogRestart|Log level for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher) if restart is performed|3
 watcherStartCmd|Start command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystart
 watcherStopCmd|Stop command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystop
+watcherWait|Wait between stop and start (in seconds) for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|10
