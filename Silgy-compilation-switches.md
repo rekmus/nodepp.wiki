@@ -99,7 +99,7 @@ g++ silgy_app.cpp ^
 
 Don't add ampersands to [CALL_REST()](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON_xxx](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros.
 
-### MEM_TINY, MEM_SMALL, MEM_MEDIUM, MEM_LARGE, MEM_HUGE
+### MEM_TINY, MEM_SMALL, MEM_MEDIUM, MEM_LARGE, MEM_XLARGE, MEM_XXLARGE, MEM_XXXLARGE
 
 Sets the memory model.
 
@@ -121,6 +121,8 @@ Note 2. Memory requirements heavily depend on your application profile, particul
 ```
 Memory: 13 216 kB (12.91 MB / 0.01 GB)
 ```
+
+Note 3. MEM_XXLARGE and MEM_XXXLARGE will require 64-bit compilation.
 
 ### MSG_FORMAT_JSON
 
