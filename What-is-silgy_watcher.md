@@ -21,3 +21,13 @@ This way silgy_watcher will make a HTTP request every half an hour on the local 
 #define STOP_COMMAND  "sudo $SILGYDIR/bin/silgystop"
 #define START_COMMAND "sudo $SILGYDIR/bin/silgystart"
 ```
+
+You can change these and a couple of other parameters in silgy.conf:
+
+Parameter|Description|Default
+-----|-----|-----
+watcherLogLevel|Log level for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|0
+watcherLogToStdout|Log to stdout for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|0
+watcherLogRestart|Log level for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher) if restart is performed|3
+watcherStartCmd|Start command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystart
+watcherStopCmd|Stop command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystop
