@@ -1,7 +1,7 @@
 Silgy engine and library use a number of switches and constants, defined as macros in the header files. You can use [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h) to turn some of them on, or redefine them:
 
 ```
-#define APP_MIN_USERNAME_LEN  2
+#define APP_MIN_USERNAME_LEN  3
 #define APP_MIN_PASSWORD_LEN  0
 
 #define ASYNC
