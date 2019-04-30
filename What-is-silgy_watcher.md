@@ -16,18 +16,14 @@ SILGYDIR=<your SILGYDIR>
 # Silgy Watcher
   0,30 *    *    *     *       $SILGYDIR/bin/silgy_watcher
 ```
-This way silgy_watcher will make a HTTP request every half an hour on the local port 80. If it can't connect or the response doesn't begin with `HTTP/1.1`, Silgy will be restarted. To be precise, two commands will be issued, defined as below:
-```source.c++
-#define STOP_COMMAND  "sudo $SILGYDIR/bin/silgystop"
-#define START_COMMAND "sudo $SILGYDIR/bin/silgystart"
-```
+This way silgy_watcher will make a HTTP request every half an hour on the local port 80. If it can't connect or the response doesn't begin with `HTTP/1.1`, Silgy will be restarted.
 
-You can change these and a couple of other parameters in silgy.conf:
+There are a couple of parameters affecting silgy_watcher that you can add to silgy.conf:
 
 Parameter|Description|Default
 -----|-----|-----
-watcherLogLevel|Log level for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|0
-watcherLogToStdout|Log to stdout for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|0
-watcherLogRestart|Log level for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher) if restart is performed|3
-watcherStartCmd|Start command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystart
-watcherStopCmd|Stop command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystop
+watcherLogLevel|Log level|0
+watcherLogToStdout|Log to stdout|0
+watcherLogRestart|Log level if restart is performed|3
+watcherStartCmd|Start command|sudo $SILGYDIR/bin/silgystart
+watcherStopCmd|Stop command|sudo $SILGYDIR/bin/silgystop
