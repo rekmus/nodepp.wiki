@@ -74,7 +74,7 @@ Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_log
 
 ### Keep Me Logged In
 
-Adding *keep=on* to the login request will set **ls** cookie expiration to date to +30 days. Therefore — until you call [silgy_usr_logout()](https://github.com/silgy/silgy/wiki/silgy_usr_logout) — every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as "logged in". Note that silgy_usr_logout() removes all records that belong to the user so it will log them out from every device.
+Adding *keep=on* to the login request will set **ls** cookie expiration to date to +30 days. Therefore – until you call [silgy_usr_logout()](https://github.com/silgy/silgy/wiki/silgy_usr_logout) – every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as "logged in". Note that silgy_usr_logout() removes all records that belong to the user so it will log them out from every device.
 
 ### Otherwise
 
@@ -86,4 +86,11 @@ Logged in sessions are cached for 30 minutes after last activity. Within this ra
 
 ### Unsuccessful logins
 
-Unsuccessful login count and time is stored in `users.ula_cnt` and `users.ula_time`. User can try 3 times without negative consequences. Then, to prevent brute-force attacks, the fourth attempt requires waiting for 1 minute, fifth — for 10 minutes, sixth — for 1 hour.
+Unsuccessful login count and time is stored in `users.ula_cnt` and `users.ula_time`. Then there are 4 tresholds affecting the next attempts:
+
+Macro|Description|Default
+-----|-----|-----
+MAX_ULA_BEFORE_FIRST_SLOW|Maximum unsuccessful login attempts before first slowing down (1 attempt per minute will be allowed)|5
+MAX_ULA_BEFORE_SECOND_SLOW|Maximum unsuccessful login attempts before second slowing down (1 attempt per hour will be allowed)|10
+MAX_ULA_BEFORE_THIRD_SLOW|Maximum unsuccessful login attempts before third slowing down (1 attempt per day will be allowed)|20
+MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|100
