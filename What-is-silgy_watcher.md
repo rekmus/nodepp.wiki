@@ -16,7 +16,7 @@ SILGYDIR=<your SILGYDIR>
 # Silgy Watcher
   0,30 *    *    *     *       $SILGYDIR/bin/silgy_watcher
 ```
-This way silgy_watcher will make a HTTP request every half an hour on the local port 80. If it can't connect or the response doesn't begin with `HTTP/1.1`, Silgy will be restarted.
+This way silgy_watcher will make a HTTP request every half an hour on the local HTTP port defined in silgy.conf (or 80 if not defined). If it can't connect or the response doesn't begin with `HTTP/1.1`, Silgy will be restarted.
 
 ## Parameters
 
@@ -29,3 +29,4 @@ watcherLogToStdout|Log to stdout|0
 watcherLogRestart|Log level if restart is performed|3
 watcherStartCmd|Start command|sudo $SILGYDIR/bin/silgystart
 watcherStopCmd|Stop command|sudo $SILGYDIR/bin/silgystop
+watcherWait|Wait between stop and start (in seconds)|10
