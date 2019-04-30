@@ -18,6 +18,8 @@ SILGYDIR=<your SILGYDIR>
 ```
 This way silgy_watcher will make a HTTP request every half an hour on the local port 80. If it can't connect or the response doesn't begin with `HTTP/1.1`, Silgy will be restarted.
 
+## Parameters
+
 There are a couple of parameters affecting silgy_watcher that you can add to silgy.conf:
 
 Parameter|Description|Default
