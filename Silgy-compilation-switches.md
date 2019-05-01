@@ -103,7 +103,7 @@ Don't add ampersands to [CALL_REST()](https://github.com/silgy/silgy/wiki/Silgy-
 
 Sets the memory model.
 
-macro|max connections|max user sessions|Approx. Silgy Hello World usage (MB)
+macro|max connections|max user sessions|Approx. Silgy Hello World footprint (MB)
 -----|--------------:|----------------:|-----------------:
 MEM_TINY|10|5|7
 MEM_SMALL (default)|20|10|19
