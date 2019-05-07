@@ -38,9 +38,9 @@ FD_MON_POLL|Monitor connected sockets using poll()|Default on Linux
 FD_MON_SELECT|Monitor connected sockets using select()|Default on Windows
 HSTS_MAX_AGE|HSTS max-age parameter|31536000
 LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
-MAX_ULA_BEFORE_FIRST_SLOW|Maximum unsuccessful login attempts before first slowing down (1 attempt per minute will be allowed)|5
-MAX_ULA_BEFORE_SECOND_SLOW|Maximum unsuccessful login attempts before second slowing down (1 attempt per hour will be allowed)|10
-MAX_ULA_BEFORE_THIRD_SLOW|Maximum unsuccessful login attempts before third slowing down (1 attempt per day will be allowed)|20
-MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|100
+MAX_ULA_BEFORE_FIRST_SLOW|Maximum unsuccessful login attempts before first slowing down (1 attempt per minute will be allowed)|10
+MAX_ULA_BEFORE_SECOND_SLOW|Maximum unsuccessful login attempts before second slowing down (1 attempt per hour will be allowed)|25
+MAX_ULA_BEFORE_THIRD_SLOW|Maximum unsuccessful login attempts before third slowing down (1 attempt per day will be allowed)|100
+MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|1000
 NO_HSTS|Turn HSTS off|
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
