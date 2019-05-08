@@ -6,7 +6,7 @@ Renders admin info page showing uptime, the main counters, memory usage and rece
 
 **users** is the number of last seen users to show; if 0, users table will not be shown;  
 **ai** is the pointer to a structure describing additional columns to be shown;  
-**ai_cnt** is the number of ai records;
+**ai_cnt** is the number of ai records;  
 **header_n_footer** if TRUE, then standard HTML [header](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) & [footer](https://github.com/silgy/silgy/wiki/OUT_HTML_-FOOTER) will be added;
 
 By default, the following columns will be shown: id, email, name, created, last_login, visits (desktop) or email, last_login, visits (mobile). If no other columns are required, then ai can be NULL and ai_cnt will be ignored.
