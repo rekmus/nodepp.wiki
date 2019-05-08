@@ -27,7 +27,7 @@ None
                 {"SELECT COUNT(*) FROM site_content WHERE user_id=id", "Entries", "long"}
             };
 
-            silgy_admin_info(ci, 20, ai, 2);
+            silgy_admin_info(ci, 20, ai, 2, true);
         }
         else
             gen_page_dashboard(ci);
