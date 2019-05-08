@@ -1,10 +1,10 @@
-### `void silgy_admin_info(int ci, int rows, admin_info_t ai[], int ai_cnt)`
+### `void silgy_admin_info(int ci, int users, admin_info_t ai[], int ai_cnt)`
 
 ### Description
 
 Renders admin info page showing uptime, the main counters, memory usage and recently seen users (if USERS module is enabled).
 
-**rows** is the number of last seen users to show;  
+**users** is the number of last seen users to show; if 0, users table will not be shown;  
 **ai** is the pointer to a structure describing additional columns to be shown;  
 **ai_cnt** is the number of ai records;
 
