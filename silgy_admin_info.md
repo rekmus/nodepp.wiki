@@ -4,8 +4,8 @@
 
 Renders admin info page showing uptime, the main counters, memory usage and recently seen users (if USERS module is enabled).
 
-**rows** is the number of last seen users to show;
-**ai** is the pointer to a structure describing additional columns to be shown;
+**rows** is the number of last seen users to show;  
+**ai** is the pointer to a structure describing additional columns to be shown;  
 **ai_cnt** is the number of ai records;
 
 By default, the following columns will be shown: id, email, name, created, last_login, visits (desktop) or email, last_login, visits (mobile). If no other columns are required, then ai can be NULL and ai_cnt will be ignored.
@@ -16,6 +16,7 @@ None
 
 ### Example
 ```source.c++
+    // ...
     else if ( REQ("dashboard") )
     {
         if ( ADMIN )
