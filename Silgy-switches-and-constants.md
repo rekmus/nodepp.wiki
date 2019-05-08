@@ -4,7 +4,9 @@ Silgy engine and library use a number of switches and constants, defined as macr
 #define APP_MIN_USERNAME_LEN  3
 #define APP_MIN_PASSWORD_LEN  8
 
-#define ASYNC
+#define DBMYSQL
+#define USERS
+#define HTTPS
 ```
 If not present in silgy_app.h, they will have their default values defined in silgy.h, silgy_lib.h and silgy_usr.h.
 
@@ -34,6 +36,8 @@ APP_VERSION|Displayed at the beginning of the log|1.0
 APP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
 CONN_TIMEOUT|Connection timeout (seconds)|180
+EXPIRES_STATICS|Used to calculate response header value for static resources (days from today)|90
+EXPIRES_GENERATED|Used to calculate response header value for rendered content (days from today)|30
 FD_MON_POLL|Monitor connected sockets using poll()|Default on Linux
 FD_MON_SELECT|Monitor connected sockets using select()|Default on Windows
 HSTS_MAX_AGE|HSTS max-age parameter|31536000
