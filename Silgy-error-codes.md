@@ -2,14 +2,14 @@
 
 Macro|Value|Description
 -----| ---:|-----
-ERR_INVALID_REQUEST|1|If returned from app_process_req(), it will set response HTTP status to 400
-ERR_UNAUTHORIZED|2|If returned from app_process_req(), it will set response HTTP status to 401
-ERR_FORBIDDEN|3|If returned from app_process_req(), it will set response HTTP status to 403
-ERR_NOT_FOUND|4|If returned from app_process_req(), it will set response HTTP status to 404
-ERR_INT_SERVER_ERROR|5|If returned from app_process_req(), it will set response HTTP status to 500
-ERR_SERVER_TOOBUSY|6|If returned from app_process_req(), it will set response HTTP status to 503
-ERR_FILE_TOO_BIG|7|
-ERR_REDIRECTION|8|
+ERR_INVALID_REQUEST|1|Translates to HTTP status to 400
+ERR_UNAUTHORIZED|2|Translates to HTTP status to 401
+ERR_FORBIDDEN|3|Translates to HTTP status to 403
+ERR_NOT_FOUND|4|Translates to HTTP status to 404
+ERR_INT_SERVER_ERROR|5|Translates to HTTP status to 500
+ERR_SERVER_TOOBUSY|6|Translates to HTTP status to 503
+ERR_FILE_TOO_BIG|7|Uploaded file is too big
+ERR_REDIRECTION|8|Used internally by the engine
 ERR_ASYNC_NO_SUCH_SERVICE|9|
 ERR_ASYNC_TIMEOUT|10|
 ERR_REMOTE_CALL|11|
