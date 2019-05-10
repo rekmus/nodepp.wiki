@@ -2,6 +2,7 @@
 
 Macro|Value|Description
 -----| ---:|-----
+OK|0|OK
 ERR_INVALID_REQUEST|1|Translates to HTTP status to 400
 ERR_UNAUTHORIZED|2|Translates to HTTP status to 401
 ERR_FORBIDDEN|3|Translates to HTTP status to 403
