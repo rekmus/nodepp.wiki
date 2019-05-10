@@ -34,6 +34,9 @@ APP_SESID_LEN|Session id length used in cookies|15
 APP_VERSION|Displayed at the beginning of the log|1.0
 APP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
+ASYNC_AUSES|Share application user session (auses) between main (gateway) and service modules|
+BLACKLISTAUTOUPDATE|Automatically add malicious IPs to the file defined in *blockedIPList*|
+DBMYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*|
 DEF_RES_AUTH_LEVEL|Default resource authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_NONE
 DEF_USER_AUTH_LEVEL|Default user authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_USER
 CONN_TIMEOUT|Connection timeout (seconds)|180
