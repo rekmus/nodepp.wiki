@@ -15,7 +15,7 @@ AUTH_LEVEL_USER<br>AUTH_LEVEL_CUSTOMER<br>AUTH_LEVEL_STAFF<br>AUTH_LEVEL_MODERAT
 
 Resources not set with silgy_set_auth_level() get default level specified in [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h) DEF_RES_AUTH_LEVEL.
 
-[Static resources](https://github.com/silgy/silgy#static-resources) always have AUTH_LEVEL_NONE.
+Static resources always have AUTH_LEVEL_NONE.
 
 ### Returns
 
