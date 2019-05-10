@@ -4,6 +4,8 @@
 
 Logs user in. *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main).
 
+silgy_usr_xxx functions directly read the query string / payload data.
+
 Request must contain the following parameters:
 
 If no USERSBY... compilation switch is present or [USERSBYLOGIN](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#usersbylogin) is present:
