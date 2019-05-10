@@ -74,7 +74,7 @@ Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_log
 
 ### Keep Me Logged In
 
-Adding *keep=on* to the login request will set **ls** cookie expiration to date to +30 days. Therefore – until you call [silgy_usr_logout()](https://github.com/silgy/silgy/wiki/silgy_usr_logout) – every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as "logged in". Note that silgy_usr_logout() removes all records that belong to the user so it will log them out from every device.
+Adding *keep=on* to the login request will set **ls** cookie expiration to date to +30 days. Therefore – until you call [silgy_usr_logout()](https://github.com/silgy/silgy/wiki/silgy_usr_logout) – every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as "logged in".
 
 ### Otherwise
 
