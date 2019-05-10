@@ -94,7 +94,7 @@ Logged in sessions are not closed but downgraded to anonymous. This can happen e
 
 ## ASYNC requests
 
-Engine user session is always shared between the master (gateway) process (silgy_app) and the services (silgy_svc). For the application part to be shared, ASYNC_AUSES needs to be defined in silgy_app.h. In this case, make sure the message queue buffers are large enough if your ausession_t is large. Those can be set using APP_ASYNC_REQ_MSG_SIZE and APP_ASYNC_RES_MSG_SIZE. Current structures' sizes are always logged at startup, i.e.:
+Engine user session is always shared between the master (gateway) process (silgy_app) and the services (silgy_svc). For the application part to be shared, ASYNC_AUSES needs to be defined in silgy_app.h. In this case, make sure the message queue buffers are large enough for your ausession_t. Those can be set using APP_ASYNC_REQ_MSG_SIZE and APP_ASYNC_RES_MSG_SIZE. Current structures' sizes are always logged at startup, i.e.:
 
 ```
 ASYNC req.hdr size = 2568 B (2 kB / 0.00 MB)
