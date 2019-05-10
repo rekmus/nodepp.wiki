@@ -26,39 +26,11 @@ Sample service module is [pretty simple](https://github.com/silgy/silgy/blob/mas
 
 Note that mq is only available on Linux/UNIX platforms. I'm experimenting with Windows IPC, however it's not ready yet.
 
-### ASYNC_AUSES
-
-Share application user session (auses) between main (gateway) and service modules.
-
-### BLACKLISTAUTOUPDATE
-
-Automatically add malicious IPs to the file defined in *blockedIPList*.
-
-### DBMYSQL
-
-Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*.
-
 ### DBMYSQLRECONNECT
 
 [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) compilation switch is required.
 
 Open MySQL connection with auto-reconnect option. I recommend not to use this option at the beginning, until you're familiar with MySQL settings, for reconnect happens quietly and without you knowing, this may be impacting your app's performance. However, if you know what [wait_timeout](https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_wait_timeout) is and you know how often you may expect those quiet reconnects, by all means — use it.
-
-### DOMAINONLY
-
-Always redirect to APP_DOMAIN.
-
-### DONT_LOOK_FOR_INDEX
-
-By default, when there's a plain `GET /` request, and `res/index.html` is present, Silgy serves it. Use this flag to disable this.
-
-### DONT_RESCAN_RES
-
-By default, Silgy engine rescans `res` and `resmin` directories every 60 seconds, rereading the files when changed. Use this flag to disable this.
-
-### DUMP
-
-Highest level debug output. Use with care, as this may produce quite a huge log files.
 
 ### HTTPS
 
@@ -94,10 +66,6 @@ g++ silgy_app.cpp ^
 -o silgy_app ^
 -static
 ```
-
-### JSON_NO_AUTO_AMPERSANDS
-
-Don't add ampersands to [CALL_REST()](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON_xxx](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros.
 
 ### MEM_TINY, MEM_SMALL, MEM_MEDIUM, MEM_LARGE, MEM_XLARGE, MEM_XXLARGE, MEM_XXXLARGE
 
@@ -135,10 +103,6 @@ When this flag is set, it sends it in the following format:
 {"code":0,"category":"OK","message":"OK"}
 ```
 
-### NO_IDENTITY
-
-By default Silgy introduces itself in HTTP headers, with `Server: Silgy`. Use this flag to disable this.
-
 ### OUTCHECKREALLOC, OUTCHECK, OUTFAST
 
 Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Initially, all the output buffers are of OUT_BUFSIZE size (currently 256 kB) and they may or may not be resized if necessary.
@@ -158,22 +122,3 @@ macro|notes
 QS_DEF_HTML_ESCAPE (default)|HTML-escape value, i.e. ' will become &amp;apos;
 QS_DEF_SQL_ESCAPE|SQL-escape value, i.e. ' will become \\'
 QS_DEF_DONT_ESCAPE|Don't escape value
-
-### REST_CALL_DONT_CACHE_ADDRINFO
-By default [CALL_REST()](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy) caches last 100 addresses to avoid unnecessary DNS querying. Use this flag to disable this.
-
-### USERS
-
-Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) defined as well.
-
-### USERSBYEMAIL
-
-[USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switch is required.
-
-Use email to authenticate users. Mutually exclusive with [USERSBYLOGIN](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#usersbylogin).
-
-### USERSBYLOGIN
-
-[USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switch is required.
-
-Use login to authenticate users. Mutually exclusive with [USERSBYEMAIL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#usersbyemail).
