@@ -2,7 +2,9 @@
 
 ### Description
 
-Saves or deletes user account. *ci* is the *connection index* passed by the engine to `app_process_req`. Existing password (*opasswd*) must be present to make any changes to the user account.
+Saves or deletes user account. *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main). Existing password (*opasswd*) must be present to make any changes to the user account.
+
+silgy_usr_xxx functions directly read the query string / payload data.
 
 Request must contain the following parameters:
 
