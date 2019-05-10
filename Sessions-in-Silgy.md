@@ -19,7 +19,7 @@ macro|notes
 AUTH_LEVEL_NONE|No user session is required.
 AUTH_LEVEL_ANONYMOUS|Anonymous user session is required. If there's no valid **as** cookie, anonymous user session is started.
 AUTH_LEVEL_LOGGEDIN|Logged in user session is required. If request does not have valid **ls** cookie, it's redirected to URI defined in [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h) APP_LOGIN_URI.
-AUTH_LEVEL_ADMIN|Logged in as admin is required. If USERSBYLOGIN is used, current user must be "admin" or – if USERSBYEMAIL is used – current user must be equal to APP_ADMIN_EMAIL in [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h). Otherwise request will receive 404 (security by obscurity).
+AUTH_LEVEL_USER<br>AUTH_LEVEL_CUSTOMER<br>AUTH_LEVEL_ADMIN|Logged in as admin is required. If USERSBYLOGIN is used, current user must be "admin" or – if USERSBYEMAIL is used – current user must be equal to APP_ADMIN_EMAIL in [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h). Otherwise request will receive 404 (security by obscurity).
 
 Resources not set with `silgy_set_auth_level()` get default level specified in [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h) DEF_RES_AUTH_LEVEL.
 
@@ -61,7 +61,7 @@ There are two data sets holding session information:
 
     ```source.c++
     typedef struct {
-        int id;
+        char dummy;
         // add your own struct members here
     } ausession_t;
     ```
