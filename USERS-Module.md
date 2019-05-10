@@ -67,7 +67,7 @@ You can download [Toy Facebook project](https://github.com/silgy/tfb) as a templ
 You may want to learn about [sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy) first.
 
 Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_login) call does the following:
-* Sets the **uses** array record values (accessible via US macro),
+* Sets the **uses** array record values (accessible via [US](https://github.com/silgy/silgy/wiki/US) macro),
 * Adds record to users_logins table,
 * Adds **ls** cookie to the response,
 * Updates users.visits and users.last_login.
