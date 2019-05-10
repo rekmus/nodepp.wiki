@@ -90,7 +90,7 @@ Unsuccessful login count and time is stored in `users.ula_cnt` and `users.ula_ti
 
 Macro|Description|Default
 -----|-----| ---:
-MAX_ULA_BEFORE_FIRST_SLOW|Maximum unsuccessful login attempts before first slowing down (1 attempt per minute will be allowed)|5
-MAX_ULA_BEFORE_SECOND_SLOW|Maximum unsuccessful login attempts before second slowing down (1 attempt per hour will be allowed)|10
-MAX_ULA_BEFORE_THIRD_SLOW|Maximum unsuccessful login attempts before third slowing down (1 attempt per day will be allowed)|20
-MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|100
+MAX_ULA_BEFORE_FIRST_SLOW|Maximum unsuccessful login attempts before first slowing down (1 attempt per minute will be allowed)|10
+MAX_ULA_BEFORE_SECOND_SLOW|Maximum unsuccessful login attempts before second slowing down (1 attempt per hour will be allowed)|25
+MAX_ULA_BEFORE_THIRD_SLOW|Maximum unsuccessful login attempts before third slowing down (1 attempt per 23 hours will be allowed)|100
+MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|1000
