@@ -7,7 +7,7 @@ Sets required authorization level for the resource.
 *level* can have one of the following values:
 
 macro|value|notes
------|-----|-----
+-----| ---:|-----
 AUTH_LEVEL_NONE|0|No user session is required.
 AUTH_LEVEL_ANONYMOUS|1|Anonymous user session is required. If there's no valid **as** cookie, anonymous user session is started.
 AUTH_LEVEL_LOGGEDIN|2|Logged in user session is required. If request does not have valid **ls** cookie, it's redirected to URI defined in [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h) APP_LOGIN_URI.
