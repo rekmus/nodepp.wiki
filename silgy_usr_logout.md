@@ -2,7 +2,7 @@
 
 ### Description
 
-Logs user out. *ci* is the *connection index* passed by the engine to `app_process_req`.
+Logs user out. *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main).
 
 ### Returns
 
