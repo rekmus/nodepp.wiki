@@ -37,13 +37,18 @@ APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.c
 ASYNC_AUSES|Share application user session (auses) between main (gateway) and service modules|
 BLACKLISTAUTOUPDATE|Automatically add malicious IPs to the file defined in *blockedIPList*|
 DBMYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*|
+CONN_TIMEOUT|Connection timeout (seconds)|180
 DEF_RES_AUTH_LEVEL|Default resource authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_NONE
 DEF_USER_AUTH_LEVEL|Default user authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_USER
-CONN_TIMEOUT|Connection timeout (seconds)|180
+DOMAINONLY|Always redirect to APP_DOMAIN|
+DONT_LOOK_FOR_INDEX|By default, when there's a plain `GET /` request, and `res/index.html` is present, Silgy serves it. Use this flag to disable this.|
+DONT_RESCAN_RES|By default, Silgy engine rescans `res` and `resmin` directories every 60 seconds, rereading the files when changed. Use this flag to disable this.|
+DUMP|Highest level debug output. Use with care, as this may produce quite a huge log files.|
 EXPIRES_STATICS|Used to calculate response header value for static resources (days from today)|90
 EXPIRES_GENERATED|Used to calculate response header value for rendered content (days from today)|30
 FD_MON_POLL|Monitor connected sockets using poll()|Default on Linux
 FD_MON_SELECT|Monitor connected sockets using select()|Default on Windows
+JSON_NO_AUTO_AMPERSANDS|Don't add ampersands to [CALL_REST()](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON_xxx](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros|
 HSTS_MAX_AGE|HSTS max-age parameter|31536000
 LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
 MAX_ULA_BEFORE_FIRST_SLOW|Maximum unsuccessful login attempts before first slowing down (1 attempt per minute will be allowed)|10
@@ -51,4 +56,9 @@ MAX_ULA_BEFORE_SECOND_SLOW|Maximum unsuccessful login attempts before second slo
 MAX_ULA_BEFORE_THIRD_SLOW|Maximum unsuccessful login attempts before third slowing down (1 attempt per day will be allowed)|100
 MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|1000
 NO_HSTS|Turn HSTS off|
+NO_IDENTITY|By default Silgy introduces itself in HTTP headers, with `Server: Silgy`. Use this flag to disable this.|
+REST_CALL_DONT_CACHE_ADDRINFO|By default [CALL_REST()](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy) caches last 100 addresses to avoid unnecessary DNS querying. Use this flag to disable this.|
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
+USERS|Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) defined as well.|
+USERSBYEMAIL|Use email to authenticate users. Mutually exclusive with USERSBYLOGIN.|
+USERSBYLOGIN|Use login to authenticate users. Mutually exclusive with USERSBYEMAIL|*(default)*
