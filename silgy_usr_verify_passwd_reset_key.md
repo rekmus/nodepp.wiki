@@ -2,7 +2,7 @@
 
 ### Description
 
-Verifies password reset key *linkkey*. *ci* is the *connection index* passed by the engine to `app_process_req`. *linkkey* is validated against `users_p_resets` table. Also, it has to be not older than 24 hours.
+Verifies password reset key *linkkey*. *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main). *linkkey* is validated against `users_p_resets` table. Also, it has to be not older than 24 hours.
 
 ### Returns
 
