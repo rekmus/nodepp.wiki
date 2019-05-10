@@ -18,7 +18,6 @@ APP_ASYNC_MQ_MAXMSG|Max messages in message queue|10
 APP_ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
 APP_ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 APP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
-APP_DEF_AUTH_LEVEL|Default authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_NONE
 APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
 APP_DOMAIN|Domain name, used in redirections with [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) compilation switch and by the visits counter|
 APP_EMAIL_FROM_USER|Send an email using [silgy_email()](https://github.com/silgy/silgy/wiki/silgy_email) as a specific user|noreply
@@ -35,6 +34,7 @@ APP_SESID_LEN|Session id length used in cookies|15
 APP_VERSION|Displayed at the beginning of the log|1.0
 APP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
+DEF_RES_AUTH_LEVEL|Default resource authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_NONE
 CONN_TIMEOUT|Connection timeout (seconds)|180
 EXPIRES_STATICS|Used to calculate response header value for static resources (days from today)|90
 EXPIRES_GENERATED|Used to calculate response header value for rendered content (days from today)|30
