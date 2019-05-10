@@ -2,7 +2,9 @@
 
 ### Description
 
-Resets user password. *ci* is the *connection index* passed by the engine to `app_process_req`.
+Resets user password. *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main).
+
+silgy_usr_xxx functions directly read the query string / payload data.
 
 Request must contain the following parameters:
 
