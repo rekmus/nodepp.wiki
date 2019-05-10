@@ -16,9 +16,8 @@ httpsPort=443
 
 # ----------------------------------------------------------------------------
 # HTTPS
-
-# mandatory if HTTPS is enabled
 certFile=/etc/letsencrypt/live/example.com/fullchain.pem
+certChainFile=/etc/letsencrypt/live/example.com/chain.pem
 keyFile=/etc/letsencrypt/live/example.com/privkey.pem
 
 # ----------------------------------------------------------------------------
@@ -46,7 +45,7 @@ myParam2=someOtherValue
 
 Parameters are case sensitive.
 
-Apart from predefined parameters, you can add your own and read them in `app_init()` with [silgy_read_param_str](https://github.com/silgy/silgy/wiki/silgy_read_param_str) and [silgy_read_param_int](https://github.com/silgy/silgy/wiki/silgy_read_param_int).
+Apart from predefined parameters, you can add your own and read them in [silgy_app_init()](https://github.com/silgy/silgy/wiki/silgy_app_init) with [silgy_read_param_str()](https://github.com/silgy/silgy/wiki/silgy_read_param_str) and [silgy_read_param_int()](https://github.com/silgy/silgy/wiki/silgy_read_param_int).
 
 Parameter|Description|Default
 -----|-----|-----
