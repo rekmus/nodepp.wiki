@@ -24,7 +24,7 @@ Returns OK or one of the error codes:
 
 ### Example
 
-See `app_process_req` function in [silgy_app.cpp](https://github.com/silgy/tfb/blob/master/src/silgy_app.cpp) in [Toy Facebook](https://github.com/silgy/tfb) project.
+See `silgy_app_main` function in [silgy_app.cpp](https://github.com/silgy/tfb/blob/master/src/silgy_app.cpp) in [Toy Facebook](https://github.com/silgy/tfb) project.
 
 ### Notes
 
