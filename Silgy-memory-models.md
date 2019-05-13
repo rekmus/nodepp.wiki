@@ -1,12 +1,12 @@
-macro|max connections|max user sessions|Approx. Silgy Hello World footprint (MB)
------|--------------:|----------------:|-----------------:
-MEM_TINY|10|5|7
-MEM_SMALL (default)|20|10|19
-MEM_MEDIUM|200|100|71
-MEM_LARGE|1000|500|287
-MEM_XLARGE|5000|2500|1366
-MEM_XXLARGE|10000|5000|>2000
-MEM_XXXLARGE|20000|10000|
+macro|max connections|max user sessions|OUT_BUFSIZE (kB)|Approx. Silgy Hello World footprint (MB)
+-----| ---:| ---:| ---:
+MEM_TINY|10|5|64|7
+MEM_SMALL (default)|20|10|128|19
+MEM_MEDIUM|200|100|256|71
+MEM_LARGE|1000|500|256|287
+MEM_XLARGE|5000|2500|256|1366
+MEM_XXLARGE|10000|5000|256|>2000
+MEM_XXXLARGE|20000|10000|256|
 
 When all the connections or sessions are taken, the next request will receive status 503.
 
