@@ -98,6 +98,7 @@ Name|Description
 Name|Description
 ----|----
 [silgy_usr_activate](https://github.com/silgy/silgy/wiki/silgy_usr_activate)|Activates user account
+[silgy_usr_add_user](https://github.com/silgy/silgy/wiki/silgy_usr_add_user)|Adds new user account without using current session
 [silgy_usr_change_password](https://github.com/silgy/silgy/wiki/silgy_usr_change_password)|Changes user password
 [silgy_usr_create_account](https://github.com/silgy/silgy/wiki/silgy_usr_create_account)|Creates user account
 [silgy_usr_email_registered](https://github.com/silgy/silgy/wiki/silgy_usr_email_registered)|Checks whether email is already registered
