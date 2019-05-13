@@ -1,20 +1,20 @@
 ### 1. Install OpenSSL
 
-```
+    ```
     sudo yum install openssl-devel
-```
+    ```
 
 ### 2. Add OpenSSL libraries to compilation script(s)
 
     So [m](https://github.com/silgy/silgy/blob/master/src/m) would look like this:
 
-```
+    ```
     g++ silgy_app.cpp \
     ../lib/silgy_eng.c ../lib/silgy_lib.c ../lib/silgy_usr.c \
     -s -O3 \
     -lssl -lcrypto \
     -o ../bin/silgy_app
-```
+    ```
 
 ### 3. Get a certificate and the key pair
 
@@ -24,8 +24,8 @@
 
     Set *certFile*, *keyFile* and optionally *certChainFile* in `$SILGYDIR/bin/silgy.conf`:
 
-```
+    ```
     certFile=/etc/letsencrypt/live/example.com/fullchain.pem
     certChainFile=/etc/letsencrypt/live/example.com/chain.pem
     keyFile=/etc/letsencrypt/live/example.com/privkey.pem
-```
+    ```
