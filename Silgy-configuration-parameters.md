@@ -1,4 +1,4 @@
-At startup, Silgy engine looks for `silgy.conf` in `$SILGYDIR/bin` directory. If not found, it tries current directory. If still not found, it assumes default values.
+At startup, Silgy engine looks for `silgy.conf` in `$SILGYDIR/bin` directory. If not found, it tries current directory. If still not found, it sets the default values.
 
 Example `silgy.conf`:
 
@@ -51,20 +51,20 @@ Parameter|Description|Default
 -----|-----|-----
 ASYNCDefTimeout|Default timeout for [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC)|30
 blockedIPList|Blocked IP file|
-certChainFile|Certificate chain file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
-certFile|Certificate file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
-dbHost|MySQL host name or address when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
-dbName|MySQL database name when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
-dbPassword|MySQL database password when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
-dbPort|MySQL port number when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|0
-dbUser|MySQL databse user name when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) is enabled|
+certChainFile|Certificate chain file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
+certFile|Certificate file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
+dbHost|MySQL host name or address when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
+dbName|MySQL database name when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
+dbPassword|MySQL database password when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
+dbPort|MySQL port number when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|0
+dbUser|MySQL databse user name when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
 httpPort|HTTP port to listen to. Ovewrittable by a command line argument.|80
 httpsPort|HTTPS port to listen to|443
-keyFile|Private key file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#https) is enabled|
+keyFile|Private key file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
 logCombined|0 = Common Log Format, 1 = Combined Log Format|0
-logLevel|Log level corresponding to [logging macros](https://github.com/silgy/silgy#void-alwaysconst-char-str--void-errconst-char-str--void-warconst-char-str--void-infconst-char-str--void-dbgconst-char-str-): 0 = no log file, 1 = errors only, 2 = up to warnings, 3 = up to info, 4 = up to debug|3
+logLevel|Log level corresponding to [logging macros](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#logging): 0 = no log file, 1 = errors only, 2 = up to warnings, 3 = up to info, 4 = up to debug|3
 logToStdout|Log to stdout instead of a file|0
-test|When set to 1, there's a different behaviour when [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) is set, blocked IP list is ignored, as well as Upgrade-Insecure-Requests, and there's `_t` attached to a log file name|0
+test|When set to 1, there's a different behaviour when [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is set, blocked IP list is ignored, as well as Upgrade-Insecure-Requests, and there's `_t` attached to a log file name|0
 usersRequireAccountActivation|Require user account activation via link emailed to user|0
 watcherLogLevel|Log level for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|0
 watcherLogToStdout|Log to stdout for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|0
