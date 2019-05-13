@@ -6,7 +6,7 @@
 
 ### 2. Add OpenSSL libraries to compilation script(s)
 
-So [m](https://github.com/silgy/silgy/blob/master/src/m) would look like this:
+    So [m](https://github.com/silgy/silgy/blob/master/src/m) would look like this:
 
 ```
     g++ silgy_app.cpp \
@@ -18,11 +18,11 @@ So [m](https://github.com/silgy/silgy/blob/master/src/m) would look like this:
 
 ### 3. Get a certificate and the key pair
 
-[Let's Encrypt](https://letsencrypt.org/) is a good place to get one for free. Their certs are accepted by all popular browsers.
+    [Let's Encrypt](https://letsencrypt.org/) is a good place to get one for free. Their certs are accepted by all popular browsers.
 
 ### 4. Update configuration
 
-Set *certFile*, *keyFile* and optionally *certChainFile* in `$SILGYDIR/bin/silgy.conf`:
+    Set *certFile*, *keyFile* and optionally *certChainFile* in `$SILGYDIR/bin/silgy.conf`:
 
 ```
     certFile=/etc/letsencrypt/live/example.com/fullchain.pem
