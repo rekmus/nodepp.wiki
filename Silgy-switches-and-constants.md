@@ -13,16 +13,16 @@ If not present in silgy_app.h, they will have their default values defined in si
 Macro|Description|Default
 -----|-----|-----
 APP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
-APP_ASYNC_ID|Unique integer needed when there's more than one Silgy application using [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#async) on the same machine|
+APP_ASYNC_ID|Unique integer needed when there's more than one Silgy application using ASYNC on the same machine|
 APP_ASYNC_MQ_MAXMSG|Max messages in message queue|10
 APP_ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
 APP_ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 APP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
 APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
-APP_DOMAIN|Domain name, used in redirections with [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#domainonly) compilation switch and by the visits counter|
+APP_DOMAIN|Domain name, used in redirections with DOMAINONLY and by the visits counter|
 APP_EMAIL_FROM_USER|Send an email using [silgy_email()](https://github.com/silgy/silgy/wiki/silgy_email) as a specific user|noreply
 APP_ERROR_PAGE|Render your own error page. You also need to define `void silgy_app_error_page(int ci, int code)` in `silgy_app.cpp`.|
-APP_IP|Application host IP used by IP-blocking by [BLACKLISTAUTOUPDATE](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#blacklistautoupdate)|
+APP_IP|Application host IP used by IP-blocking by BLACKLISTAUTOUPDATE|
 APP_JSON_BUFSIZE|Maximum length of [JSON](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) string|65568
 APP_JSON_MAX_ELEMS|Maximum number of elements in [JSON objects](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json)|10
 APP_JSON_MAX_LEVELS|Maximum number of levels in [JSON objects](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json)|4
@@ -79,6 +79,6 @@ QS_DEF_SQL_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. SQ
 QS_DEF_DONT_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. Don't escape value.|
 REST_CALL_DONT_CACHE_ADDRINFO|By default [CALL_REST()](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy) caches last 100 addresses to avoid unnecessary DNS querying. Use this flag to disable this.|
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
-USERS|Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) defined as well.|
+USERS|Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have DBMYSQL defined as well.|
 USERSBYEMAIL|Use email to authenticate users. Mutually exclusive with USERSBYLOGIN.|
 USERSBYLOGIN|Use login to authenticate users. Mutually exclusive with USERSBYEMAIL|*(default)*
