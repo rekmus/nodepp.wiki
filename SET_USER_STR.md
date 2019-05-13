@@ -17,4 +17,4 @@ SET_USER_STR("last_page", REQ_URI);
 
 ### Notes
 
-Requires [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switch.
+Requires [USERS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) compilation switch.
