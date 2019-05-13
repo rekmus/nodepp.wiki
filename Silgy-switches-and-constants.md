@@ -39,7 +39,7 @@ ASYNC|Enable asynchronous module. Asynchronous module provides communication bet
 ASYNC_AUSES|Share application user session (auses) between main (gateway) and service modules|
 BLACKLISTAUTOUPDATE|Automatically add malicious IPs to the file defined in *blockedIPList*|
 DBMYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*|
-CONN_TIMEOUT|Connection timeout (seconds)|180
+CONN_TIMEOUT|HTTP connection timeout (seconds)|180
 DBMYSQLRECONNECT|Open MySQL connection with auto-reconnect option. I recommend not to use this option at the beginning, until you're familiar with MySQL settings, for reconnect happens quietly and without you knowing, this may be impacting your app's performance. See [wait_timeout](https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_wait_timeout).|
 DEF_RES_AUTH_LEVEL|Default resource authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_NONE
 DEF_USER_AUTH_LEVEL|Default user authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_USER
@@ -52,6 +52,7 @@ EXPIRES_STATICS|Used to calculate response header value for static resources (da
 EXPIRES_GENERATED|Used to calculate response header value for rendered content (days from today)|30
 FD_MON_POLL|Monitor connected sockets using poll()|Default on Linux
 FD_MON_SELECT|Monitor connected sockets using select()|Default on Windows
+HTTPS|Enable HTTPS. Both ports (*httpPort* & *httpsPort*) will be open and listened to. OpenSSL library (add -lssl -lcrypto to compilation script) and cerificate and a key are required.|
 JSON_NO_AUTO_AMPERSANDS|Don't add ampersands to [CALL_REST()](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON_xxx](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros|
 HSTS_MAX_AGE|HSTS max-age parameter|31536000
 LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
