@@ -42,6 +42,7 @@ DEF_RES_AUTH_LEVEL|Default resource authorization level, see [silgy_set_auth_lev
 DEF_USER_AUTH_LEVEL|Default user authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_USER
 DOMAINONLY|Always redirect to APP_DOMAIN|
 DONT_LOOK_FOR_INDEX|By default, when there's a plain `GET /` request, and `res/index.html` is present, Silgy serves it. Use this flag to disable this.|
+DONT_NOTIFY_NEW_USER|Disable notifying new user about the new account created with [silgy_usr_add_user()](https://github.com/silgy/silgy/wiki/silgy_usr_add_user)|
 DONT_RESCAN_RES|By default, Silgy engine rescans `res` and `resmin` directories every 60 seconds, rereading the files when changed. Use this flag to disable this.|
 DUMP|Highest level debug output. Use with care, as this may produce quite a huge log files.|
 EXPIRES_STATICS|Used to calculate response header value for static resources (days from today)|90
