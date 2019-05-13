@@ -67,8 +67,8 @@ NO_IDENTITY|By default Silgy introduces itself in HTTP headers, with `Server: Si
 OUTCHECKREALLOC|Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Every write checks available space, resizes if necessary.|*(default)*
 OUTCHECK|Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Every write checks available space, stop writing when exhausted.|
 OUTFAST|Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. No check, fast and dangerous.|
-QS_DEF_HTML_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. HTML-escapes value, i.e. ' will become &amp;apos;.|*(default)*
-QS_DEF_SQL_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. SQL-escapes value, i.e. ' will become \\'.|
+QS_DEF_HTML_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. HTML-escapes value, i.e. `'` will become `&amp;apos;`.|*(default)*
+QS_DEF_SQL_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. SQL-escapes value, i.e. `'` will become `\\'`.|
 QS_DEF_DONT_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. Don't escape value.|
 REST_CALL_DONT_CACHE_ADDRINFO|By default [CALL_REST()](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy) caches last 100 addresses to avoid unnecessary DNS querying. Use this flag to disable this.|
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
