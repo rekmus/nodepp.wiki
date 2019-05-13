@@ -17,4 +17,4 @@ Note 2. Memory requirements heavily depend on your application profile, particul
 Memory: 13 216 kB (12.91 MB / 0.01 GB)
 ```
 
-Note 3. MEM_XXLARGE and MEM_XXXLARGE will require 64-bit compilation.
+Note 3. MEM_XXLARGE and MEM_XXXLARGE will require 64-bit compilation to be able to allocate required memory.
