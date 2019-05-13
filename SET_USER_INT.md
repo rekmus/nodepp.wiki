@@ -17,4 +17,4 @@ SET_USER_INT("last_order_id", order_id);
 
 ### Notes
 
-Requires [USERS](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#users) compilation switch.
+Requires [USERS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) compilation switch.
