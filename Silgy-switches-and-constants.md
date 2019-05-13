@@ -61,6 +61,13 @@ MAX_ULA_BEFORE_FIRST_SLOW|Maximum unsuccessful login attempts before first slowi
 MAX_ULA_BEFORE_SECOND_SLOW|Maximum unsuccessful login attempts before second slowing down (1 attempt per hour will be allowed)|25
 MAX_ULA_BEFORE_THIRD_SLOW|Maximum unsuccessful login attempts before third slowing down (1 attempt per 23 hours will be allowed)|100
 MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|1000
+MEM_TINY|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
+MEM_SMALL|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|*(default)*
+MEM_MEDIUM|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
+MEM_LARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
+MEM_XLARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
+MEM_XXLARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
+MEM_XXXLARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
 MSG_FORMAT_JSON|Make [OUT_MSG_DESCRIPTION()](https://github.com/silgy/silgy/wiki/OUT_MSG_DESCRIPTION) to send response in JSON|
 NO_HSTS|Turn HSTS off|
 NO_IDENTITY|By default Silgy introduces itself in HTTP headers, with `Server: Silgy`. Use this flag to disable this.|
