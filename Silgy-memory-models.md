@@ -1,5 +1,5 @@
 macro|max connections|max user sessions|OUT_BUFSIZE (kB)|Approx. Silgy Hello World footprint (MB)
------| ---:| ---:| ---:
+-----| ---:| ---:| ---:| ---:
 MEM_TINY|10|5|64|7
 MEM_SMALL (default)|20|10|128|19
 MEM_MEDIUM|200|100|256|71
