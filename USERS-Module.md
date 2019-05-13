@@ -59,6 +59,16 @@ g++ silgy_app.cpp \
 ```
 At least this script works on AWS AMI distro, you may need to verify your paths if using something else.
 
+## Configuration
+
+Add database connection details to `$SILGYDIR/bin/silgy.conf`:
+
+```
+dbName=tfb
+dbUser=silgy
+dbPassword=silgypassword
+```
+
 ## Sample code
 You can download [Toy Facebook project](https://github.com/silgy/tfb) as a template for a typical web application with users.
 
