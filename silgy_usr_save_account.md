@@ -8,17 +8,19 @@ silgy_usr_xxx functions directly read the query string / payload data.
 
 Request must contain the following parameters:
 
-* email
-* passwd
-* rpasswd
-* opasswd
+* email (email)
+* passwd (new password – if to be changed)
+* rpasswd (new password again)
+* opasswd (old password)
 
 and optionally:
 
-* login
-* name
-* about
-* delete
+* login (login)
+* name (name)
+* about (about)
+* phone (phone)
+* delete (if `on` and no delconf is present – WAR_BEFORE_DELETE will be returned)
+* delconf (if `1` – indicates that user confirmed their will to delete the account)
 
 ### Returns
 
