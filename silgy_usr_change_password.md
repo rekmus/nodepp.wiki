@@ -8,9 +8,9 @@ silgy_usr_xxx functions directly read the query string / payload data.
 
 Request must contain the following parameters:
 
-* opasswd
-* passwd
-* rpasswd
+* opasswd (old password)
+* passwd (new password)
+* rpasswd (new password again)
 
 ### Returns
 
