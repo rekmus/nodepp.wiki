@@ -25,6 +25,7 @@ and also mandatory:
 and optionally:
 
 * name
+* phone
 * about
 * message
 
