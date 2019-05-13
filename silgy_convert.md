@@ -17,4 +17,4 @@ strcpy(plain, silgy_convert(string, "UTF-8", "ASCII//TRANSLIT"));
 
 ### Notes
 
-Requires [ICONV](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#iconv) compilation switch.
+Requires [ICONV](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) compilation switch.
