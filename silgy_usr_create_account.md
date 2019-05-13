@@ -2,7 +2,7 @@
 
 ### Description
 
-Creates user account. *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main).
+Creates user account. *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main). New user will have auth_level set to DEF_USER_AUTH_LEVEL.
 
 silgy_usr_xxx functions directly read the query string / payload data.
 
@@ -19,15 +19,16 @@ If [USERSBYEMAIL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches
 
 and also mandatory:
 
-* passwd
-* rpasswd
+* passwd (password)
+* rpasswd (repeat password)
 
 and optionally:
 
 * name
 * phone
 * about
-* message
+
+Create account form can contain hidden input named *message* to spoof robots. If it's not empty, the function will return ERR_ROBOT.
 
 ### Returns
 
