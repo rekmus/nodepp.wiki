@@ -8,7 +8,7 @@
 
 ## [Switches and constants](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants)
 
-## [Compilation switches (to be merged with Switches and constants)](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches)
+## [How to enable HTTPS](https://github.com/silgy/silgy/wiki/How-to-enable-HTTPS-in-Silgy)
 
 ## [Sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy)
 
