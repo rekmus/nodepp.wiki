@@ -17,4 +17,4 @@ CALL_ASYNC("getCustomer", cust_id);
 
 ### Notes
 
-Requires [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#async) compilation switch.
+Requires [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) compilation switch.
