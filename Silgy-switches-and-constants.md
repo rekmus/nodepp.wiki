@@ -64,6 +64,9 @@ MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|
 MSG_FORMAT_JSON|Make [OUT_MSG_DESCRIPTION()](https://github.com/silgy/silgy/wiki/OUT_MSG_DESCRIPTION) to send response in JSON|
 NO_HSTS|Turn HSTS off|
 NO_IDENTITY|By default Silgy introduces itself in HTTP headers, with `Server: Silgy`. Use this flag to disable this.|
+OUTCHECKREALLOC|Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Every write checks available space, resize if necessary.|*(default)*
+OUTCHECK|Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Every write checks available space, stop writing when exhausted.|
+OUTFAST|Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. No check, fast and dangerous.|
 REST_CALL_DONT_CACHE_ADDRINFO|By default [CALL_REST()](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy) caches last 100 addresses to avoid unnecessary DNS querying. Use this flag to disable this.|
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
 USERS|Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-compilation-switches#dbmysql) defined as well.|
