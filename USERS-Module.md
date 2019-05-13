@@ -15,13 +15,13 @@ mysql -u root --password=mysqlrootpassword
 ```
 3. Create user:
 ```sql
-create user 'tfb'@'localhost' identified by 'tfb';
-grant all privileges on * . * to 'tfb'@'localhost';
+create user 'silgy'@'localhost' identified by 'silgypassword';
+grant all privileges on * . * to 'silgy'@'localhost';
 quit
 ```
-4. Go to mysql again, as tfb user:
+4. Go to mysql again, as silgy user:
 ```
-mysql -u tfb --password=tfb
+mysql -u silgy --password=silgypassword
 ```
 5. Create database:
 ```sql
@@ -30,7 +30,7 @@ quit
 ```
 6. Create tables. Use [this SQL script](https://github.com/silgy/silgy/blob/master/lib/users.sql).
 ```
-mysql -u tfb --password=tfb tfb < users.sql
+mysql -u silgy --password=silgypassword tfb < users.sql
 ```
 
 ## silgy_app.h
