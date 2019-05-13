@@ -2,7 +2,7 @@
 
 ### Description
 
-Creates user account without using current session, typically when system admin adds user account. This function has two modes, depending on *use_qs* argument: If *use_qs* is *true*, it uses query string (or payload if POST), much like [silgy_usr_create_account()](https://github.com/silgy/silgy/wiki/silgy_usr_create_account). The rest of the arguments can be NULL. Otherwise it uses the arguments: *login*, *email*, *name*, *passwd*, *phone*, *about*.
+Creates user account without using current session, typically when system admin adds user account. This function has two modes, depending on *use_qs* argument: If *use_qs* is *true*, it uses query string (or payload if POST), much like [silgy_usr_create_account()](https://github.com/silgy/silgy/wiki/silgy_usr_create_account). The rest of the arguments can be NULL. Otherwise it uses the arguments: *login*, *email*, *name*, *passwd*, *phone*, *about*. If *passwd* is NULL, then random, MIN_PASSWORD_LEN-long password will be generated.
 
 *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main).
 
@@ -30,6 +30,10 @@ and optionally:
 * phone
 * about
 * message
+
+Users created with `silgy_usr_add_user` get status=USER_STATUS_PASSWORD_CHANGE, which will force password change upon their first login.
+
+Unless DONT_NOTIFY_NEW_USER is defined, and if email is present, new user will be notified about their new account and password.
 
 ### Returns
 
