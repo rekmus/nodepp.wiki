@@ -53,6 +53,7 @@ EXPIRES_GENERATED|Used to calculate response header value for rendered content (
 FD_MON_POLL|Monitor connected sockets using poll()|Default on Linux
 FD_MON_SELECT|Monitor connected sockets using select()|Default on Windows
 HTTPS|Enable HTTPS. Both ports (*httpPort* & *httpsPort*) will be open and listened to. OpenSSL, certificate and the key pair are required (see [How-to](https://github.com/silgy/silgy/wiki/How-to-enable-HTTPS-in-Silgy))|
+ICONV|Enable [silgy_convert()](https://github.com/silgy/silgy/wiki/silgy_convert). On Windows, you also need to add iconv library to [m.bat](https://github.com/silgy/silgy/blob/master/src/m.bat)|
 JSON_NO_AUTO_AMPERSANDS|Don't add ampersands to [CALL_REST()](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON_xxx](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros|
 HSTS_MAX_AGE|HSTS max-age parameter|31536000
 LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
