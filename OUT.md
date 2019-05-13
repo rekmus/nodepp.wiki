@@ -4,6 +4,8 @@
 
 Writes *string* to output buffer. Optionally it takes additional arguments, as per [printf function family specification](https://en.wikipedia.org/wiki/Printf_format_string).  
 
+Initially output buffers are of OUT_BUFSIZE size ([memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)-dependent) and they may or may not be resized if necessary, depending on OUTxxx [compilation switch](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants).
+
 ### Returns
 
 None
