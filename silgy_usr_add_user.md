@@ -6,6 +6,8 @@ Creates user account without using current session, typically when system admin 
 
 *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main).
 
+*auth_level* is the authorization level for the new user. See [Sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy) for authorization levels table.
+
 silgy_usr_xxx functions directly read the query string / payload data.
 
 Request can contain the following parameters:
