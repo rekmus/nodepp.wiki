@@ -2,17 +2,17 @@
 
 Silgy provides a session mechanism.
 
-The session can be in one of the two states: *anonymous* or *logged in*. Anonymous session is identified with `as` cookie, whereas logged in with `ls` cookie.
+A session can be in one of the two states: *anonymous* or *logged in*. Anonymous session is identified with `as` cookie, whereas logged in with `ls` cookie.
 
-There are two factors affecting whether request starts a session or not:
+There are two factors affecting whether first HTTP request from a client starts a session or not:
 
-1. Default resource authorization level, set with DEF_RES_AUTH_LEVEL in silgy_app.h. If not set, it's AUTH_LEVEL_NONE, which means that – unless set with [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level) – there are no sessions.
+1. Default resource authorization level for the entire application, set with DEF_RES_AUTH_LEVEL in silgy_app.h. If not set, it's AUTH_LEVEL_NONE, which means that – unless set with [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level) – there are no sessions.
 
 2. Authorization level set for a particular resource with [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level). It has a priority over DEF_RES_AUTH_LEVEL.
 
 ## Authorization levels
 
-Authorization level can have one of the following values:
+Logged in session has its authorization level, read from the `users` table upon creation. Authorization level can have one of the following values:
 
 macro|value|notes
 -----| ---:|-----
