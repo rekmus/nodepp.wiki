@@ -166,10 +166,11 @@ Name|Description
 [JSON_TO_STRING_PRETTY](https://github.com/silgy/silgy/wiki/JSON_TO_STRING_PRETTY)|Converts JSON object to pretty string
 
 
-## Useful
+## Goodies
 
 Name|Description
 ----|----
+[md5](https://github.com/silgy/silgy/wiki/md5)|Generates string's MD5 hash
 [silgy_admin_info](https://github.com/silgy/silgy/wiki/silgy_admin_info)|Renders admin info page
 [silgy_convert](https://github.com/silgy/silgy/wiki/silgy_convert)|Converts string from one CP to another
 [silgy_email](https://github.com/silgy/silgy/wiki/silgy_email)|Sends an email
@@ -181,3 +182,4 @@ Name|Description
 [silgy_minify](https://github.com/silgy/silgy/wiki/silgy_minify)|Minifies CSS or JS
 [silgy_random](https://github.com/silgy/silgy/wiki/silgy_random)|Generates random string
 [silgy_sql_esc](https://github.com/silgy/silgy/wiki/silgy_sql_esc)|SQL-escapes string
+[urlencode](https://github.com/silgy/silgy/wiki/urlencode)|URI-encodes string
