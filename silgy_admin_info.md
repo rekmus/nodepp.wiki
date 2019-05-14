@@ -23,8 +23,8 @@ None
         if ( ADMIN )
         {
             admin_info_t ai[]={
-                {"SELECT COUNT(*) FROM sites WHERE user_id=id", "Pages", "long"},
-                {"SELECT COUNT(*) FROM site_content WHERE user_id=id", "Entries", "long"}
+                {"SELECT COUNT(*) FROM sites WHERE user_id=id", "pages", "long"},
+                {"SELECT COUNT(*) FROM site_content WHERE user_id=id", "entries", "long"}
             };
 
             silgy_admin_info(ci, 20, ai, 2, true);
