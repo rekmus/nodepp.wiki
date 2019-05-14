@@ -6,7 +6,7 @@ Converts NULL-terminated *src* from *cp_from* to *cp_to* using [iconv](https://e
 
 ### Returns
 
-Returns pointer to converted string.
+Returns pointer to converted, zero-terminated static string.
 
 ### Example
 ```source.c++
