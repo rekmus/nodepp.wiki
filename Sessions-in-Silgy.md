@@ -12,7 +12,7 @@ There are two factors affecting whether the first HTTP request from a client sta
 
 ## Authorization levels
 
-Logged in session has its authorization level, read from the `users` table upon creation. Authorization level can have one of the following values:
+Authorization level is one of the resource's and the session's property. They can have one of the following values:
 
 macro|value|notes
 -----| ---:|-----
