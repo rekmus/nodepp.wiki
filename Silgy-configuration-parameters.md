@@ -64,6 +64,7 @@ keyFile|Private key file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-
 logCombined|0 = Common Log Format, 1 = Combined Log Format|0
 logLevel|Log level corresponding to [logging macros](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#logging): 0 = no log file, 1 = errors only, 2 = up to warnings, 3 = up to info, 4 = up to debug|3
 logToStdout|Log to stdout instead of a file|0
+RESTTimeout|[CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST) timeout (ms)|1000
 test|When set to 1, there's a different behaviour when [DOMAINONLY](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is set, blocked IP list is ignored, as well as Upgrade-Insecure-Requests, and there's `_t` attached to a log file name|0
 usersRequireAccountActivation|Require user account activation via link emailed to user|0
 watcherLogLevel|Log level for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|0
