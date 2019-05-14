@@ -6,7 +6,7 @@ Filters *string*, retaining only characters suitable for a file name. This means
 
 ### Returns
 
-Returns pointer to converted string.
+Returns pointer to converted, zero-terminated static string.
 
 ### Example
 ```source.c++
