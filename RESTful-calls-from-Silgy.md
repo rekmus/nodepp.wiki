@@ -38,14 +38,14 @@ OUT("<p>Balance: %.2f</p>", JSON_GET_FLOAT(json_res, "balance"));
 * If [JSON_NO_AUTO_AMPERSANDS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) compilation option is set, ampersands are not added, which may be preferred for seasoned C coders and/or there is a frequent JSON arguments passing to functions.
 
 ## Limits
-1. [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST) may block for up to *RESTTimeout* (in milliseconds). If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 1000 ms. I tested calls to the other side of the world via my mobile data connection from the train running through the woods in Poland and this timeout worked just fine. Depending on your infrastructure you may want to tweak this parameter. For example, tested between servers within the same AWS region and with Silgy server on the other side, first connection took about 2 ms, then subsequent CALL_REST calls were below 1 ms each. However, when dealing with any external resources beyond your control, you may want to move such calls to the [async services](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants).
+1. [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST) may block for up to *RESTTimeout* (in milliseconds). If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 1000 ms.
 
 2. Maximum JSON string length is JSON_BUFSIZE-1, which is currently 64 kB.
 
-3. Maximum JSON elements in one JSON structure is JSON_MAX_ELEMS, currently 100.
+3. Maximum JSON elements in one JSON structure is APP_JSON_MAX_ELEMS, by default 10.
 
-4. Maximum JSON nesting levels is JSON_MAX_LEVELS, currently set to 4.
+4. Maximum JSON nesting levels is APP_JSON_MAX_LEVELS, by default 4.
 
 5. There is JSON_POOL_SIZE (currently 1000) for JSON sub-records internal storage.
 
-All the above can be in/de-creased, depending on your needs and available memory.
+All the above can be [in/de-creased](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants), depending on your needs and available memory.
