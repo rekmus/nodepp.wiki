@@ -40,7 +40,7 @@ OUT("<p>Balance: %.2f</p>", JSON_GET_FLOAT(json_res, "balance"));
 ## Limits
 1. [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST) may block for up to *RESTTimeout* (in milliseconds). If not set, then CALL_REST_DEFAULT_TIMEOUT is used, which is currently 1000 ms.
 
-2. Maximum JSON string length is JSON_BUFSIZE-1, which is currently 64 kB.
+2. Maximum JSON string length is APP_JSON_BUFSIZE-1, by default 64 kB.
 
 3. Maximum JSON elements in one JSON structure is APP_JSON_MAX_ELEMS, by default 10.
 
