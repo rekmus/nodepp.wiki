@@ -59,8 +59,7 @@ There are two data sets holding session information:
 
     ```source.c++
     typedef struct {
-        char dummy;
-        // add your own struct members here
+        char dummy;     // replace with your own struct members
     } ausession_t;
     ```
 
