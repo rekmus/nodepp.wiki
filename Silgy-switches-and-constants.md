@@ -78,6 +78,11 @@ QS_DEF_HTML_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. H
 QS_DEF_SQL_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. SQL-escapes value, i.e. `'` will become `\'`.|
 QS_DEF_DONT_ESCAPE|Sets the [QS](https://github.com/silgy/silgy/wiki/QS) mode. Don't escape value.|
 REST_CALL_DONT_CACHE_ADDRINFO|By default [CALL_REST()](https://github.com/silgy/silgy/wiki/RESTful-calls-from-Silgy) caches last 100 addresses to avoid unnecessary DNS querying. Use this flag to disable this.|
+STR_001|Users' passwords pepper, part 1. Use random, 4−15 characters long string.|abcde
+STR_002|Users' passwords pepper, part 2. Use random, 4−15 characters long string.|fghij
+STR_003|Users' passwords pepper, part 3. Use random, 4−15 characters long string.|klmno
+STR_004|Users' passwords pepper, part 4. Use random, 4−15 characters long string.|pqrst
+STR_005|Users' passwords pepper, part 5. Use random, 4−15 characters long string.|uvwxy
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
 USERS|Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have DBMYSQL defined as well.|
 USERSBYEMAIL|Use email to authenticate users. Mutually exclusive with USERSBYLOGIN.|
