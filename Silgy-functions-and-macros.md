@@ -48,10 +48,10 @@ Name|Description
 
 Name|Description
 ----|----
-[OUT](https://github.com/silgy/silgy/wiki/OUT)|Writes string to the output (client) buffer
-[OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN)|Writes binary data to the output (client) buffer
-[OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER)|Writes standard HTML header to the output (client) buffer
-[OUT_HTML_FOOTER](https://github.com/silgy/silgy/wiki/OUT_HTML_-FOOTER)|Writes standard HTML footer to the output (client) buffer
+[OUT](https://github.com/silgy/silgy/wiki/OUT)|Appends string to the output (client) buffer
+[OUT_BIN](https://github.com/silgy/silgy/wiki/OUT_BIN)|Appends binary data to the output (client) buffer
+[OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER)|Appends standard HTML header to the output (client) buffer
+[OUT_HTML_FOOTER](https://github.com/silgy/silgy/wiki/OUT_HTML_-FOOTER)|Appends standard HTML footer to the output (client) buffer
 [OUT_MSG_DESCRIPTION](https://github.com/silgy/silgy/wiki/OUT_MSG_DESCRIPTION)|Writes error message to the output (client) buffer
 [REDIRECT_TO_LANDING](https://github.com/silgy/silgy/wiki/REDIRECT_TO_LANDING)|Redirects browser to landing page
 [RES_CONTENT_DISPOSITION](https://github.com/silgy/silgy/wiki/RES_CONTENT_DISPOSITION)|Adds Content-Disposition to response header
