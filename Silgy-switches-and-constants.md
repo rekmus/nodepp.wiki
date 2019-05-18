@@ -49,8 +49,8 @@ DONT_LOOK_FOR_INDEX|By default, when there's a plain `GET /` request, and `res/i
 DONT_NOTIFY_NEW_USER|Disable notifying new user about the new account created with [silgy_usr_add_user()](https://github.com/silgy/silgy/wiki/silgy_usr_add_user)|
 DONT_RESCAN_RES|By default, Silgy engine rescans `res` and `resmin` directories every 60 seconds, rereading the files when changed. Use this flag to disable this.|
 DUMP|Highest level debug output. Use with care, as this may produce quite a huge log files.|
-EXPIRES_STATICS|Used to calculate response header value for static resources (days from today)|90
-EXPIRES_GENERATED|Used to calculate response header value for rendered content (days from today)|30
+EXPIRES_STATICS|Used to calculate response header value for static resources (days from today, updated every midnight)|90
+EXPIRES_GENERATED|Used to calculate response header value for rendered content (days from today, updated every midnight)|30
 FD_MON_POLL|Monitor connected sockets using poll()|Default on Linux
 FD_MON_SELECT|Monitor connected sockets using select()|Default on Windows
 HTTPS|Enable HTTPS. Both ports (*httpPort* & *httpsPort*) will be open and listened to. OpenSSL, certificate and the key pair are required (see [How-to](https://github.com/silgy/silgy/wiki/How-to-enable-HTTPS-in-Silgy))|
