@@ -1,4 +1,4 @@
-### `void CALL_ASYNC_NR(const char *service, const char *data)`
+### `void CALL_ASYNC_NR(const char *service)`
 
 ### Description
 
@@ -10,7 +10,7 @@ None
 
 ### Example
 ```source.c++
-CALL_ASYNC_NR("setCounter", counter);
+CALL_ASYNC_NR("setCounter");
 ```
 
 ### Notes
