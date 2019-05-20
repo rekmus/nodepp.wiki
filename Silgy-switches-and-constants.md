@@ -33,11 +33,11 @@ APP_MIN_USERNAME_LEN|Minimum user name length for [USERS module](https://github.
 APP_MIN_PASSWORD_LEN|Minimum password length for [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|5
 APP_SESID_LEN|Session id length used in cookies|15
 APP_VERSION|Displayed at the beginning of the log|1.0
-ASYNC_USE_APP_CONTINUE|Make the engine call [silgy_app_continue()](https://github.com/silgy/silgy/wiki/silgy_app_continue) after [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) has returned|
 APP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
 ASYNC|Enable asynchronous module.<br><br>Asynchronous module provides communication between main [silgy_app](https://github.com/silgy/silgy/blob/master/src/silgy_app.cpp) process and [silgy_svc](https://github.com/silgy/silgy/blob/master/src/silgy_svc.cpp) process(es).<br><br>If defined, the server opens two queues at the start: one for requests, one for responses. Then the app can use [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros to call the services defined in [silgy_svc.cpp](https://github.com/silgy/silgy/blob/master/src/silgy_svc.cpp).|
 ASYNC_AUSES|Share application user session (auses) between main (gateway) and service modules|
+ASYNC_USE_APP_CONTINUE|**For backward compatibility**. 1. Make [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros to take an extra argument – data; 2. Make the engine call [silgy_app_continue()](https://github.com/silgy/silgy/wiki/silgy_app_continue) after [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) has returned. This was default before v4.3|
 BLACKLISTAUTOUPDATE|Automatically add malicious IPs to the file defined in *blockedIPList*|
 DBMYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*|
 CONN_TIMEOUT|HTTP connection timeout (seconds)|180
