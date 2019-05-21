@@ -72,7 +72,7 @@ MEM_XXLARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-me
 MEM_XXXLARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
 MSG_FORMAT_JSON|Make [OUT_MSG_DESCRIPTION()](https://github.com/silgy/silgy/wiki/OUT_MSG_DESCRIPTION) to send response in JSON|
 NO_HSTS|Turn HSTS off|
-NO_IDENTITY|By default Silgy introduces itself in HTTP headers, with `Server: Silgy`. Use this flag to disable this.|
+NO_IDENTITY|By default Silgy introduces itself in HTTP headers, with `Server: Silgy` and `User-Agent: Silgy` in [CALL_REST()](https://github.com/silgy/silgy/wiki/CALL_REST). Use this flag to disable this.|
 OUTCHECKREALLOC|Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Every write checks available space, resizes if necessary.|*(default)*
 OUTCHECK|Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. Every write checks available space, stop writing when exhausted.|
 OUTFAST|Sets the [OUT()](https://github.com/silgy/silgy/wiki/OUT) and [OUT_BIN()](https://github.com/silgy/silgy/wiki/OUT_BIN) mode. No check, fast and dangerous.|
