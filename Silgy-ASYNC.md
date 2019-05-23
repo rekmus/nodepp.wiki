@@ -4,11 +4,13 @@ Silgy is – like Node.js – an asynchronous, single threaded machine. This is 
 
 <div align="center"><img src="https://minishare.com/show?p=c4l7Duho&i=2" width=420></div>
 
-To solve this, we need some kind of parallel processing. It can either be multithreading or multiprocessing. Silgy uses multiprocessing. 'silgy_app' can then serve as a gateway or just handle those request that won't take long. The exact treshold will depend on the required latency and the traffic, however we mostly look at the range 1–10 ms.
+To solve this, we need some kind of parallel processing. It can either be multithreading or multiprocessing. Silgy uses multiprocessing. `silgy_app` can then serve as a gateway or just handle those request that won't take too long. The exact treshold will depend on the required latency and the traffic, however we mostly look at the range of 1–10 ms.
 
-'silgy_svc' process(es) will then handle those request that need longer processing:
+`silgy_svc` process(es) will then handle those request that need longer processing:
 
 <div align="center"><img src="https://minishare.com/show?p=c4l7Duho&i=3" width=800></div>
+
+`silgy_app` process can continue serving incoming requests and with every loop will check the message queue whether `silgy_svc` call has returned. When it has, it will write the response back to the client.
 
 ## Example
 
