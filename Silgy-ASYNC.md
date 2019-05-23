@@ -1,6 +1,14 @@
 ## Overview
 
-Silgy is – like Node.js – an asynchronous, single threaded machine. This is the fastest web server design that exists today. For the simple application that doesn't use any external resources, it's perfectly fine. Each request should take no more than 10–100 µs. But when we wanted to call a remote service, like i.e. Facebook API, we should expect the call to take seconds rather than microseconds. And this would be far too long to block the main server thread, because each client would need to wait until the external call returns. To solve this, we need some kind of parallel processing. It can either be multithreading or multiprocessing. Silgy uses multiprocessing.
+Silgy is – like Node.js – an asynchronous, single threaded machine. This is the fastest web server design that exists today. For the simple application that doesn't use any external resources, it's perfectly fine. Each request should take no more than 10–100 µs. But when we wanted to call a remote service, like i.e. Facebook API, we should expect the call to take seconds rather than microseconds. And this would be far too long to block the main server thread, because each client would need to wait until the external call returns:
+
+<div align="center"><img src="https://minishare.com/show?p=c4l7Duho&i=2" width=420></div>
+
+To solve this, we need some kind of parallel processing. It can either be multithreading or multiprocessing. Silgy uses multiprocessing. 'silgy_app' can then serve as a gateway or just handle those request that won't take long. The exact treshold will depend on the required latency and the traffic, however we mostly look at the range 1–10 ms.
+
+'silgy_svc' process(es) will then handle those request that need longer processing:
+
+<div align="center"><img src="https://minishare.com/show?p=c4l7Duho&i=3" width=800></div>
 
 ## Example
 
