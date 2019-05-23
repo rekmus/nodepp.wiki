@@ -4,7 +4,7 @@ Silgy is – like Node.js – an asynchronous, single threaded machine. This is 
 
 <div align="center"><img src="https://minishare.com/show?p=c4l7Duho&i=2" width=210></div>
 
-To solve this, we need some kind of parallel processing. It can either be multithreading or multiprocessing. Silgy uses multiprocessing. Communication between processess is realized via standard POSIX message queues. Apart from convenient data exchange, message queues provide natural load balancing: the first **silgy_svc** process that is able to receive the message, atomically removes it from the queue. [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros prepare the request, call `mq_send` and return without blocking of the main thread. The remaining part of the application logic will be executed by **silgy_svc**. After calling CALL_ASYNC, **silgy_app** process continues serving incoming requests and with every loop will check the message queue whether **silgy_svc** call has returned. When it has, it will write the response back to the client:
+To solve this, we need some kind of parallel processing. It can either be multithreading or multiprocessing. Silgy uses multiprocessing. Communication between processess is realized via standard POSIX message queues. Apart from convenient data exchange, message queues provide natural load balancing: the first **silgy_svc** process that is able to receive the message, atomically removes it from the queue. [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros prepare the request, call `mq_send` and return without blocking of the main thread. The remaining part of the application logic will be executed by **silgy_svc**. After calling CALL_ASYNC, **silgy_app** process continues serving incoming requests and with every loop will check the response message queue whether **silgy_svc** call has returned. When it has, it will write the response back to the client:
 
 <div align="center"><img src="https://minishare.com/show?p=c4l7Duho&i=3" width=400></div>
 
@@ -12,7 +12,21 @@ To solve this, we need some kind of parallel processing. It can either be multit
 
 ## Data exchange
 
-POSIX message queues use fixed size messages. The default value for both the request and the response is 8 kB. Each request consists of the header and the data part.
+POSIX message queues use fixed size messages. The default value for both the request and the response is 8 kB. Each request consists of the header and the data part. The sizes are reported in the beginning of the log file:
+
+```
+    ASYNC_REQ_MSG_SIZE = 16384 B
+    ASYNC req.hdr size = 6376 B (6 kB / 0.01 MB)
+ G_async_req_data_size = 10008 B (9 kB / 0.01 MB)
+    ASYNC req     size = 16384 B (16 kB / 0.02 MB)
+
+    ASYNC_RES_MSG_SIZE = 16384 B
+    ASYNC res.hdr size = 5536 B (5 kB / 0.01 MB)
+ G_async_res_data_size = 10848 B (10 kB / 0.01 MB)
+    ASYNC res     size = 16384 B (16 kB / 0.02 MB)
+```
+
+The message sizes can be increased in silgy_app.h with [APP_ASYNC_REQ_MSG_SIZE](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) and [APP_ASYNC_RES_MSG_SIZE](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants).
 
 ### Request
 
