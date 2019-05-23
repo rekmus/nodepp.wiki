@@ -10,7 +10,7 @@ MEM_XXXLARGE|20000|10000|256|
 
 When all the connections or sessions are taken, the next request will receive status 503.
 
-Note 1. On Windows or when using FD_MON_SELECT, max connections will never exceed FD_SETSIZE-2.
+Note 1. On Windows or when using FD_MON_SELECT, max connections will be reduced to FD_SETSIZE-2.
 
 Note 2. Memory requirements heavily depend on your application profile, particularily on how much data you want to store in each user session. Current memory usage is printed at the beginning and at the end of each log file, like this:
 ```
