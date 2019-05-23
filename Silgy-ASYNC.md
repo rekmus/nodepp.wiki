@@ -42,4 +42,12 @@ To enable ASYNC:
 
 1. Add [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) to [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h).
 
-2. Increase SILGY_SVC_PROCESSES in [silgystart](https://github.com/silgy/silgy/blob/master/bin/silgystart). For the test purposes 1 will be enough. For production it will depend on the usage profile and the expected load. For typical usage it can be equal to average number of user sessions active at the same time.
+2. Increase SILGY_SVC_PROCESSES in [silgystart](https://github.com/silgy/silgy/blob/master/bin/silgystart). For the test purposes 1 will be enough. For production it will depend on the usage profile and the expected load. For typical usage it can be equal to average number of user sessions active at the same time. Keep in mind that every process will have its own log file.
+
+## Debugging
+
+Every [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) is assigned its unique call_id. It is always passed to the service process. You can grep or search logs for the `call_id`. If [logLevel](https://github.com/silgy/silgy/wiki/Silgy-configuration-parameters) is 4, the request starts with the similar line in **silgy_app** log:
+
+```
+Sending a message on behalf of ci=1, call_id=123, service [get_inpost]
+```
