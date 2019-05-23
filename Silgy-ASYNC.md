@@ -15,15 +15,15 @@ To solve this, we need some kind of parallel processing. It can either be multit
 POSIX message queues use fixed size messages. The default value for both the request and the response is 8 kB. Each request consists of the header and the data part. The sizes are reported in the beginning of the log file:
 
 ```
-    ASYNC_REQ_MSG_SIZE = 16384 B
-    ASYNC req.hdr size = 6376 B (6 kB / 0.01 MB)
- G_async_req_data_size = 10008 B (9 kB / 0.01 MB)
-    ASYNC req     size = 16384 B (16 kB / 0.02 MB)
+    ASYNC_REQ_MSG_SIZE = 8192 B
+    ASYNC req.hdr size = 5320 B (5 kB / 0.01 MB)
+ G_async_req_data_size = 2872 B (2 kB / 0.00 MB)
+    ASYNC req     size = 8192 B (8 kB / 0.01 MB)
 
-    ASYNC_RES_MSG_SIZE = 16384 B
-    ASYNC res.hdr size = 5536 B (5 kB / 0.01 MB)
- G_async_res_data_size = 10848 B (10 kB / 0.01 MB)
-    ASYNC res     size = 16384 B (16 kB / 0.02 MB)
+    ASYNC_RES_MSG_SIZE = 8192 B
+    ASYNC res.hdr size = 4480 B (4 kB / 0.00 MB)
+ G_async_res_data_size = 3712 B (3 kB / 0.00 MB)
+    ASYNC res     size = 8192 B (8 kB / 0.01 MB)
 ```
 
 The message sizes can be increased in silgy_app.h with [APP_ASYNC_REQ_MSG_SIZE](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) and [APP_ASYNC_RES_MSG_SIZE](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants).
@@ -38,6 +38,8 @@ The data part of the response message is used to transfer the content generated 
 
 ## Setting up
 
-Let's suppose we have a simple application that didn't use any external resources. The whole logic is in [silgy_app](https://github.com/silgy/silgy/blob/master/src/silgy_app.cpp). One day we decide to add "Login with Facebook" feature. We would then enable ASYNC and put CALL_REST logic in [silgy_svc](https://github.com/silgy/silgy/blob/master/src/silgy_svc.cpp). Then we would need to modify the start script ([silgystart](https://github.com/silgy/silgy/blob/master/bin/silgystart)) and set SILGY_SVC_PROCESSES to be more than 0. Our application will now consist of at least 2 processes: `silgy_app` (gateway and non-blocking logic) and `silgy_svc` (services that may block).
+To enable ASYNC:
 
-Because each `silgy_svc` process can potentially block, we may want to set SILGY_SVC_PROCESSES to some higher number, depending on the expected load. It can be roughly equal to average number of user sessions active at the same time.
+1. Add [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) to [silgy_app.h](https://github.com/silgy/silgy/blob/master/src/silgy_app.h).
+
+2. Increase SILGY_SVC_PROCESSES in [silgystart](https://github.com/silgy/silgy/blob/master/bin/silgystart). For the test purposes 1 will be enough. For production it will depend on the usage profile and the expected load. For typical usage it can be equal to average number of user sessions active at the same time.
