@@ -9,27 +9,38 @@ In order to use USERS module, you need to have a MySQL database and a [couple of
 Let's suppose we want to create a database for [Toy Facebook](https://github.com/silgy/tfb).
 
 1. You need to have the path to MySQL `bin` directory added to your environment. In the command line you need to be able to invoke `mysql` command.
+
 2. Log in to mysql command line tool:
-```
+
+```source.sh
 mysql -u root --password=mysqlrootpassword
 ```
+
 3. Create user:
+
 ```sql
 create user 'silgy'@'localhost' identified by 'silgypassword';
 grant all privileges on * . * to 'silgy'@'localhost';
 quit
 ```
+
 4. Go to mysql again, as silgy user:
-```
+
+```source.sh
 mysql -u silgy --password=silgypassword
 ```
+
 5. Create database:
+
 ```sql
 create database tfb;
 quit
 ```
+
 6. Create tables. Use [this SQL script](https://github.com/silgy/silgy/blob/master/lib/users.sql).
-```
+
+```source.sh
+cd tfb/lib
 mysql -u silgy --password=silgypassword tfb < users.sql
 ```
 
@@ -45,7 +56,8 @@ Both DBMYSQL and USERS must be defined:
 ## Compilation script
 
 Add MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
-```sh
+
+```source.sh
 #!/bin/sh
 
 echo Making silgy_app...
@@ -70,6 +82,7 @@ dbPassword=silgypassword
 ```
 
 ## Sample code
+
 You can download [Toy Facebook project](https://github.com/silgy/tfb) as a template for a typical web application with users.
 
 ## Logged in user sessions in Silgy
