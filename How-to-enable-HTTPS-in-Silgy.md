@@ -4,7 +4,7 @@
 sudo yum install openssl-devel
 ```
 
-### 2. Add OpenSSL libraries to compilation script(s)
+### 2. Add OpenSSL libraries to compilation script
 
 So [m](https://github.com/silgy/silgy/blob/master/src/m) would look like this:
 
