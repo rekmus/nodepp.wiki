@@ -65,6 +65,7 @@ echo Making silgy_app...
 g++ silgy_app.cpp \
 ../lib/silgy_eng.c ../lib/silgy_lib.c ../lib/silgy_usr.c \
 -s -O3 \
+-I. -I../lib \
 -I/usr/include/mysql55 \
 -L/usr/lib64/mysql -lmysqlclient \
 -lrt \
