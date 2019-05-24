@@ -67,6 +67,7 @@ g++ silgy_app.cpp \
 -s -O3 \
 -I/usr/include/mysql55 \
 -L/usr/lib64/mysql -lmysqlclient \
+-lrt \
 -o ../bin/silgy_app
 ```
 At least this script works on AWS AMI distro, you may need to verify your paths if using something else.
