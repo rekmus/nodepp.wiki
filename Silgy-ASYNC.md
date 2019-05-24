@@ -57,3 +57,17 @@ Every [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) is assigned i
 ```
 Sending a message on behalf of ci=1, call_id=123, service [get_inpost]
 ```
+
+## Troubleshooting
+
+`error: size of array ‘data’ is too large`
+
+This happens when `ausession_t` structure is larger than the remaining space in `async_req_t`. There are two options:
+
+### You want to share **auses** with silgy_svc
+
+Increase [ASYNC_REQ_MSG_SIZE](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) and [ASYNC_RES_MSG_SIZE](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants).
+
+### You don't want to share **auses**
+
+Add [ASYNC_EXCLUDE_AUSES](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) switch to silgy_app.h.
