@@ -6,6 +6,8 @@ Calls *service* defined in [silgy_svc.cpp](https://github.com/silgy/silgy/blob/m
 
 Timeout refers to the maximum time the engine will be waiting for a response, and not to the CALL_ASYNC itself, as it places request in the message queue opened in non-blocking mode and returns immediately.
 
+[How Silgy ASYNC works](https://github.com/silgy/silgy/wiki/Silgy-ASYNC)
+
 ### Returns
 
 None
