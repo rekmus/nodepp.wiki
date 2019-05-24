@@ -28,7 +28,7 @@ POSIX message queues use fixed size messages. The default value for both the req
 
 The message sizes can be increased in silgy_app.h with [ASYNC_REQ_MSG_SIZE](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) and [ASYNC_RES_MSG_SIZE](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants).
 
-Note that on some systems 8 kB may be the default maximum for an unpriviliged user, so modifying *msgsize_max* may be required, i.e.:
+Note that on some systems 8 kB may be the default maximum for an unprivileged user, so modifying *msgsize_max* may be required, i.e.:
 
 ```
 echo 16384 > /proc/sys/fs/mqueue/msgsize_max
