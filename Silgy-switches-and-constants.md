@@ -14,9 +14,6 @@ Macro|Description|Default
 -----|-----|-----
 APP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
 APP_ASYNC_ID|Unique integer needed when there's more than one Silgy application using ASYNC on the same machine|
-APP_ASYNC_MQ_MAXMSG|Max messages in message queue|10
-APP_ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
-APP_ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 APP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
 APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
 APP_DOMAIN|Domain name, used in redirections with DOMAINONLY and by the visits counter|
@@ -36,7 +33,10 @@ APP_VERSION|Displayed at the beginning of the log|1.0
 APP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
 ASYNC|Enable [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-ASYNC)|
-ASYNC_EXCLUDE_AUSES|Don't share application part of the user session (auses) between main (gateway) and service modules|
+ASYNC_EXCLUDE_AUSES|Don't share application part of the user session (auses) between silgy_app and silgy_svc|
+ASYNC_MQ_MAXMSG|Max messages in message queue|10
+ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
+ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 ASYNC_USE_APP_CONTINUE|**For backward compatibility**. 1. Make [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros to take an extra argument – data; 2. Make the engine call [silgy_app_continue()](https://github.com/silgy/silgy/wiki/silgy_app_continue) after [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) has returned. This was default before v4.3|
 BLACKLISTAUTOUPDATE|Automatically add malicious IPs to the file defined in *blockedIPList*|
 DBMYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*|
