@@ -64,11 +64,11 @@ echo Making silgy_app...
 
 g++ silgy_app.cpp \
 ../lib/silgy_eng.c ../lib/silgy_lib.c ../lib/silgy_usr.c \
--s -O3 \
 -I. -I../lib \
 -I/usr/include/mysql55 \
 -L/usr/lib64/mysql -lmysqlclient \
 -lrt \
+-s -O3 \
 -o ../bin/silgy_app
 ```
 At least this script works on AWS AMI distro, you may need to verify your paths if using something else.
