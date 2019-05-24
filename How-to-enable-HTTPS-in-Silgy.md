@@ -6,7 +6,7 @@ sudo yum install openssl-devel
 
 ### 2. Add OpenSSL libraries to compilation script
 
-So [m](https://github.com/silgy/silgy/blob/master/src/m) would look like this:
+Add `-lssl -lcrypto`, so [m](https://github.com/silgy/silgy/blob/master/src/m) would look like this:
 
 ```source.sh
 #!/bin/sh
@@ -15,10 +15,10 @@ echo Making silgy_app...
 
 g++ silgy_app.cpp \
 ../lib/silgy_eng.c ../lib/silgy_lib.c ../lib/silgy_usr.c \
--s -O3 \
 -I. -I../lib \
 -lssl -lcrypto \
 -lrt \
+-s -O3 \
 -o ../bin/silgy_app
 ```
 
