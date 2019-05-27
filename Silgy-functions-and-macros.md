@@ -3,7 +3,7 @@
 Name|Description
 ----|----
 [silgy_app_init](https://github.com/silgy/silgy/wiki/silgy_app_init)|Called when application starts
-[silgy_app_main](https://github.com/silgy/silgy/wiki/silgy_app_main)|Called after parsing HTTP request header, main entry point for a request
+[silgy_app_main](https://github.com/silgy/silgy/wiki/silgy_app_main)|Called after parsing HTTP request header, **main entry point for a request**
 [silgy_app_session_init](https://github.com/silgy/silgy/wiki/silgy_app_session_init)|Called when new anonymous user session starts
 [silgy_app_user_login](https://github.com/silgy/silgy/wiki/silgy_app_user_login)|Called after successful authentication
 [silgy_app_user_logout](https://github.com/silgy/silgy/wiki/silgy_app_user_logout)|Called when downgrading logged in user session to anonymous
