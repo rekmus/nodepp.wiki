@@ -8,6 +8,8 @@ After calling this function the session memory will be zero-ed, so there's no ne
 
 There's no guarantee that *ci* indicates the actual connection, as it may be called well after user agent had disconnected (as timeouted session). It's provided only for a convenience, to be able to use usual macros accessing session data, mainly [US](https://github.com/silgy/silgy/wiki/US) and [AUS](https://github.com/silgy/silgy/wiki/AUS).
 
+Learn about [sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy).
+
 ### Returns
 
 None
