@@ -39,8 +39,10 @@ ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
 ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 ASYNC_USE_APP_CONTINUE|**For backward compatibility**. 1. Make [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros to take an extra argument – data; 2. Make the engine call [silgy_app_continue()](https://github.com/silgy/silgy/wiki/silgy_app_continue) after [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) has returned. This was default before v4.3|
 BLACKLISTAUTOUPDATE|Automatically add malicious IPs to the file defined in *blockedIPList*|
-DBMYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*|
+COMPRESS_TRESHOLD|Minimum response content size to compress (bytes)|250
+COMPRESS_LEVEL|Deflate parameter (see [zlib](https://www.zlib.net))|Z_BEST_SPEED
 CONN_TIMEOUT|HTTP connection timeout (seconds)|180
+DBMYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*|
 DBMYSQLRECONNECT|Open MySQL connection with auto-reconnect option. I recommend not to use this option at the beginning, until you're familiar with MySQL settings, for reconnect happens quietly and without you knowing, this may be impacting your app's performance. See [wait_timeout](https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_wait_timeout).|
 DEF_RES_AUTH_LEVEL|Default resource authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_NONE
 DEF_USER_AUTH_LEVEL|Default user authorization level, see [silgy_set_auth_level()](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|AUTH_LEVEL_USER
