@@ -31,7 +31,7 @@ chmod u+x silgy
 ```
 That's it. Your app should now be online on the port 8080. To stop it, press Ctrl+C.
 
-For a live, 'no-hangup mode', there are scripts in [bin](https://github.com/silgy/silgy/tree/master/bin) directory: [silgystart](https://github.com/silgy/silgy/blob/master/bin/silgystart) and [silgystop](https://github.com/silgy/silgy/blob/master/bin/silgystop). Make sure you set $SILGYDIR in your environment or in those scripts, adding:
+For a normal, 'no-hangup mode', there are scripts in [bin](https://github.com/silgy/silgy/tree/master/bin) directory: [silgystart](https://github.com/silgy/silgy/blob/master/bin/silgystart) and [silgystop](https://github.com/silgy/silgy/blob/master/bin/silgystop). Make sure you set $SILGYDIR in your environment or in those scripts, adding:
 
 ```source.sh
 export SILGYDIR=<your-project-dir>
