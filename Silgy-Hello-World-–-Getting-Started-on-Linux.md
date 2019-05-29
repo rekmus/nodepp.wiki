@@ -8,12 +8,12 @@ I've managed to produce a **[step by step video tutorial](https://www.youtube.co
 sudo yum install gcc-c++
 ```
 
-### 2. Clone or unpack all the files from this repo to your project directory
+### 2. Clone or unpack this repo to your project directory
 
 **m** and **silgy** scripts must have executable flags:
 
 ```source.sh
-cd src
+cd <your-project-dir>/src
 chmod u+x m
 chmod u+x silgy
 ```
@@ -36,6 +36,8 @@ For a live, 'no-hangup mode', there are scripts in [bin](https://github.com/silg
 ```source.sh
 export SILGYDIR=<your-project-dir>
 ```
+
+To access ports 80 and 443 you need to be root.
 
 ## Troubleshooting
 
