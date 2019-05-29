@@ -47,7 +47,7 @@ For your own good, some cloud vendors (AWS being one of them) create instances w
 
 ### Missing zlib
 
-On some systems you may need to install developer pack:
+On some systems you may need to install zlib developer pack:
 
 ```source.sh
 sudo yum install zlib-devel
