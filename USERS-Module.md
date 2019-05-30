@@ -17,9 +17,7 @@ Get the installation package [here](https://dev.mysql.com/downloads/mysql/5.7.ht
 
 ### SQL script
 
-In order to use USERS module, you need to have a MySQL database and a [couple of tables](https://github.com/silgy/silgy/blob/master/lib/users.sql) in it.
-
-### How to create a database in MySQL
+### Create database
 
 Let's suppose we want to create a database for [Toy Facebook](https://github.com/silgy/tfb).
 
