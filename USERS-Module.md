@@ -97,7 +97,7 @@ Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_log
 * Sets the **uses** array record values (accessible via [US](https://github.com/silgy/silgy/wiki/US) macro),
 * Adds record to users_logins table,
 * Adds **ls** cookie to the response,
-* Updates users.visits and users.last_login.
+* Updates `users.visits` and `users.last_login`.
 
 ### Keep Me Logged In
 
@@ -109,7 +109,7 @@ Without *keep=on* cookie does not have expiration time, so by default it will ex
 
 ### Caching
 
-Logged in sessions are cached for [LUSES_TIMEOUT](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) minutes after last activity.
+Logged in sessions are cached for [LUSES_TIMEOUT](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) seconds after last activity.
 
 ### Unsuccessful logins
 
