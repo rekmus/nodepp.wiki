@@ -1,5 +1,14 @@
 ## Database
 
+### Install MySQL
+
+```source.sh
+sudo yum install mysql
+sudo yum install mysql-devel
+```
+
+In case of trouble see [MySQL documentation](https://dev.mysql.com/doc/mysql-repo-excerpt/5.7/en/linux-installation-yum-repo.html).
+
 ### SQL script
 
 In order to use USERS module, you need to have a MySQL database and a [couple of tables](https://github.com/silgy/silgy/blob/master/lib/users.sql) in it.
