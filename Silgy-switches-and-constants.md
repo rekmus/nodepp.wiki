@@ -91,4 +91,4 @@ USER_KEEP_LOGGED_DAYS|[ls cookie](https://github.com/silgy/silgy/wiki/USERS-Modu
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
 USERS|Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have DBMYSQL defined as well.|
 USERSBYEMAIL|Use email to authenticate users. Mutually exclusive with USERSBYLOGIN.|
-USERSBYLOGIN|Use login to authenticate users. Mutually exclusive with USERSBYEMAIL|*(default)*
+USERSBYLOGIN|Use login or email to authenticate users. Mutually exclusive with USERSBYEMAIL|*(default)*
