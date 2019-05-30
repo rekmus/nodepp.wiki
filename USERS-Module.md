@@ -91,6 +91,8 @@ You can download [Toy Facebook project](https://github.com/silgy/tfb) as a templ
 
 You may want to learn about [sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy) first.
 
+By default, users are authenticated by login. *login* form field can contain login or email and [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_login) will try both. Alternatively, you can use [USERSBYEMAIL](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) switch to use exclusively email.
+
 Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_login) call does the following:
 * Sets the **uses** array record values (accessible via [US](https://github.com/silgy/silgy/wiki/US) macro),
 * Adds record to users_logins table,
@@ -107,7 +109,7 @@ Without *keep=on* cookie does not have expiration time, so by default it will ex
 
 ### Caching
 
-Logged in sessions are cached for 30 minutes after last activity. Within this range there is no need to query users_logins table.
+Logged in sessions are cached for [LUSES_TIMEOUT](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) minutes after last activity.
 
 ### Unsuccessful logins
 
