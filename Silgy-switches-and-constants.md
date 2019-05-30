@@ -13,7 +13,7 @@ If not present in silgy_app.h, they will have their default values defined in si
 Macro|Description|Default
 -----|-----|-----
 APP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
-APP_ASYNC_ID|Unique integer needed when there's more than one Silgy application using ASYNC on the same machine|
+APP_ASYNC_ID|Unique integer needed when there's more than one Silgy application using [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-ASYNC) on the same machine|
 APP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
 APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro, in html header| 
 APP_DOMAIN|Domain name, used in redirections with DOMAINONLY and by the visits counter|
@@ -30,7 +30,6 @@ APP_MIN_USERNAME_LEN|Minimum user name length for [USERS module](https://github.
 APP_MIN_PASSWORD_LEN|Minimum password length for [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|5
 APP_SESID_LEN|Session id length used in cookies|15
 APP_VERSION|Displayed at the beginning of the log|1.0
-APP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 APP_WEBSITE|Website name, for example used in [OUT_HTML_HEADER](https://github.com/silgy/silgy/wiki/OUT_HTML_HEADER) macro|Silgy Web Application
 ASYNC|Enable [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-ASYNC)|
 ASYNC_EXCLUDE_AUSES|Don't share application part of the user session (auses) between silgy_app and silgy_svc|
@@ -87,6 +86,8 @@ STR_002|Users' passwords pepper, part 2. Use random, 4−15 characters long stri
 STR_003|Users' passwords pepper, part 3. Use random, 4−15 characters long string.|klmno
 STR_004|Users' passwords pepper, part 4. Use random, 4−15 characters long string.|pqrst
 STR_005|Users' passwords pepper, part 5. Use random, 4−15 characters long string.|uvwxy
+USER_ACTIVATION_HOURS|How many hours user has to activate account|24
+USER_KEEP_LOGGED_DAYS|[ls cookie](https://github.com/silgy/silgy/wiki/USERS-Module) validity period|30
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
 USERS|Use [users module](https://github.com/silgy/silgy/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have DBMYSQL defined as well.|
 USERSBYEMAIL|Use email to authenticate users. Mutually exclusive with USERSBYLOGIN.|
