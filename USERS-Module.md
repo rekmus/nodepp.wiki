@@ -2,12 +2,18 @@
 
 ### Install MySQL
 
+#### Linux
+
 ```source.sh
 sudo yum install mysql
 sudo yum install mysql-devel
 ```
 
 In case of trouble see [MySQL documentation](https://dev.mysql.com/doc/mysql-repo-excerpt/5.7/en/linux-installation-yum-repo.html).
+
+#### Windows
+
+Get the installation package [here](https://dev.mysql.com/downloads/mysql/5.7.html). You can ignore v8 ads, as v5.7 already had everything that was ever needed for this kind of project and works seamlessly with old plain, fast and straightforward C connector. The last version was 5.7.26. Choose *Custom* installation and tick only MySQL server and Connector/C 6.1. Unless of course, you know what you're doing and want some additives.
 
 ### SQL script
 
