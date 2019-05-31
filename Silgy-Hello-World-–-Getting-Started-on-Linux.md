@@ -43,7 +43,7 @@ To access ports 80 and 443 you need to be root.
 
 ### Closed ports
 
-For your own good, some cloud vendors (AWS being one of them) create instances with a very restricted security policy with only SSH port (22) open. If you haven't done so, you need to edit that policy and add HTTP port you want to use, before AWS lets your browser in.
+For your own good, some cloud vendors (AWS being one of them) create instances with a very restricted security policy with only SSH port (22) open. You may need to edit that policy and add HTTP port you want to use, before AWS lets your browser in.
 
 ### Missing zlib
 
