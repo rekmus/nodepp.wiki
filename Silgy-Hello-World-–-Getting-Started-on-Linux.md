@@ -6,6 +6,8 @@ sudo yum install gcc-c++
 
 ### 2. Clone or unpack this repo to your project directory
 
+### 3. Set files' flags
+
 **m** and **silgy** scripts must have executable flags:
 
 ```source.sh
@@ -14,13 +16,13 @@ chmod u+x m
 chmod u+x silgy
 ```
 
-### 3. Compile
+### 4. Compile
 
 ```source.sh
 ./m
 ```
 
-### 4. Run in a developer mode
+### 5. Run in a developer mode
 
 ```source.sh
 ./silgy
