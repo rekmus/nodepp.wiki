@@ -4,7 +4,11 @@
 sudo yum install gcc-c++
 ```
 
-### 2. Clone or unpack this repo to your project directory
+### 2. Clone or unpack Silgy
+
+```source.sh
+git clone https://github.com/silgy/silgy
+```
 
 ### 3. Set files' flags
 
