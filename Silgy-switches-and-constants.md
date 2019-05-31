@@ -38,7 +38,7 @@ ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
 ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 ASYNC_USE_APP_CONTINUE|**For backward compatibility**. 1. Make [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) macros to take an extra argument – data; 2. Make the engine call [silgy_app_continue()](https://github.com/silgy/silgy/wiki/silgy_app_continue) after [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC) has returned. This was default before v4.3|
 BLACKLISTAUTOUPDATE|Automatically add malicious IPs to the file defined in *blockedIPList*|
-COMPRESS_TRESHOLD|Minimum response content size to compress (bytes)|250
+COMPRESS_TRESHOLD|Minimum response content size to compress (bytes)|500
 COMPRESS_LEVEL|Deflate parameter (see [zlib](https://www.zlib.net))|Z_BEST_SPEED
 CONN_TIMEOUT|HTTP connection timeout (seconds)|180
 DBMYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*|
