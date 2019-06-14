@@ -59,6 +59,8 @@ ICONV|Enable [silgy_convert()](https://github.com/silgy/silgy/wiki/silgy_convert
 JSON_NO_AUTO_AMPERSANDS|Don't add ampersands to [CALL_REST()](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON_xxx](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros|
 HSTS_MAX_AGE|HSTS max-age parameter|31536000
 LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
+MAX_BLACKLIST|Blocked IP list size|10000
+MAX_WHITELIST|Whitelist size|10000
 MAX_PAYLOAD_SIZE|Maximum incoming payload size in bytes|16777216 (16 MB)
 MAX_ULA_BEFORE_FIRST_SLOW|Maximum unsuccessful login attempts before first slowing down (1 attempt per minute will be allowed)|10
 MAX_ULA_BEFORE_SECOND_SLOW|Maximum unsuccessful login attempts before second slowing down (1 attempt per hour will be allowed)|25
