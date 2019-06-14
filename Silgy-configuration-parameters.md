@@ -50,7 +50,7 @@ Apart from predefined parameters, you can add your own and read them in [silgy_a
 Parameter|Description|Default
 -----|-----|-----
 ASYNCDefTimeout|Default timeout for [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC)|30
-blockedIPList|Blocked IP file|
+blockedIPList|Blocked IP file name|
 certChainFile|Certificate chain file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
 certFile|Certificate file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
 dbHost|MySQL host name or address when [DBMYSQL](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
@@ -73,3 +73,4 @@ watcherLogRestart|Log level for [silgy_watcher](https://github.com/silgy/silgy/w
 watcherStartCmd|Start command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystart
 watcherStopCmd|Stop command for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|sudo $SILGYDIR/bin/silgystop
 watcherWait|Wait between stop and start (in seconds) for [silgy_watcher](https://github.com/silgy/silgy/wiki/What-is-silgy_watcher)|10
+whiteList|Whitelist file name. If present, only addresses from the list will be allowed to connect.|
