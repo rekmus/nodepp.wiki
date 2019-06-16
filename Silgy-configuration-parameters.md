@@ -50,7 +50,7 @@ Apart from predefined parameters, you can add your own and read them in [silgy_a
 Parameter|Description|Default
 -----|-----|-----
 ASYNCDefTimeout|Default timeout for [CALL_ASYNC](https://github.com/silgy/silgy/wiki/CALL_ASYNC)|30
-ASYNCId|Unique id (integer) to distinquish between the instances of the same application on the same computer|
+ASYNCId|Unique id (integer) to distinguish instances of the same application on the same computer, as they need the separate queue sets|
 blockedIPList|Blocked IP file name|
 certChainFile|Certificate chain file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
 certFile|Certificate file when [HTTPS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) is enabled|
