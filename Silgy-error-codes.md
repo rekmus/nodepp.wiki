@@ -10,7 +10,7 @@ ERR_NOT_FOUND|4|Translates to HTTP status to 404
 ERR_INT_SERVER_ERROR|5|Translates to HTTP status to 500
 ERR_SERVER_TOOBUSY|6|Translates to HTTP status to 503
 ERR_FILE_TOO_BIG|7|Uploaded file is too big
-ERR_REDIRECTION|8|Used internally by the engine
+ERR_REDIRECTION|8|Redirection required
 ERR_ASYNC_NO_SUCH_SERVICE|9|
 ERR_ASYNC_TIMEOUT|10|
 ERR_REMOTE_CALL|11|
