@@ -80,7 +80,7 @@ g++ silgy_app.cpp \
 -I. -I../lib \
 -I/usr/include/mysql55 \
 -L/usr/lib64/mysql -lmysqlclient \
--lrt \
+-lrt -lz \
 -s -O3 \
 -o ../bin/silgy_app
 ```
