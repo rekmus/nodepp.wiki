@@ -48,6 +48,7 @@ DEF_USER_AUTH_LEVEL|Default user authorization level, see [silgy_set_auth_level(
 DOMAINONLY|Always redirect to APP_DOMAIN|
 DONT_LOOK_FOR_INDEX|By default, when there's a plain `GET /` request, and `res/index.html` is present, Silgy serves it. Use this flag to disable this.|
 DONT_NOTIFY_NEW_USER|Disable notifying new user about the new account created with [silgy_usr_add_user()](https://github.com/silgy/silgy/wiki/silgy_usr_add_user)|
+DONT_PASS_QS_ON_LOGIN_REDIRECTION|When *logged in* session is required for the resource and there's no *logged in* session, request will be redirected to APP_LOGIN_URI. By default the query string is passed as well. Use this switch to disaable this.|
 DONT_RESCAN_RES|By default, Silgy engine rescans `res` and `resmin` directories every 60 seconds, rereading the files when changed. Use this flag to disable this.|
 DUMP|Highest level debug output. Use with care, as this may produce quite a huge log files.|
 EXPIRES_STATICS|Used to calculate response header value for static resources (days from today, updated every midnight). If 0, Expires header for statics will not be sent.|90
