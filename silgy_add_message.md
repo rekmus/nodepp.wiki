@@ -2,7 +2,7 @@
 
 ### Description
 
-Adds error message. It then can be retrieved with [silgy_message()](https://github.com/silgy/silgy/wiki/silgy_message) and [silgy_message_lang()](https://github.com/silgy/silgy/wiki/silgy_message_lang).
+Adds error message. It then can be retrieved with [silgy_message()](https://github.com/silgy/silgy/wiki/silgy_message).
 
 ### Returns
 
