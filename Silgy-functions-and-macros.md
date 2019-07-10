@@ -169,6 +169,7 @@ Name|Description
 
 Name|Description
 ----|----
+[MSG](https://github.com/silgy/silgy/wiki/MSG)|Returns error message considering session's or user agent's language
 [md5](https://github.com/silgy/silgy/wiki/md5)|Generates string's MD5 hash
 [silgy_admin_info](https://github.com/silgy/silgy/wiki/silgy_admin_info)|Renders admin info page
 [silgy_convert](https://github.com/silgy/silgy/wiki/silgy_convert)|Converts string from one CP to another
