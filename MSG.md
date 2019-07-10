@@ -2,7 +2,7 @@
 
 ### Description
 
-Retrieves error message.
+Retrieves error message. *code* is one of the [error codes](https://github.com/silgy/silgy/wiki/Silgy-error-codes) or user-defined and added with [silgy_add_message()](https://github.com/silgy/silgy/wiki/silgy_add_message).
 
 ### Returns
 
