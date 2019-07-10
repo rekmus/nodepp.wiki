@@ -16,6 +16,8 @@
 
 ## [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-ASYNC)
 
+## [Multi-language support](https://github.com/silgy/silgy/wiki/Silgy-multi-language-support)
+
 ## [Error codes](https://github.com/silgy/silgy/wiki/Silgy-error-codes)
 
 ## [USERS Module](https://github.com/silgy/silgy/wiki/USERS-Module)
