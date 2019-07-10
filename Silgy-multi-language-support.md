@@ -17,3 +17,7 @@ To retrieve the message use [MSG()](https://github.com/silgy/silgy/wiki/MSG):
 ```source.c++
 OUT("<p>Error: %s</p>", MSG(ERR_NOT_FOUND));
 ```
+
+## Strings
+
+[STR()](https://github.com/silgy/silgy/wiki/STR) macro provides a convenient way to render pages in client's preferred language. It also allowes to gradually enhance the list of supported languages without recompiling the code.
