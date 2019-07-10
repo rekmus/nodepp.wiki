@@ -4,6 +4,8 @@ Silgy provides a multi-language support for application's error messages and str
 
 Whenever possible, [MSG()](https://github.com/silgy/silgy/wiki/MSG) and [STR()](https://github.com/silgy/silgy/wiki/STR) macros try to retrieve message/string version that matches user session language. User session language is set at the first user agent's request that establishes the session. In case no session is required, preferred user agent'a language of the current request is used.
 
+The first attempt tries to match the language with country code (i.e. "en-gb"). If exact match can't be found, the next attempt uses only the language code (i.e. "en"). If still not found, MSG() will return "EN-US" message version; STR() will return the string it was given.
+
 ## Error messages
 
 Silgy engine initializes messages for all [error codes](https://github.com/silgy/silgy/wiki/Silgy-error-codes) in "EN-US". To add error description in a new language, in [silgy_app_init()](https://github.com/silgy/silgy/wiki/silgy_app_init) or silgy_svc_init() use [silgy_add_message()](https://github.com/silgy/silgy/wiki/silgy_add_message):
