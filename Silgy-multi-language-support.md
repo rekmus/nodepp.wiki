@@ -2,7 +2,7 @@
 
 Silgy provides a multi-language support for application's error messages and strings.
 
-Whenever possible, [MSG()](https://github.com/silgy/silgy/wiki/MSG) and [STR()](https://github.com/silgy/silgy/wiki/STR) macros try to retrieve message/string version that matches user session language. User session language is set at the first user agent's request that establishes the session. In case no session is required, preferred user agent'a language of every request is used.
+Whenever possible, [MSG()](https://github.com/silgy/silgy/wiki/MSG) and [STR()](https://github.com/silgy/silgy/wiki/STR) macros try to retrieve message/string version that matches user session language. User session language is set at the first user agent's request that establishes the session. In case no session is required, preferred user agent'a language of the current request is used.
 
 ## Error messages
 
@@ -10,4 +10,10 @@ Silgy engine initializes messages for all [error codes](https://github.com/silgy
 
 ```source.c++
 silgy_add_message(ERR_NOT_FOUND, "PL-PL", "Nie znaleziono");
+```
+
+To retrieve the message use [MSG()](https://github.com/silgy/silgy/wiki/MSG):
+
+```source.c++
+OUT("<p>Error: %s</p>", MSG(ERR_NOT_FOUND));
 ```
