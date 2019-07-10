@@ -177,7 +177,6 @@ Name|Description
 [silgy_html_esc](https://github.com/silgy/silgy/wiki/silgy_html_esc)|HTML-escapes string
 [silgy_html_unesc](https://github.com/silgy/silgy/wiki/silgy_html_unesc)|HTML-unescapes string
 [silgy_message](https://github.com/silgy/silgy/wiki/silgy_message)|Returns an error message
-[silgy_message_lang](https://github.com/silgy/silgy/wiki/silgy_message_lang)|Returns an error message in User Agent primary language
 [silgy_minify](https://github.com/silgy/silgy/wiki/silgy_minify)|Minifies CSS or JS
 [silgy_random](https://github.com/silgy/silgy/wiki/silgy_random)|Generates random string
 [silgy_sql_esc](https://github.com/silgy/silgy/wiki/silgy_sql_esc)|SQL-escapes string
