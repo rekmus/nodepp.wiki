@@ -26,7 +26,7 @@ OUT("<p>Error: %s</p>", MSG(ERR_NOT_FOUND));
 
 [STR()](https://github.com/silgy/silgy/wiki/STR) macro provides a convenient way to render pages in client's preferred language with minimal overhead. It also allowes to gradually enhance the list of supported languages without recompiling the code.
 
-To add strings in a new language, *strings.NN-NN* file needs to be present in `$SILGYDIR/bin`.
+To add strings in a new language, *strings.LL-CC* file needs to be present in `$SILGYDIR/bin`.
 
 The file needs to contain the pairs, each pair in a separate line, divided by separator. Default separator is `|` (*pipe*) and can be changed with [STRINGS_SEP](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) macro. The first string needs to be in STRINGS_LANG language (default: "en-us"), the second as specified by the file extension.
 
