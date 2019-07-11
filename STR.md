@@ -2,7 +2,7 @@
 
 ### Description
 
-Retrieves string value from strings, defined in `strings.NN-NN` files. `NN-NN` is the standard language/country code matched with request's Accept-Language header.
+Retrieves string value from strings, defined in `strings.LL-CC` files. See [Silgy multi-language support](https://github.com/silgy/silgy/wiki/Silgy-multi-language-support).
 
 ### Returns
 
