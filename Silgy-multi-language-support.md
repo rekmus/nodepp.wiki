@@ -44,8 +44,20 @@ And on the login page:
 ```source.c++
 OUT("<h2>%s</h2>", STR("Welcome to Silgy Website"));
 OUT("<h3>%s</h3>", STR("Please, log in"));
+OUT("<form action=\"do_login\", method=\"post\">");
 OUT("<p>%s: <input name=\"user\"></p>", STR("User"));
 OUT("<p>%s: <input name=\"password\", type=\"password\"></p>", STR("Password"));
+OUT("</form>");
 ```
 
 Strings lookup is case-insensitive. There's no character conversion so the file needs to be in the same code page that the rendered page, typically UTF-8.
+
+## Notes
+
+### Limits
+
+[MAX_MESSAGES](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) and [MAX_STRINGS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) define maximum capacity for all languages. Default value for both is 1000.
+
+### Performance
+
+Both messages and strings are internally indexed by language and country code, so in the typical website with a couple of hundreds strings, performance overhead is negligible.
