@@ -28,7 +28,7 @@ OUT("<p>Error: %s</p>", MSG(ERR_NOT_FOUND));
 
 To add strings in a new language, *strings.NN-NN* file needs to be present in `$SILGYDIR/bin`.
 
-The file needs to contain the pairs, each pair in a separate line, divided by separator. Default separator is `|` (*pipe*) and can be change with STRINGS_SEP macro.
+The file needs to contain the pairs, each pair in a separate line, divided by separator. Default separator is `|` (*pipe*) and can be changed with [STRINGS_SEP](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) macro. The first string needs to be in STRINGS_LANG language (default: "en-us"), the second as specified by the file extension.
 
 Here is the sample `strings.pl-pl` file:
 
@@ -36,6 +36,16 @@ Here is the sample `strings.pl-pl` file:
 User|Użytkownik
 Password|Hasło
 Welcome to Silgy Website|Witaj na stronie Silgy
+Please, log in|Proszę, zaloguj się
 ```
 
-There's no character conversion so the file needs to be in the same code page that the rendered page, typically UTF-8.
+And on the login page:
+
+```source.c++
+OUT("<h2>%s</h2>", STR("Welcome to Silgy Website"));
+OUT("<h3>%s</h3>", STR("Please, log in"));
+OUT("<p>%s: <input name=\"user\"></p>", STR("User"));
+OUT("<p>%s: <input name=\"password\", type=\"password\"></p>", STR("Password"));
+```
+
+Strings lookup is case-insensitive. There's no character conversion so the file needs to be in the same code page that the rendered page, typically UTF-8.
