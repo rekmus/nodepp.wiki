@@ -56,7 +56,7 @@ Strings lookup is case-insensitive. There's no character conversion so the file 
 
 ### Limits
 
-[MAX_MESSAGES](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) and [MAX_STRINGS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) define maximum capacity for all languages. Default value for both is 1000.
+Maximum message and string length is 256 bytes, including terminating 0. [MAX_MESSAGES](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) and [MAX_STRINGS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) define maximum capacity for all languages. Default value for both is 1000.
 
 ### Performance
 
