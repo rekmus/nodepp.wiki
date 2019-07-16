@@ -19,7 +19,7 @@ silgy_add_message(ERR_NOT_FOUND, "PL-PL", "Nie znaleziono");
 To retrieve the message use [MSG()](https://github.com/silgy/silgy/wiki/MSG):
 
 ```source.c++
-OUT("<p>Error: %s</p>", MSG(ERR_NOT_FOUND));
+OUT("<p>%s</p>", MSG(ERR_NOT_FOUND));
 ```
 
 ## Strings
