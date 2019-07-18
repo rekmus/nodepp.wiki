@@ -11,5 +11,5 @@ Pointer to the string.
 ### Example
 ```source.c++
 // Language-specific version of the message will be displayed:
-OUT("<p>Error: %s</p>", MSG(ERR_NOT_FOUND));
+OUT("<p>%s</p>", MSG(ERR_NOT_FOUND));
 ```
