@@ -89,6 +89,7 @@ STR_002|Users' passwords pepper, part 2. Use random, 4−15 characters long stri
 STR_003|Users' passwords pepper, part 3. Use random, 4−15 characters long string.|klmno
 STR_004|Users' passwords pepper, part 4. Use random, 4−15 characters long string.|pqrst
 STR_005|Users' passwords pepper, part 5. Use random, 4−15 characters long string.|uvwxy
+STRINGS_SEP|String separator in [*strings.LL-CC* files](https://github.com/silgy/silgy/wiki/Silgy-multi-language-support)|\|
 USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 USER_KEEP_LOGGED_DAYS|[ls cookie](https://github.com/silgy/silgy/wiki/USERS-Module) validity period|30
 USES_TIMEOUT|Anonymous session timeout (seconds)|300
