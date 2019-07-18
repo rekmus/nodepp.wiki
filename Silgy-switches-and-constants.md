@@ -63,12 +63,12 @@ LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
 MAX_BLACKLIST|Blocked IP list size|10000
 MAX_MESSAGES|Maximum number of [messages](https://github.com/silgy/silgy/wiki/MSG)|1000
 MAX_STRINGS|Maximum number of [strings](https://github.com/silgy/silgy/wiki/STR)|1000
-MAX_WHITELIST|Whitelist size|10000
 MAX_PAYLOAD_SIZE|Maximum incoming payload size in bytes|16777216 (16 MB)
 MAX_ULA_BEFORE_FIRST_SLOW|Maximum unsuccessful login attempts before first slowing down (1 attempt per minute will be allowed)|10
 MAX_ULA_BEFORE_SECOND_SLOW|Maximum unsuccessful login attempts before second slowing down (1 attempt per hour will be allowed)|25
 MAX_ULA_BEFORE_THIRD_SLOW|Maximum unsuccessful login attempts before third slowing down (1 attempt per 23 hours will be allowed)|100
 MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|1000
+MAX_WHITELIST|Whitelist size|10000
 MEM_TINY|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
 MEM_SMALL|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|*(default)*
 MEM_MEDIUM|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
