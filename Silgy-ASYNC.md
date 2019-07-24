@@ -60,7 +60,7 @@ Sending a message on behalf of ci=1, call_id=123, service [get_inpost]
 
 ## Troubleshooting
 
-`error: size of array ‘data’ is too large` or
+`error: size of array ‘data’ is too large` or  
 `error: size of array 'data' is negative`
 
 This happens when `ausession_t` structure is larger than the remaining space in `async_req_t`. There are two options:
