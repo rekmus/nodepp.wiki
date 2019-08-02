@@ -43,7 +43,7 @@ sudo vi /etc/sysctl.conf
 Add a new line:
 
 ```
-/proc/sys/fs/mqueue/msgsize_max=16384
+/proc/sys/fs/mqueue/msgsize_max = 16384
 ```
 
 ### Request
