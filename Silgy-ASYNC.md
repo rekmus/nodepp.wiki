@@ -34,6 +34,18 @@ Note that on some systems 8 kB may be the default maximum for an unprivileged us
 echo 16384 > /proc/sys/fs/mqueue/msgsize_max
 ```
 
+And to change this value permanently:
+
+```
+sudo vi /etc/sysctl.conf
+```
+
+Add a new line:
+
+```
+/proc/sys/fs/mqueue/msgsize_max=16384
+```
+
 ### Request
 
 The data part is used to transfer the payload. If the payload fits the message, `payload_location` field of the request header will be set to ASYNC_PAYLOAD_MSG. If it's too large, the payload will be written to a shared memory segment, available for **silgy_svc** process to read. `payload_location` will then be set to ASYNC_PAYLOAD_SHM. The shared memory segment will only be created at the first time it's needed, and only once and reused. It's size will be of [MAX_PAYLOAD_SIZE](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) bytes.
