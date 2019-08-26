@@ -30,6 +30,8 @@ and optionally:
 
 * name
 * phone
+* lang
+* tz
 * about
 * message
 
