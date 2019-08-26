@@ -17,6 +17,8 @@ and optionally:
 
 * login (login)
 * name (name)
+* lang (language)
+* tz (time zone)
 * about (about)
 * phone (phone)
 * delete (if `on` and no delconf is present – WAR_BEFORE_DELETE will be returned)
