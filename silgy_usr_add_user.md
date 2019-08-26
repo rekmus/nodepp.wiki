@@ -2,7 +2,7 @@
 
 ### Description
 
-Creates user account without using current session, typically when system admin adds user account. This function has two modes, depending on *use_qs* argument: If *use_qs* is *true*, it uses query string (or payload if POST), much like [silgy_usr_create_account()](https://github.com/silgy/silgy/wiki/silgy_usr_create_account). The rest of the arguments can be NULL. Otherwise it uses the arguments: *login*, *email*, *name*, *passwd*, *phone*, *about*. If *passwd* is NULL, then random, MIN_PASSWORD_LEN-long password will be generated.
+Creates user account without using current session, typically when system admin adds user account. This function has two modes, depending on *use_qs* argument: If *use_qs* is *true*, it uses query string (or payload if POST), much like [silgy_usr_create_account()](https://github.com/silgy/silgy/wiki/silgy_usr_create_account). The rest of the arguments can be NULL. Otherwise it uses the arguments: *login*, *email*, *name*, *passwd*, *phone*, *lang*, *tz*, *about*. If *passwd* is NULL, then random, MIN_PASSWORD_LEN-long password will be generated.
 
 *ci* is the *connection index* passed by the engine to [silgy_app_main()](https://github.com/silgy/silgy/wiki/silgy_app_main).
 
