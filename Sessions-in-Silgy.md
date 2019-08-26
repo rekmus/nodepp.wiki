@@ -39,18 +39,15 @@ There are two data sets holding session information:
         char    lang[LANG_LEN+1];
         bool    logged;
         /* users table record */
-        long    uid;
+        int     uid;
         char    login[LOGIN_LEN+1];
         char    email[EMAIL_LEN+1];
         char    name[UNAME_LEN+1];
         char    phone[PHONE_LEN+1];
+        char    tz[6];
         char    about[ABOUT_LEN+1];
-        char    login_tmp[LOGIN_LEN+1];
-        char    email_tmp[EMAIL_LEN+1];
-        char    name_tmp[UNAME_LEN+1];
-        char    phone_tmp[PHONE_LEN+1];
-        char    about_tmp[ABOUT_LEN+1];
-        short   auth_level;
+        int     group_id;
+        char    auth_level;
         time_t  last_activity;
     } usession_t;
     ```
