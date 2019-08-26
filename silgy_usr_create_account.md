@@ -26,6 +26,8 @@ and optionally:
 
 * name
 * phone
+* lang
+* tz
 * about
 
 Create account form can contain hidden input named *message* to spoof robots. If it's not empty, the function will return ERR_ROBOT.
