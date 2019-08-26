@@ -12,6 +12,7 @@ If not present in silgy_app.h, they will have their default values defined in si
 
 Macro|Description|Default
 -----|-----|-----
+ALLOW_BEARER_AUTH|If ls cookie is not present in request, use Authorization Bearer value|
 APP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
 APP_ASYNC_ID|Unique integer needed when there's more than one Silgy application using [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-ASYNC) on the same machine|
 APP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/silgy/silgy/wiki/USERS-Module)|
