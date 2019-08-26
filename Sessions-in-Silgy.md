@@ -78,11 +78,7 @@ These terms are used to indicate session state change.
 
 ## Closing the session
 
-Anonymous session can be closed in one of the following circumstances:
-
-* Server responded with status 400, 401, 403, 404 (does not apply to favicon.ico and apple-touch-icon.png), 500 or 503
-* [silgy_app_session_init()](https://github.com/silgy/silgy/wiki/silgy_app_session_init) returned *false*
-* Session has been inactive for USES_TIMEOUT seconds
+Anonymous session is closed after session had been inactive for USES_TIMEOUT seconds or [silgy_app_session_init()](https://github.com/silgy/silgy/wiki/silgy_app_session_init) returned *false*.
 
 Logged in sessions are not closed but downgraded to anonymous. This can happen either by calling [silgy_usr_logout()](https://github.com/silgy/silgy/wiki/silgy_usr_logout) or after being inactive for LUSES_TIMEOUT seconds.
 
