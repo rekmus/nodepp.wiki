@@ -1,4 +1,4 @@
-### `void silgy_set_auth_level(const char *resource, short level)`
+### `void silgy_set_auth_level(const char *resource, char level)`
 
 ### Description
 
