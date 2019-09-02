@@ -1,8 +1,8 @@
-### `void JSON_ADD_INT_A(JSON json, int index, long val)`
+### `void JSON_ADD_INT_A(JSON json, int index, int val)`
 
 ### Description
 
-Adds (long) integer value to JSON array.
+Adds integer value to JSON array.
 
 ### Returns
 
