@@ -1,8 +1,8 @@
-### `long JSON_GET_INT_A(JSON json, int index)`
+### `int JSON_GET_INT_A(JSON json, int index)`
 
 ### Description
 
-Retrieves (long) integer value from JSON array.
+Retrieves integer value from JSON array.
 
 ### Returns
 
