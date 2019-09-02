@@ -160,6 +160,7 @@ Name|Description
 [JSON_GET_ARRAY_A](https://github.com/silgy/silgy/wiki/JSON_GET_ARRAY_A)|Gets JSON array from JSON array
 [JSON_LOG_DBG](https://github.com/silgy/silgy/wiki/JSON_LOG_DBG)|Logs JSON object content on DBG level
 [JSON_LOG_INF](https://github.com/silgy/silgy/wiki/JSON_LOG_INF)|Logs JSON object content on INF level
+[JSON_PRESENT](https://github.com/silgy/silgy/wiki/JSON_PRESENT)|Checks field presence in JSON object
 [JSON_RESET](https://github.com/silgy/silgy/wiki/JSON_RESET)|Removes all elements from JSON object
 [JSON_TO_STRING](https://github.com/silgy/silgy/wiki/JSON_TO_STRING)|Converts JSON object to string
 [JSON_TO_STRING_PRETTY](https://github.com/silgy/silgy/wiki/JSON_TO_STRING_PRETTY)|Converts JSON object to pretty string
