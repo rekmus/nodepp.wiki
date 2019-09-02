@@ -1,8 +1,8 @@
-### `long JSON_GET_INT(JSON json, const char *name)`
+### `int JSON_GET_INT(JSON json, const char *name)`
 
 ### Description
 
-Retrieves (long) integer value from JSON object.
+Retrieves integer value from JSON object.
 
 ### Returns
 
