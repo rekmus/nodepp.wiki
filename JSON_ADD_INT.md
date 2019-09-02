@@ -1,4 +1,4 @@
-### `void JSON_ADD_INT(JSON json, const char *name, long val)`
+### `void JSON_ADD_INT(JSON json, const char *name, int val)`
 
 ### Description
 
