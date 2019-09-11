@@ -18,6 +18,6 @@ Memory: 13 216 kB (12.91 MB / 0.01 GB)
 
 When the output buffer needs to be reallocated, it's not reduced afterwards. Hence – if rendered output happens to exceed OUT_BUFSIZE – the memory HWM (high water mark) may keep growing. You can prevent this by defining [OUTCHECK](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) or [OUTFAST](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants).
 
-MEM_XXLARGE and MEM_XXXLARGE will require 64-bit compilation to be able to allocate required memory.
+MEM_XXLARGE and above will require 64-bit compilation (default with GCC on Linux).
 
 On Windows or when using FD_MON_SELECT, max connections will be reduced to FD_SETSIZE-2.
