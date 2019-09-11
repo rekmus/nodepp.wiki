@@ -1,20 +1,22 @@
-macro|max connections|max user sessions|OUT_BUFSIZE (kB)|Approx. Silgy Hello World footprint (MB)
+macro|max connections|max user sessions|OUT_BUFSIZE (kB)|Silgy Hello World footprint
 -----| ---:| ---:| ---:| ---:
-MEM_TINY|10|5|64|7
-MEM_SMALL (default)|20|10|128|19
-MEM_MEDIUM|200|100|256|71
-MEM_LARGE|1000|500|256|287
-MEM_XLARGE|5000|2500|256|1366
-MEM_XXLARGE|10000|5000|256|>2000
-MEM_XXXLARGE|20000|10000|256|
+MEM_TINY|10|5|64|6 MB
+MEM_SMALL (default)|20|10|128|19 MB
+MEM_MEDIUM|200|100|256|70 MB
+MEM_LARGE|1000|500|256|286 MB
+MEM_XLARGE|5000|2500|256|1.33 GB
+MEM_XXLARGE|10000|5000|256|2.65 GB
+MEM_XXXLARGE|20000|10000|256|5.29 GB
 
 When all the connections or sessions are taken, the next request will receive status 503.
 
-Note 1. On Windows or when using FD_MON_SELECT, max connections will be reduced to FD_SETSIZE-2.
-
-Note 2. Memory requirements heavily depend on your application profile, particularily on how much data you want to store in each user session. Current memory usage is printed at the beginning and at the end of each log file, like this:
+Memory requirements heavily depend on your application profile, particularily on how much data you want to store in each user session. Current memory usage is printed at the beginning and at the end of each log file, like this:
 ```
 Memory: 13 216 kB (12.91 MB / 0.01 GB)
 ```
 
-Note 3. MEM_XXLARGE and MEM_XXXLARGE will require 64-bit compilation to be able to allocate required memory.
+When the output buffer needs to be reallocated, it's not reduced afterwards. Hence – if rendered output happens to exceed OUT_BUFSIZE – the memory HWM (high water mark) may keep growing.
+
+MEM_XXLARGE and MEM_XXXLARGE will require 64-bit compilation to be able to allocate required memory.
+
+On Windows or when using FD_MON_SELECT, max connections will be reduced to FD_SETSIZE-2.
