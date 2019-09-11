@@ -77,6 +77,7 @@ MEM_LARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memo
 MEM_XLARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
 MEM_XXLARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
 MEM_XXXLARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
+MEM_XXXXLARGE|Sets the [memory model](https://github.com/silgy/silgy/wiki/Silgy-memory-models)|
 MSG_FORMAT_JSON|Make [OUT_MSG_DESCRIPTION()](https://github.com/silgy/silgy/wiki/OUT_MSG_DESCRIPTION) to send response in JSON|
 NO_HSTS|Turn HSTS off|
 NO_IDENTITY|By default Silgy introduces itself in HTTP headers, with `Server: Silgy` and `User-Agent: Silgy` in [CALL_REST()](https://github.com/silgy/silgy/wiki/CALL_REST). Use this flag to disable this.|
