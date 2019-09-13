@@ -28,10 +28,10 @@ Name|Description
 ----|----
 [HOST](https://github.com/silgy/silgy/wiki/HOST)|Compares request Host with string
 [ID](https://github.com/silgy/silgy/wiki/ID)|Last part of URI
-[QS](https://github.com/silgy/silgy/wiki/QS)|Retrieves param's value from query string
-[QSI](https://github.com/silgy/silgy/wiki/QSI)|Retrieves integer value from query string
-[QSF](https://github.com/silgy/silgy/wiki/QSF)|Retrieves float value from query string
+[QS](https://github.com/silgy/silgy/wiki/QS)|Retrieves string value from query string
 [QSD](https://github.com/silgy/silgy/wiki/QSD)|Retrieves double value from query string
+[QSF](https://github.com/silgy/silgy/wiki/QSF)|Retrieves float value from query string
+[QSI](https://github.com/silgy/silgy/wiki/QSI)|Retrieves integer value from query string
 [REQ](https://github.com/silgy/silgy/wiki/REQ)|Compares the first part of request URI with string
 [REQ_BOT](https://github.com/silgy/silgy/wiki/REQ_BOT)|Answers whether request is from a bot
 [REQ_DATA](https://github.com/silgy/silgy/wiki/REQ_DATA)|Request payload
@@ -177,6 +177,9 @@ Name|Description
 Name|Description
 ----|----
 [MSG](https://github.com/silgy/silgy/wiki/MSG)|Returns error message considering session's or user agent's language
+[MSG_CAT_GREEN](https://github.com/silgy/silgy/wiki/MSG_CAT_GREEN)|Tells whether error code belongs to messages category
+[MSG_CAT_ORANGE](https://github.com/silgy/silgy/wiki/MSG_CAT_ORANGE)|Tells whether error code belongs to warnings category
+[MSG_CAT_RED](https://github.com/silgy/silgy/wiki/MSG_CAT_RED)|Tells whether error code belongs to errors category
 [md5](https://github.com/silgy/silgy/wiki/md5)|Generates string's MD5 hash
 [silgy_admin_info](https://github.com/silgy/silgy/wiki/silgy_admin_info)|Renders admin info page
 [silgy_convert](https://github.com/silgy/silgy/wiki/silgy_convert)|Converts string from one CP to another
