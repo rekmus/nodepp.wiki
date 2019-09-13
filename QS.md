@@ -2,7 +2,7 @@
 
 ### Description
 
-Searches query string for *param* and if found, URI-decodes it, and copies its value to *variable*. For POST, PUT and DELETE methods it assumes query string is in payload.
+Scans query string for *param* and if found, URI-decodes it, and copies its value to *variable*. For POST, PUT and DELETE methods it assumes query string is in payload.
 
 QSVAL is just a typedef for C-style string, long enough to hold the value, as QS makes the check.  
 
