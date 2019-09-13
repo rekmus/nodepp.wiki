@@ -2,7 +2,7 @@
 
 ### Description
 
-Tells whether error *code* belongs to messages category.
+Tells whether error *code* belongs to “messages” category.
 
 ### Returns
 
