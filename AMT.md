@@ -2,7 +2,7 @@
 
 ### Description
 
-Converts *value* to formatted string, considering current session's or request's language and country.
+Converts *value* to formatted string with two decimal digits, considering current session's or request's language and country.
 
 ### Returns
 
