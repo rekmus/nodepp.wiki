@@ -1,0 +1,15 @@
+### `char *AMT(double value)`
+
+### Description
+
+Converts *value* to formatted string, considering current session's or request's language.
+
+### Returns
+
+Pointer to the string.
+
+### Example
+```source.c++
+double total = items * price + delivery;
+OUT("<p>Total: %s</p>", AMT(total));
+```
