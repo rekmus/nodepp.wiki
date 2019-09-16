@@ -176,6 +176,7 @@ Name|Description
 
 Name|Description
 ----|----
+[AMT](https://github.com/silgy/silgy/wiki/AMT)|Formats amount considering session's or user agent's language
 [MSG](https://github.com/silgy/silgy/wiki/MSG)|Returns error message considering session's or user agent's language
 [MSG_CAT_GREEN](https://github.com/silgy/silgy/wiki/MSG_CAT_GREEN)|Tells whether error code belongs to messages category
 [MSG_CAT_ORANGE](https://github.com/silgy/silgy/wiki/MSG_CAT_ORANGE)|Tells whether error code belongs to warnings category
