@@ -2,7 +2,7 @@
 
 ### Description
 
-Converts *value* to formatted string, considering current session's or request's language.
+Converts *value* to formatted string, considering current session's or request's language and country.
 
 ### Returns
 
