@@ -41,6 +41,10 @@ export SILGYDIR=<your-project-dir>
 
 To access ports 80 and 443 you need to be root.
 
+### For typical 'dev/live' setup, see [silgy.org README](https://github.com/silgy/silgy.org).
+
+It contains 12 simple steps how to prepare fresh Linux instance to host a small-to-medium-sized web application with HTTPS.
+
 ## Troubleshooting
 
 ### Closed ports
