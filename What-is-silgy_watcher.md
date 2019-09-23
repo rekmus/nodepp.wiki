@@ -4,7 +4,7 @@ We all care about our websites' reputation, and we want to make sure they're onl
 
 ## Linux
 
-Edit crontab (`crontab -e`) and add the command below:
+Login as root, edit crontab (`crontab -e`) and add the command below:
 ```source.sh
 SILGYDIR=<your SILGYDIR>
 
@@ -25,6 +25,6 @@ Parameter|Description|Default
 watcherLogLevel|Log level|0
 watcherLogToStdout|Log to stdout|0
 watcherLogRestart|Log level if restart is performed|3
-watcherStartCmd|Start command|sudo $SILGYDIR/bin/silgystart
-watcherStopCmd|Stop command|sudo $SILGYDIR/bin/silgystop
+watcherStartCmd|Start command|$SILGYDIR/bin/silgystart
+watcherStopCmd|Stop command|$SILGYDIR/bin/silgystop
 watcherWait|Wait between stop and start (in seconds)|10
