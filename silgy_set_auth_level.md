@@ -1,8 +1,8 @@
-### `void silgy_set_auth_level(const char *resource, char level)`
+### `void silgy_set_auth_level(const char *path, char level)`
 
 ### Description
 
-Sets required authorization level for the resource.
+Sets required authorization level for the path.
 
 *level* can have one of the following values:
 
@@ -27,4 +27,5 @@ None
 silgy_set_auth_level("about", AUTH_LEVEL_NONE);
 silgy_set_auth_level("dashboard", AUTH_LEVEL_LOGGEDIN);
 silgy_set_auth_level("blockIP", AUTH_LEVEL_ADMIN);
+silgy_set_auth_level("api/users*", AUTH_LEVEL_ADMIN);
 ```
