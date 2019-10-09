@@ -56,12 +56,13 @@ EXPIRES_STATICS|Used to calculate response header value for static resources (da
 EXPIRES_GENERATED|Used to calculate response header value for rendered content (days from today, updated every midnight). If 0, Expires header for generated content will not be sent.|30
 FD_MON_POLL|Monitor connected sockets using poll()|Default on Linux
 FD_MON_SELECT|Monitor connected sockets using select()|Default on Windows
+HSTS_INCLUDE_SUBDOMAINS|Add includeSubDomains to Strict-Transport-Security response header|
+HSTS_MAX_AGE|HSTS max-age parameter|31536000
 HTTPS|Enable HTTPS. Both ports (*httpPort* & *httpsPort*) will be open and listened to. OpenSSL, certificate and the key pair are required (see [How-to](https://github.com/silgy/silgy/wiki/How-to-enable-HTTPS-in-Silgy))|
 ICONV|Enable [silgy_convert()](https://github.com/silgy/silgy/wiki/silgy_convert). On Windows, you also need to add iconv library to [m.bat](https://github.com/silgy/silgy/blob/master/src/m.bat).|
 JSON_KEY_LEN|Maximum JSON field name length|31
 JSON_VAL_LEN|Maximum JSON string value length|255
 JSON_NO_AUTO_AMPERSANDS|Don't add ampersands to [CALL_REST()](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#rest) and [JSON_xxx](https://github.com/silgy/silgy/wiki/Silgy-functions-and-macros#json) macros|
-HSTS_MAX_AGE|HSTS max-age parameter|31536000
 LUSES_TIMEOUT|Logged in session caching timeout (seconds)|1800
 MAX_BLACKLIST|Blocked IP list size|10000
 MAX_MESSAGES|Maximum number of [messages](https://github.com/silgy/silgy/wiki/MSG)|1000
