@@ -32,6 +32,7 @@ There are two data sets holding session information:
 
     ```source.c++
     typedef struct {
+        /* id */
         char    sesid[SESID_LEN+1];
         /* connection data */
         char    ip[INET_ADDRSTRLEN];
@@ -49,6 +50,9 @@ There are two data sets holding session information:
         char    about[ABOUT_LEN+1];
         int     group_id;
         char    auth_level;
+        /* CSRF token */
+        char    csrft[SESID_LEN+1];
+        /* internal */
         time_t  last_activity;
     } usession_t;
     ```
