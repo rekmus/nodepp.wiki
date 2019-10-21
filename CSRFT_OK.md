@@ -15,13 +15,17 @@ Returns *true* if token is valid, otherwise *false*.
 -------------------------------------------------------------------------- */
 void myacc_form(int ci)
 {
+    CSFRT_REFRESH;
+
     // ...
+
     OUT("<form action=\"save_myacc\" method=\"POST\">");
     OUT_CSRFT;
     OUT("<input name=\"name\">");
     OUT("<input name=\"passwd\" type=\"password\">");
     // ...
     OUT("</form>");
+
     // ...
 }
 
@@ -32,6 +36,7 @@ void myacc_form(int ci)
 void silgy_app_main(int ci)
 {
     // ...
+
     else if ( REQ("myacc") )
     {
         myacc_form(ci);
@@ -55,6 +60,7 @@ void silgy_app_main(int ci)
         else    // error
             RES_LOCATION("myacc?msg=%d", ret);
     }
+
     // ...
 }
 ```
