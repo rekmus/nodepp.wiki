@@ -11,7 +11,7 @@ Returns *true* if token is valid, otherwise *false*.
 ### Example
 ```source.c++
 /* --------------------------------------------------------------------------
-   Show error message if present in URI
+   Show My Account form
 -------------------------------------------------------------------------- */
 void myacc_form(int ci)
 {
@@ -25,6 +25,10 @@ void myacc_form(int ci)
     // ...
 }
 
+
+/* --------------------------------------------------------------------------
+   APP main
+-------------------------------------------------------------------------- */
 void silgy_app_main(int ci)
 {
     // ...
