@@ -2,7 +2,7 @@
 
 ### Description
 
-Refreshes user session's current CSRF token to a form.
+Refreshes user session's CSRF token.
 
 New CSRF token is generated every time new session starts. Use CSRFT_REFRESH for operations that require elevated security.
 
