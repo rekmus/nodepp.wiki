@@ -12,8 +12,8 @@ None
 ```source.c++
 void render_about(int ci)
 {
-    header(ci);   // render header
+    header(ci);   // dynamically render header
     OUT_SNIPPET("about.html");  // static part
-    footer(ci);   // render footer
+    footer(ci);   // dynamically render footer
 }
 ```
