@@ -19,13 +19,13 @@ TRUE on success, otherwise FALSE.
 ### Example
 ```source.c++
 char msg[1024];
-char *p=msg;
 
+OUTP_BEGIN(msg);
 OUTP("Dear %s,\n\n", silgy_usr_name(NULL, NULL, NULL, UID));
 OUTP("Thank you for your custom. Please find attached invoice.\n\n");
 OUTP("King Regards,\n");
 OUTP(APP_WEBSITE);
-*p = EOS;
+OUTP_END;
 
 silgy_email_attach(US.email, "Invoice", msg, "invoice.pdf", AUS.invoice_data, AUS.invoice_len);
 ```
