@@ -27,5 +27,5 @@ OUTP("King Regards,\n");
 OUTP(APP_WEBSITE);
 *p = EOS;
 
-silgy_email("john@example.com", "Invoice", msg, "invoice.pdf", AUS.invoice_data, AUS.invoice_len);
+silgy_email_attach(AUS.cust_email, "Invoice", msg, "invoice.pdf", AUS.invoice_data, AUS.invoice_len);
 ```
