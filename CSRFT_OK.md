@@ -50,7 +50,7 @@ void silgy_app_main(int ci)
         else
         {
             WAR("CSRFT validation failed");
-            ret = ERR_INVALID_REQUEST;
+            ret = ERR_CSRFT;
         }
 
         if ( ret == OK )
