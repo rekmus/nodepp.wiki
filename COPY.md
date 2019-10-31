@@ -3,7 +3,7 @@
 
 ### Description
 
-Copies up to *dst_len* bytes of NULL-terminated *src* to *dst*, respecting UTF-8 sequences. *dst_len* needs to be actual string length and *dst* buffer should provide an extra character for trailing '\0'. Function appends terminating '\0' to the end of *dst*.
+Copies up to *dst_len* bytes of NULL-terminated *src* to *dst*, respecting UTF-8 sequences. *dst_len* needs to be an actual string length and *dst* buffer should provide an extra character for trailing '\0'. Function appends terminating '\0' to the end of *dst*.
 
 ### Returns
 
