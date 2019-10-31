@@ -178,6 +178,7 @@ Name|Description
 Name|Description
 ----|----
 [AMT](https://github.com/silgy/silgy/wiki/AMT)|Formats amount considering session's or user agent's language
+[COPY](https://github.com/silgy/silgy/wiki/COPY)|Safely copies NULL-terminated string with UTF-8 awareness
 [CSRFT_OK](https://github.com/silgy/silgy/wiki/CSRFT_OK)|Verifies CSRF token
 [CSRFT_OUT_INPUT](https://github.com/silgy/silgy/wiki/CSRFT_OUT_INPUT)|Adds hidden input with CSRF token to the form
 [CSRFT_REFRESH](https://github.com/silgy/silgy/wiki/CSRFT_REFRESH)|Refreshes CSRF token
