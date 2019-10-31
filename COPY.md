@@ -7,7 +7,7 @@ Copies NULL-terminated *src* to *dst*, respecting destination size and UTF-8 seq
 
 ### Returns
 
-Returns pointer to converted, zero-terminated static string.
+None
 
 ### Example
 ```source.c++
