@@ -13,7 +13,8 @@ By default, the following columns will be shown: id, email, name, created, last_
 
 All, YAUs, MAUs and DAUs counters are logged with `admin_info` tag, so historical data can be grepped:
 
-```sh
+```source.sh
+~/live/logs $ grep admin_info *
 20191108_1120.log:admin_info: --------------------
 20191108_1120.log:admin_info: 2019-11-08 11:20:28
 20191108_1120.log:admin_info: 1345 all user(s)
