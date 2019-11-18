@@ -1,4 +1,4 @@
-### `void silgy_set_host_res(const char *host, const char *res, const char *resmin)`
+### `bool silgy_set_host_res(const char *host, const char *res, const char *resmin)`
 
 ### Description
 
