@@ -20,6 +20,7 @@ Name|Description
 [silgy_read_param_int](https://github.com/silgy/silgy/wiki/silgy_read_param_int)|Reads integer parameter from silgy.conf
 [silgy_read_param_str](https://github.com/silgy/silgy/wiki/silgy_read_param_str)|Reads string parameter from silgy.conf
 [silgy_set_auth_level](https://github.com/silgy/silgy/wiki/silgy_set_auth_level)|Sets required authorization level for a resource
+[silgy_set_host_res](https://github.com/silgy/silgy/wiki/silgy_set_host_res)|Assigns separate resource directories to a host
 
 
 ## Request
