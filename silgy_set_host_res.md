@@ -4,6 +4,8 @@
 
 Assigns *res* and *resmin* directories to a *host*. If requested host matches one of those set with silgy_set_host_res, the engine will use these alternative resources instead of those from `res` and `resmin`.
 
+Host comparison is case-insensitive and port number is cuf off if present in request.
+
 Directories specified in *res* and *resmin* need to be under SILGYDIR. For the security reasons it's not possible to set absolute path here.
 
 ### Returns
