@@ -4,7 +4,7 @@
 
 Calls *service* defined in [npp_svc.cpp](https://github.com/rekmus/nodepp/blob/master/src/npp_svc.cpp) with non-default timeout. *timeout* is in seconds.
 
-Timeout refers to the maximum time the engine will be waiting for a response, and not to the ASYNC_CALL itself, as it places request in the message queue opened in non-blocking mode and returns immediately.
+Timeout refers to the maximum time the engine will be waiting for a response, and not to the CALL_ASYNC itself, as it places request in the message queue opened in non-blocking mode and returns immediately.
 
 [How Node++ ASYNC works](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC)
 
@@ -19,4 +19,4 @@ CALL_ASYNC_TM("getCustomer", 120);
 
 ### Notes
 
-Requires [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) compilation switch.
+Requires [NPP_ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) compilation switch.

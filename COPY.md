@@ -11,6 +11,7 @@ None
 
 ### Example
 ```source.c++
+COPY(host, value, NPP_MAX_HOST_LEN);
 ```
 
 ### Notes

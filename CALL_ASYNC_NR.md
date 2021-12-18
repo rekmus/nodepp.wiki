@@ -2,7 +2,7 @@
 
 ### Description
 
-Calls *service* defined in [npp_services.cpp](https://github.com/rekmus/nodepp/blob/master/src/npp_services.cpp). Response is not required.
+Calls *service* defined in [npp_svc.cpp](https://github.com/rekmus/nodepp/blob/master/src/npp_svc.cpp). Response is not required.
 
 [How Node++ ASYNC works](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC)
 
@@ -17,4 +17,4 @@ CALL_ASYNC_NR("setCounter");
 
 ### Notes
 
-Requires [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) compilation switch.
+Requires [NPP_ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) compilation switch.
