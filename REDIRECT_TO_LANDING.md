@@ -19,7 +19,7 @@ if ( REQ("login") )
 }
 else if ( REQ("logout") )
 {
-    silgy_usr_logout(ci);
+    npp_usr_logout(ci);
     REDIRECT_TO_LANDING;
 }
 ```

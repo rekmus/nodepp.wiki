@@ -10,4 +10,4 @@ Pointer to a NULL-terminated string.
 
 ### Example
 
-See [JSON_ADD_STR_A](https://github.com/silgy/silgy/wiki/JSON_ADD_STR_A).
+See [JSON_ADD_STR_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_STR_A).

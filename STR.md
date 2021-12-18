@@ -2,7 +2,7 @@
 
 ### Description
 
-Retrieves string value from strings, defined in `strings.LL-CC` files. See [Silgy multi-language support](https://github.com/silgy/silgy/wiki/Silgy-multi-language-support).
+Retrieves string value from strings, defined in `strings.LL-CC` files. See [Node++ multi-language support](https://github.com/rekmus/nodepp/wiki/Node++-multi-language-support).
 
 ### Returns
 

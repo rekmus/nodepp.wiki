@@ -1,0 +1,15 @@
+### `void npp_random(char *dest, int len)`
+
+### Description
+
+Generates random, NULL-terminated string of *len* length. The string will consist of lower- and upper-case letters and digits, i.e. `d7Hdp5N4eSon9alWm1yK`.
+
+### Returns
+
+None
+
+### Example
+```source.c++
+char key[32];
+npp_random(key, 30);
+```

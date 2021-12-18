@@ -20,7 +20,7 @@ if ( QS("firstname", qs_firstname) )
 
 QS comes in four SQL- and XSS-injection security flavours:  
   
-QS - default - behaviour depends on QS_DEF_xxx [compilation switch](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) (by default it's QS_DEF_HTML_ESCAPE).
+QS - default - behaviour depends on QS_DEF_xxx [compilation switch](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) (by default it's QS_DEF_HTML_ESCAPE).
 
 QS_HTML_ESCAPE - value is HTML-escaped  
 QS_SQL_ESCAPE - value is SQL-escaped  

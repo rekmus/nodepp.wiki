@@ -16,7 +16,7 @@ Returns *true* if first part of request URI matches *string*, otherwise *false*.
 
 ### Example
 ```source.c++
-// in silgy_app_main
+// in npp_app_main
 
 if ( REQ("calc") )
     process_calc(ci);

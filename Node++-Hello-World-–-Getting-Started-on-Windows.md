@@ -1,0 +1,31 @@
+### 0. Install C++ compiler
+I recommend free, open source [MinGW](http://mingw.org).
+
+### 1. Create project folder
+I.e. `C:\projects\hello`
+
+### 2. Download Node++
+On the [Node++ project's main page](https://github.com/rekmus/nodepp) click **Clone or download** button, then choose ZIP version, open it and unpack it to your folder.
+
+### 3. Open a command line window
+
+### 4. Go to your project folder (directory)
+and then src:
+```source.sh
+cd \projects\hello\src
+```
+
+### 5. Compile:
+```source.sh
+m
+```
+
+### 6. Run:
+```source.sh
+silgy
+```
+
+### 7. Open browser and navigate to `localhost:8080`
+You should see something like this:
+
+<img src="https://minishare.com/show?p=v1EcflRY&i=2">

@@ -31,7 +31,7 @@ None
 
 ### Example
 ```source.c++
-/* in silgy_app_main */
+/* in npp_app_main */
 
 int ret=OK;
 
@@ -41,7 +41,7 @@ if ( REQ("login") )
 }
 else if ( REQ("do_login") )    /* via AJAX */
 {
-    ret = silgy_usr_login(ci);
+    ret = npp_usr_login(ci);
     OUT_MSG_DESCRIPTION(ret);
 }
 ```

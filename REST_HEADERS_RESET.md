@@ -2,7 +2,7 @@
 
 ### Description
 
-Removes all headers used by [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST).
+Removes all headers used by [CALL_REST](https://github.com/rekmus/nodepp/wiki/CALL_REST).
 
 ### Returns
 
@@ -10,4 +10,4 @@ None
 
 ### Example
 
-See [CALL_REST](https://github.com/silgy/silgy/wiki/CALL_REST).
+See [CALL_REST](https://github.com/rekmus/nodepp/wiki/CALL_REST).

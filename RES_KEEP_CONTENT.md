@@ -2,7 +2,7 @@
 
 ### Description
 
-Prevents response content from being reset on error. By default, Silgy engine resets response content if app_process_req returns one of the following:
+Prevents response content from being reset on error. By default, Node++ engine resets response content if app_process_req returns one of the following:
 
 * ERR_REDIRECTION
 * ERR_INVALID_REQUEST

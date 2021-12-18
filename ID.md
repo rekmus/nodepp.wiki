@@ -10,4 +10,4 @@ NULL-terminated string.
 
 ### Example
 
-See [Silgy RESTful API generator](https://silgy.org/restapigen).
+See [Node++ RESTful API generator](https://silgy.org/restapigen).

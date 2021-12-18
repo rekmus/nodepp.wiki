@@ -34,7 +34,7 @@ void myacc_form(int ci)
 /* --------------------------------------------------------------------------
    APP main
 -------------------------------------------------------------------------- */
-void silgy_app_main(int ci)
+void npp_app_main(int ci)
 {
     // ...
 
@@ -46,7 +46,7 @@ void silgy_app_main(int ci)
     {
         if ( CSRFT_OK )
         {
-            ret = silgy_usr_save_account(ci);
+            ret = npp_usr_save_account(ci);
         }
         else
         {

@@ -2,9 +2,9 @@
 
 ### Description
 
-Calls *service* defined in [silgy_services.cpp](https://github.com/silgy/silgy/blob/master/src/silgy_services.cpp). Response is not required.
+Calls *service* defined in [npp_services.cpp](https://github.com/rekmus/nodepp/blob/master/src/npp_services.cpp). Response is not required.
 
-[How Silgy ASYNC works](https://github.com/silgy/silgy/wiki/Silgy-ASYNC)
+[How Node++ ASYNC works](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC)
 
 ### Returns
 
@@ -17,4 +17,4 @@ CALL_ASYNC_NR("setCounter");
 
 ### Notes
 
-Requires [ASYNC](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) compilation switch.
+Requires [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) compilation switch.

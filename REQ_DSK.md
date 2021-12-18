@@ -2,7 +2,7 @@
 
 ### Description
 
-Answers whether request comes from desktop user agent. Mutually exclusive with [REQ_MOB](https://github.com/silgy/silgy/wiki/REQ_MOB).
+Answers whether request comes from desktop user agent. Mutually exclusive with [REQ_MOB](https://github.com/rekmus/nodepp/wiki/REQ_MOB).
 
 ### Returns
 

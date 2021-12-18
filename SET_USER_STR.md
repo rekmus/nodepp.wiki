@@ -17,4 +17,4 @@ SET_USER_STR("last_page", REQ_URI);
 
 ### Notes
 
-Requires [USERS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) compilation switch.
+Requires [USERS](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) compilation switch.

@@ -13,4 +13,4 @@ None
 JSON j={0};
 JSON_ADD_STR(j, "name", "John Smith");
 ```
-See more advanced example in [JSON_ADD_STR_A](https://github.com/silgy/silgy/wiki/JSON_ADD_STR_A).
+See more advanced example in [JSON_ADD_STR_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_STR_A).

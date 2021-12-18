@@ -50,14 +50,14 @@ create database tfb;
 quit
 ```
 
-6. Create tables. Use [this SQL script](https://github.com/silgy/silgy/blob/master/lib/users.sql).
+6. Create tables. Use [this SQL script](https://github.com/rekmus/nodepp/blob/master/lib/users.sql).
 
 ```source.sh
 cd tfb/lib
 mysql -u silgy --password=silgypassword tfb < users.sql
 ```
 
-## silgy_app.h
+## npp_app.h
 
 Both DBMYSQL and USERS must be defined:
 
@@ -68,27 +68,27 @@ Both DBMYSQL and USERS must be defined:
 
 ## Compilation script
 
-Add MySQL library path and name, so your [m](https://github.com/silgy/silgy/blob/master/src/m) script would look like this:
+Add MySQL library path and name, so your [m](https://github.com/rekmus/nodepp/blob/master/src/m) script would look like this:
 
 ```source.sh
 #!/bin/sh
 
-echo Making silgy_app...
+echo Making npp_app...
 
-g++ silgy_app.cpp \
-../lib/silgy_eng.c ../lib/silgy_lib.c ../lib/silgy_usr.c \
+g++ npp_app.cpp \
+../lib/npp_eng.c ../lib/npp_lib.c ../lib/npp_usr.c \
 -I. -I../lib \
 -I/usr/include/mysql55 \
 -L/usr/lib64/mysql -lmysqlclient \
 -lrt -lz \
 -s -O3 \
--o ../bin/silgy_app
+-o ../bin/npp_app
 ```
 At least this script works on AWS AMI distro, you may need to verify your paths if using something else.
 
 ## Configuration
 
-Add database connection details to `$SILGYDIR/bin/silgy.conf`:
+Add database connection details to `$NPP_DIR/bin/silgy.conf`:
 
 ```
 dbName=tfb
@@ -100,21 +100,21 @@ dbPassword=silgypassword
 
 You can download [Toy Facebook project](https://github.com/silgy/tfb) as a template for a typical web application with users.
 
-## Logged in user sessions in Silgy
+## Logged in user sessions in Node++
 
-You may want to learn about [sessions in Silgy](https://github.com/silgy/silgy/wiki/Sessions-in-Silgy) first.
+You may want to learn about [sessions in Node++](https://github.com/rekmus/nodepp/wiki/Sessions-in-Node++) first.
 
-By default, users are authenticated by login. *login* form field can contain login or email and [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_login) will try both. Alternatively, you can use [USERSBYEMAIL](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) switch to use exclusively email.
+By default, users are authenticated by login. *login* form field can contain login or email and [npp_usr_login()](https://github.com/rekmus/nodepp/wiki/npp_usr_login) will try both. Alternatively, you can use [USERSBYEMAIL](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) switch to use exclusively email.
 
-Successful [silgy_usr_login()](https://github.com/silgy/silgy/wiki/silgy_usr_login) call does the following:
-* Sets the **uses** array record values (accessible via [US](https://github.com/silgy/silgy/wiki/US) macro),
+Successful [npp_usr_login()](https://github.com/rekmus/nodepp/wiki/npp_usr_login) call does the following:
+* Sets the **uses** array record values (accessible via [US](https://github.com/rekmus/nodepp/wiki/US) macro),
 * Adds record to users_logins table,
 * Adds **ls** cookie to the response,
 * Updates `users.visits` and `users.last_login`.
 
 ### Keep Me Logged In
 
-Adding *keep=on* to the login request will set **ls** cookie expiration time to now + [USER_KEEP_LOGGED_DAYS](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) days. Therefore – until you call [silgy_usr_logout()](https://github.com/silgy/silgy/wiki/silgy_usr_logout) – every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as *logged in*.
+Adding *keep=on* to the login request will set **ls** cookie expiration time to now + [USER_KEEP_LOGGED_DAYS](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) days. Therefore – until you call [npp_usr_logout()](https://github.com/rekmus/nodepp/wiki/npp_usr_logout) – every subsequent request with valid **ls** cookie and the same User Agent as in the initial request, will automatically mark session as *logged in*.
 
 ### Otherwise
 
@@ -122,7 +122,7 @@ Without *keep=on* cookie does not have expiration time, so by default it will ex
 
 ### Caching
 
-Logged in sessions are cached for [LUSES_TIMEOUT](https://github.com/silgy/silgy/wiki/Silgy-switches-and-constants) seconds after last activity.
+Logged in sessions are cached for [LUSES_TIMEOUT](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) seconds after last activity.
 
 ### Unsuccessful logins
 

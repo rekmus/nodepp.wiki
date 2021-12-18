@@ -2,7 +2,7 @@
 
 ### Description
 
-For use in [silgy_app_continue()](https://github.com/silgy/silgy/wiki/silgy_app_continue) and silgy_svc_main(). Compares service name with *string*.
+For use in [npp_app_continue()](https://github.com/rekmus/nodepp/wiki/npp_app_continue) and npp_svc_main(). Compares service name with *string*.
 
 ### Returns
 
@@ -10,7 +10,7 @@ Returns *true* if service matches *string*, otherwise *false*.
 
 ### Example
 ```source.c++
-void silgy_app_continue(int ci, const char *data)
+void npp_app_continue(int ci, const char *data)
 {
     if ( SVC("getCustomer") )
     {

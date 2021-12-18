@@ -1,4 +1,4 @@
-### `void silgy_safe_copy(char *dst, const char *src, size_t dst_len)`
+### `void npp_safe_copy(char *dst, const char *src, size_t dst_len)`
 ### `void COPY(char *dst, const char *src, size_t dst_len)`
 
 ### Description
