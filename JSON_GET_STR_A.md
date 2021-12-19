@@ -1,4 +1,4 @@
-### `char *JSON_GET_STR_A(JSON json, int index)`
+### `char *JSON_GET_STR_A(JSON *json, int index)`
 
 ### Description
 
@@ -10,6 +10,6 @@ Pointer to the string. If the element of required *name* doesn't exist, empty st
 
 ### Example
 ```source.c++
-for ( int i=0; i<JSON_COUNT(json); ++i )
-    OUT("<p>%d-th name: %s</p>", i, JSON_GET_STR_A(json, i));
+for ( int i=0; i<JSON_COUNT(&json); ++i )
+    OUT("<p>%d-th name: %s</p>", i, JSON_GET_STR_A(&json, i));
 ```

@@ -1,4 +1,4 @@
-### `bool JSON_GET_ARRAY_A(JSON json, int index, JSON json_sub)`
+### `bool JSON_GET_ARRAY_A(JSON *json, int index, JSON *json_sub)`
 
 ### Description
 

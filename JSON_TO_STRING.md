@@ -1,4 +1,4 @@
-### `char *JSON_TO_STRING(JSON json)`
+### `char *JSON_TO_STRING(JSON *json)`
 
 ### Description
 

@@ -1,4 +1,4 @@
-### `bool JSON_GET_ARRAY(JSON json, const char *name, JSON json_sub)`
+### `bool JSON_GET_ARRAY(JSON *json, const char *name, JSON *json_sub)`
 
 ### Description
 

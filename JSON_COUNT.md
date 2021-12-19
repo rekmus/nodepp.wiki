@@ -1,4 +1,4 @@
-### `int JSON_COUNT(JSON json)`
+### `int JSON_COUNT(JSON *json)`
 
 ### Description
 

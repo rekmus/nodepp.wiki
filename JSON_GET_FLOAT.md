@@ -1,4 +1,4 @@
-### `double JSON_GET_FLOAT(JSON json, const char *name)`
+### `double JSON_GET_FLOAT(JSON *json, const char *name)`
 
 ### Description
 
@@ -10,5 +10,5 @@ Retrieved value.
 
 ### Example
 ```source.c++
-OUT("<p>Balance: %.2f</p>", JSON_GET_FLOAT(json, "balance"));
+OUT("<p>Balance: %.2f</p>", JSON_GET_FLOAT(&json, "balance"));
 ```

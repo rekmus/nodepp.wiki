@@ -1,4 +1,4 @@
-### `int JSON_GET_INT(JSON json, const char *name)`
+### `int JSON_GET_INT(JSON *json, const char *name)`
 
 ### Description
 
@@ -10,5 +10,5 @@ Retrieved value.
 
 ### Example
 ```source.c++
-OUT("<p>Age: %d</p>", JSON_GET_INT(json, "age"));
+OUT("<p>Age: %d</p>", JSON_GET_INT(&json, "age"));
 ```

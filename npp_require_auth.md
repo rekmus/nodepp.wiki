@@ -25,8 +25,8 @@ None
 ### Example
 ```source.c++
 // in npp_app_init()
-npp_require_auth("about", AUTH_LEVEL_NONE);
-npp_require_auth("dashboard", AUTH_LEVEL_LOGGEDIN);
-npp_require_auth("blockIP", AUTH_LEVEL_ADMIN);
+npp_require_auth("about",      AUTH_LEVEL_NONE);
+npp_require_auth("dashboard",  AUTH_LEVEL_LOGGEDIN);
+npp_require_auth("blockIP",    AUTH_LEVEL_ADMIN);
 npp_require_auth("api/users*", AUTH_LEVEL_ADMIN);
 ```

@@ -1,4 +1,4 @@
-### `char *JSON_TO_STRING_PRETTY(JSON json)`
+### `char *JSON_TO_STRING_PRETTY(JSON *json)`
 
 ### Description
 

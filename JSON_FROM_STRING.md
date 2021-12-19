@@ -1,4 +1,4 @@
-### `bool JSON_FROM_STRING(JSON json, const char *src)`
+### `bool JSON_FROM_STRING(JSON *json, const char *src)`
 
 ### Description
 
@@ -14,7 +14,7 @@ char str[]="{\"name\":\"John Smith\",\"age\":35,\"married\":true}";
 
 JSON json={0};
 
-if ( JSON_FROM_STRING(json, str) )
+if ( JSON_FROM_STRING(&json, str) )
     OUT("str is in JSON");
 else
     OUT("str is not a valid JSON");

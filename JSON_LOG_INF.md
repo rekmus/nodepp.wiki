@@ -1,4 +1,4 @@
-### `void JSON_LOG_INF(JSON json)`
+### `void JSON_LOG_INF(JSON *json)`
 
 ### Description
 

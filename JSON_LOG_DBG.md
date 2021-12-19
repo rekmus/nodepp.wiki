@@ -1,4 +1,4 @@
-### `void JSON_LOG_DBG(JSON json)`
+### `void JSON_LOG_DBG(JSON *json)`
 
 ### Description
 

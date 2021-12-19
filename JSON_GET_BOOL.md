@@ -1,4 +1,4 @@
-### `bool JSON_GET_BOOL(JSON json, const char *name)`
+### `bool JSON_GET_BOOL(JSON *json, const char *name)`
 
 ### Description
 
@@ -10,5 +10,5 @@ Retrieved value.
 
 ### Example
 ```source.c++
-OUT("<p>Married: %s</p>", JSON_GET_BOOL(json, "married")?"yes":"no");
+OUT("<p>Married: %s</p>", JSON_GET_BOOL(&json, "married")?"yes":"no");
 ```

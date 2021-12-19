@@ -1,4 +1,4 @@
-### `bool JSON_GET_BOOL_A(JSON json, int index)`
+### `bool JSON_GET_BOOL_A(JSON *json, int index)`
 
 ### Description
 
@@ -10,6 +10,6 @@ Retrieved value.
 
 ### Example
 ```source.c++
-for ( int i=0; i<JSON_COUNT(json); ++i )
-    OUT("<p>Married: %s</p>", JSON_GET_BOOL_A(json, i)?"yes":"no");
+for ( int i=0; i<JSON_COUNT(&json); ++i )
+    OUT("<p>Married: %s</p>", JSON_GET_BOOL_A(&json, i)?"yes":"no");
 ```

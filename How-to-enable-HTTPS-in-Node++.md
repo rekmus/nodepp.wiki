@@ -1,34 +1,41 @@
 ### 1. Install OpenSSL
 
-```source.sh
-sudo yum install openssl-devel
-```
-
-### 2. Add OpenSSL libraries to compilation script
-
-Add `-lssl -lcrypto`, so [m](https://github.com/rekmus/nodepp/blob/master/src/m) would look like this:
+## Linux
 
 ```source.sh
-#!/bin/sh
-
-echo Making npp_app...
-
-g++ npp_app.cpp \
-../lib/npp_eng.c ../lib/npp_lib.c ../lib/npp_usr.c \
--I. -I../lib \
--lssl -lcrypto \
--lrt \
--s -O3 \
--o ../bin/npp_app
+sudo yum install openssl-devel    # RH
+sudo apt install libssl-dev       # Ubuntu
 ```
 
-### 3. Get a certificate and the key pair
+For other distributions see [Cheat sheets](https://nodepp.org/docs).
 
-[Let's Encrypt](https://letsencrypt.org/) is a good place to get one for free. Their certs are accepted by all popular browsers.
+## Windows
 
-### 4. Update configuration
+Surprisingly, development setup on Windows isn't as simple as on Linux, where we have package managers and everything happens with one or two easy commands.
 
-Set *certFile*, *keyFile* and optionally *certChainFile* in `$NPP_DIR/bin/silgy.conf`:
+Additional complication comes from the lack of standard system paths for include files and static libraries.
+
+To make things as smooth as possible, I prepared two downloads that are ready-to-use boilerplates.
+
+See [Windows setup](https://nodepp.org/docs/windows_setup).
+
+### 2. Define `NPP_HTTPS` in `npp_app.h`:
+
+```source.c++
+#define NPP_HTTPS
+```
+
+### 3. Compilation script
+
+Use [m_ssl](https://github.com/rekmus/nodepp/blob/master/src/m_ssl) instead of [m](https://github.com/rekmus/nodepp/blob/master/src/m).
+
+### 4. Get a certificate and the key pair
+
+[Let's Encrypt](https://letsencrypt.org) is a good place to get one for free. Their certs are accepted by all popular browsers.
+
+### 5. Update configuration
+
+Set *certFile*, *keyFile* and optionally *certChainFile* in `$NPP_DIR/bin/npp.conf`:
 
 ```
 certFile=/etc/letsencrypt/live/example.com/fullchain.pem

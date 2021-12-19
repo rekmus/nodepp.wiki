@@ -1,4 +1,4 @@
-### `int JSON_GET_INT_A(JSON json, int index)`
+### `int JSON_GET_INT_A(JSON *json, int index)`
 
 ### Description
 
@@ -10,6 +10,6 @@ Retrieved value.
 
 ### Example
 ```source.c++
-for ( int i=0; i<JSON_COUNT(json); ++i )
-    OUT("<p>%d-th value: %d</p>", i, JSON_GET_INT_A(json, i));
+for ( int i=0; i<JSON_COUNT(&json); ++i )
+    OUT("<p>%d-th value: %d</p>", i, JSON_GET_INT_A(&json, i));
 ```

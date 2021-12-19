@@ -1,4 +1,4 @@
-### `void JSON_RESET(JSON json)`
+### `void JSON_RESET(JSON *json)`
 
 ### Description
 
@@ -10,5 +10,5 @@ None
 
 ### Example
 ```source.c++
-JSON_RESET(json);
+JSON_RESET(&json);
 ```

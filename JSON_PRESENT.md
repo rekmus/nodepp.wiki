@@ -1,4 +1,4 @@
-### `bool JSON_PRESENT(JSON json, const char *name)`
+### `bool JSON_PRESENT(JSON *json, const char *name)`
 
 ### Description
 
@@ -18,13 +18,13 @@ if ( !REQ_DATA )
     return false;
 }
 
-if ( !JSON_FROM_STRING(req, REQ_DATA) )
+if ( !JSON_FROM_STRING(&req, REQ_DATA) )
 {
     OUT("<p>Payload is not a valid JSON.</p>");
     return false;
 }
 
-if ( !JSON_PRESENT(req, "description") )
+if ( !JSON_PRESENT(&req, "description") )
 {
     OUT("<p>Description is required in payload.</p>");
     return false;
