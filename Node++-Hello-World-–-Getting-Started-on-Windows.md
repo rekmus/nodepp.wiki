@@ -43,3 +43,14 @@ You should see something like this:
 <div align="center">
 <img src="https://minishare.com/show?p=mbdOLtBE&i=2" width=745>
 </div>
+
+To stop, press Ctrl+C.
+
+With `start` you can get back your console, however it's not real no-hangup mode as on Linux:
+
+```source.sh
+set NPP_DIR=C:\projects\hello
+start /b %NPP_DIR%\bin\npp_app
+```
+
+You need to to keep the command line window open. To stop, press Ctrl+Break.

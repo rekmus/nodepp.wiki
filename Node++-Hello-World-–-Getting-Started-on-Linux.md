@@ -32,11 +32,13 @@ cd npp_hello/src
 ```source.sh
 ./t
 ```
-That's it. Your app should now be online on the port 8080. To stop it, press Ctrl+C.
+That's it. Your app should now be online on the port 8080.
 
 <div align="center">
 <img src="https://minishare.com/show?p=mbdOLtBE&i=2" width=745>
 </div>
+
+To stop, press Ctrl+C.
 
 For a normal, 'no-hangup mode', there are scripts in [bin](https://github.com/rekmus/nodepp/tree/master/bin) directory: [nppstart](https://github.com/rekmus/nodepp/blob/master/bin/nppstart) and [nppstop](https://github.com/rekmus/nodepp/blob/master/bin/nppstop). Make sure you set $NPP_DIR in your environment or in those scripts, adding:
 
