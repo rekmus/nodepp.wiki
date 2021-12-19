@@ -1,39 +1,40 @@
 ### 1. Install C/C++ compiler
 
 ```source.sh
-sudo yum install gcc-c++
+sudo yum install gcc-c++          # RH
+sudo apt install g++              # Ubuntu
 ```
 
-### 2. Clone or unpack Node++
+For other distributions see [Cheat sheets](https://nodepp.org/docs).
+
+### 2. Get Node++
 
 ```source.sh
-git clone https://github.com/rekmus/nodepp
+wget https://nodepp.org/nodepp_1.3.0.tar.gz
 ```
 
-### 3. Set files' flags
-
-**m** and **silgy** scripts must have executable flags:
+### 3. Unpack
 
 ```source.sh
-cd <your-project-dir>/src
-chmod u+x m
-chmod u+x silgy
+mkdir npp_hello
+tar xpzf nodepp_1.3.0.tar.gz -C npp_hello
 ```
 
 ### 4. Compile
 
 ```source.sh
+cd npp_hello/src
 ./m
 ```
 
-### 5. Run in a developer mode
+### 5. Run in a developer mode (in foreground)
 
 ```source.sh
-./silgy
+./t
 ```
 That's it. Your app should now be online on the port 8080. To stop it, press Ctrl+C.
 
-For a normal, 'no-hangup mode', there are scripts in [bin](https://github.com/rekmus/nodepp/tree/master/bin) directory: [silgystart](https://github.com/rekmus/nodepp/blob/master/bin/silgystart) and [silgystop](https://github.com/rekmus/nodepp/blob/master/bin/silgystop). Make sure you set $NPP_DIR in your environment or in those scripts, adding:
+For a normal, 'no-hangup mode', there are scripts in [bin](https://github.com/rekmus/nodepp/tree/master/bin) directory: [nppstart](https://github.com/rekmus/nodepp/blob/master/bin/nppstart) and [nppstop](https://github.com/rekmus/nodepp/blob/master/bin/nppstop). Make sure you set $NPP_DIR in your environment or in those scripts, adding:
 
 ```source.sh
 export NPP_DIR=<your-project-dir>
@@ -41,9 +42,6 @@ export NPP_DIR=<your-project-dir>
 
 To access ports 80 and 443 you need to be root.
 
-### For typical 'dev/live' setup, see [silgy.org README](https://github.com/rekmus/nodepp.org).
-
-It contains 12 simple steps how to prepare fresh Linux instance to host a small-to-medium-sized web application with HTTPS, using [silgy.org](https://silgy.org) source as an example.
 
 ## Troubleshooting
 
@@ -56,5 +54,6 @@ For your own good, some cloud vendors (AWS being one of them) create instances w
 On some systems you may need to install zlib developer pack:
 
 ```source.sh
-sudo yum install zlib-devel
+sudo yum install zlib-devel     # RH
+sudo apt install libz-dev       # Ubuntu
 ```

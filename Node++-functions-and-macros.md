@@ -19,8 +19,8 @@ Name|Description
 [npp_add_to_static_res](https://github.com/rekmus/nodepp/wiki/npp_add_to_static_res)|Adds string to static resources
 [npp_read_param_int](https://github.com/rekmus/nodepp/wiki/npp_read_param_int)|Reads integer parameter from silgy.conf
 [npp_read_param_str](https://github.com/rekmus/nodepp/wiki/npp_read_param_str)|Reads string parameter from silgy.conf
-[npp_set_auth_level](https://github.com/rekmus/nodepp/wiki/npp_set_auth_level)|Sets required authorization level for a resource
-[npp_set_host_res](https://github.com/rekmus/nodepp/wiki/npp_set_host_res)|Assigns separate resource directories to a host
+[npp_require_auth](https://github.com/rekmus/nodepp/wiki/npp_require_auth)|Sets required authorization level for a resource
+[npp_add_host](https://github.com/rekmus/nodepp/wiki/npp_add_host)|Assigns separate resource directories to a host
 
 
 ## Request
@@ -28,22 +28,25 @@ Name|Description
 Name|Description
 ----|----
 [HOST](https://github.com/rekmus/nodepp/wiki/HOST)|Compares request Host with string
-[ID](https://github.com/rekmus/nodepp/wiki/ID)|Last part of URI
 [QS](https://github.com/rekmus/nodepp/wiki/QS)|Retrieves string value from query string
 [QSD](https://github.com/rekmus/nodepp/wiki/QSD)|Retrieves double value from query string
 [QSF](https://github.com/rekmus/nodepp/wiki/QSF)|Retrieves float value from query string
 [QSI](https://github.com/rekmus/nodepp/wiki/QSI)|Retrieves integer value from query string
+[QSL](https://github.com/rekmus/nodepp/wiki/QSL)|Retrieves long integer value from query string
+[QSU](https://github.com/rekmus/nodepp/wiki/QSU)|Retrieves unsigned integer value from query string
 [REQ](https://github.com/rekmus/nodepp/wiki/REQ)|Compares the first part of request URI with string
 [REQ_BOT](https://github.com/rekmus/nodepp/wiki/REQ_BOT)|Answers whether request is from a bot
 [REQ_DATA](https://github.com/rekmus/nodepp/wiki/REQ_DATA)|Request payload
 [REQ_DELETE](https://github.com/rekmus/nodepp/wiki/REQ_DELETE)|Answers whether request method is DELETE
 [REQ_DSK](https://github.com/rekmus/nodepp/wiki/REQ_DSK)|Answers whether request is from desktop user agent
 [REQ_GET](https://github.com/rekmus/nodepp/wiki/REQ_GET)|Answers whether request method is GET
+[REQ_ID](https://github.com/rekmus/nodepp/wiki/REQ_ID)|Last part of URI
 [REQ_LANG](https://github.com/rekmus/nodepp/wiki/REQ_LANG)|User agent primary language
 [REQ_METHOD](https://github.com/rekmus/nodepp/wiki/REQ_METHOD)|Request method
 [REQ_MOB](https://github.com/rekmus/nodepp/wiki/REQ_MOB)|Answers whether request is from mobile user agent
 [REQ_POST](https://github.com/rekmus/nodepp/wiki/REQ_POST)|Answers whether request method is POST
 [REQ_PUT](https://github.com/rekmus/nodepp/wiki/REQ_PUT)|Answers whether request method is PUT
+[REQ_TAB](https://github.com/rekmus/nodepp/wiki/REQ_TAB)|Answers whether request is from tablet user agent
 [REQ_URI](https://github.com/rekmus/nodepp/wiki/REQ_URI)|Request URI
 [URI](https://github.com/rekmus/nodepp/wiki/URI)|Compares request URI with string
 
@@ -72,8 +75,8 @@ Name|Description
 Name|Description
 ----|----
 [LOGGED](https://github.com/rekmus/nodepp/wiki/LOGGED)|Tells whether current session is logged in or not
-[US](https://github.com/rekmus/nodepp/wiki/US)|Engine user session structure
-[AUS](https://github.com/rekmus/nodepp/wiki/AUS)|Application user session structure
+[SESSION](https://github.com/rekmus/nodepp/wiki/SESSION)|Engine session structure
+[SESSION_DATA](https://github.com/rekmus/nodepp/wiki/SESSION_DATA)|Application session data structure
 
 
 ## Logging
@@ -126,14 +129,13 @@ Name|Description
 
 Name|Description
 ----|----
-[CALL_REST](https://github.com/rekmus/nodepp/wiki/CALL_REST)|Makes RESTful call using JSON objects
-[CALL_REST_RAW](https://github.com/rekmus/nodepp/wiki/CALL_REST_RAW)|Makes RESTful call using plain strings
-[CALL_REST_CONTENT_TYPE](https://github.com/rekmus/nodepp/wiki/CALL_REST_CONTENT_TYPE)|Returns last CALL_REST HTTP response status
-[CALL_REST_STATUS](https://github.com/rekmus/nodepp/wiki/CALL_REST_STATUS)|Returns last CALL_REST response Content-Type
-[REST_HEADER_PASS](https://github.com/rekmus/nodepp/wiki/REST_HEADER_PASS)|Passes request header onto CALL_REST headers
-[REST_HEADER_SET](https://github.com/rekmus/nodepp/wiki/REST_HEADER_SET)|Adds or overwrites REST header
-[REST_HEADER_UNSET](https://github.com/rekmus/nodepp/wiki/REST_HEADER_UNSET)|Removes REST header
-[REST_HEADERS_RESET](https://github.com/rekmus/nodepp/wiki/REST_HEADERS_RESET)|Removes all previously set REST headers
+[CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP)|Makes HTTP call
+[CALL_HTTP_CONTENT_TYPE](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_CONTENT_TYPE)|Returns last CALL_HTTP response status
+[CALL_HTTP_STATUS](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_STATUS)|Returns last CALL_HTTP response Content-Type
+[REST_HEADER_PASS](https://github.com/rekmus/nodepp/wiki/REST_HEADER_PASS)|Passes request header onto CALL_HTTP headers
+[CALL_HTTP_HEADER_SET](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_HEADER_SET)|Adds or overwrites CALL_HTTP header
+[CALL_HTTP_HEADER_UNSET](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_HEADER_UNSET)|Removes CALL_HTTP header
+[CALL_HTTP_HEADERS_RESET](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_HEADERS_RESET)|Removes all previously set CALL_HTTP headers
 
 
 ## JSON
@@ -183,6 +185,8 @@ Name|Description
 [CSRFT_OK](https://github.com/rekmus/nodepp/wiki/CSRFT_OK)|Verifies CSRF token
 [CSRFT_OUT_INPUT](https://github.com/rekmus/nodepp/wiki/CSRFT_OUT_INPUT)|Adds hidden input with CSRF token to the form
 [CSRFT_REFRESH](https://github.com/rekmus/nodepp/wiki/CSRFT_REFRESH)|Refreshes CSRF token
+[DATE](https://github.com/rekmus/nodepp/wiki/DATE)|Formats date considering session's or user agent's language
+[INT](https://github.com/rekmus/nodepp/wiki/INT)|Formats integer considering session's or user agent's language
 [MSG](https://github.com/rekmus/nodepp/wiki/MSG)|Returns error message considering session's or user agent's language
 [MSG_CAT_GREEN](https://github.com/rekmus/nodepp/wiki/MSG_CAT_GREEN)|Tells whether error code belongs to messages category
 [MSG_CAT_ORANGE](https://github.com/rekmus/nodepp/wiki/MSG_CAT_ORANGE)|Tells whether error code belongs to warnings category

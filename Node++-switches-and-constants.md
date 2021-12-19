@@ -90,6 +90,7 @@ QS_DEF_HTML_ESCAPE|Sets the [QS](https://github.com/rekmus/nodepp/wiki/QS) mode.
 QS_DEF_SQL_ESCAPE|Sets the [QS](https://github.com/rekmus/nodepp/wiki/QS) mode. SQL-escapes value, i.e. `'` will become `\'`.|
 QS_DEF_DONT_ESCAPE|Sets the [QS](https://github.com/rekmus/nodepp/wiki/QS) mode. Don't escape value.|
 CALL_HTTP_DONT_CACHE_ADDRINFO|By default [CALL_HTTP()](https://github.com/rekmus/nodepp/wiki/RESTful-calls-from-Node++) caches last 100 addresses to avoid unnecessary DNS querying. Use this flag to disable this.|
+CALL_HTTP_MAX_RESPONSE_LEN|[CALL_HTTP()](https://github.com/rekmus/nodepp/wiki/RESTful-calls-from-Node++) maximum response length in bytes|1048576
 NPP_PEPPER_01|Users' passwords pepper, part 1. Use random, 4−7 characters long string.|abcde
 NPP_PEPPER_02|Users' passwords pepper, part 2. Use random, 4−7 characters long string.|fghij
 NPP_PEPPER_03|Users' passwords pepper, part 3. Use random, 4−7 characters long string.|klmno

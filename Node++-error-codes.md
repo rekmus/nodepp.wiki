@@ -24,7 +24,7 @@ ERR_REMOTE_CALL_DATA|13|
 Macro|Value|Description
 -----| ---:|-----
 ERR_INVALID_LOGIN|101|User does not exist or invalid password
-ERR_USERNAME_TOO_SHORT|102|User name shorter than MIN_USERNAME_LEN (overwriteable by APP_MIN_USERNAME_LEN)
+ERR_USERNAME_TOO_SHORT|102|User name shorter than NPP_MIN_USERNAME_LEN
 ERR_USERNAME_CHARS|103|Invalid characters found in user name
 ERR_USERNAME_TAKEN|104|User name has already been taken
 
@@ -42,7 +42,7 @@ ERR_EMAIL_TAKEN|114|Email has already been taken
 Macro|Value|Description
 -----| ---:|-----
 ERR_INVALID_PASSWORD|121|Invalid password
-ERR_PASSWORD_TOO_SHORT|122|Password is shorter than MIN_PASSWORD_LEN (overwriteable by APP_MIN_PASSWORD_LEN)
+ERR_PASSWORD_TOO_SHORT|122|Password is shorter than NPP_MIN_PASSWORD_LEN
 
 ### Repeat password
 
