@@ -1,13 +1,13 @@
-macro|max connections|max user sessions|OUT_BUFSIZE (kB)|Node++ Hello World footprint
+macro|max connections|max user sessions|NPP_OUT_BUFSIZE (KiB)|Node++ Hello World footprint
 -----| ---:| ---:| ---:| ---:
-MEM_TINY|10|5|64|6 MB
-MEM_SMALL (default)|20|10|128|19 MB
-MEM_MEDIUM|200|100|256|70 MB
-MEM_LARGE|1000|500|256|286 MB
-MEM_XLARGE|5000|2500|256|1.33 GB
-MEM_XXLARGE|10000|5000|256|2.65 GB
-MEM_XXXLARGE|20000|10000|256|5.29 GB
-MEM_XXXXLARGE|50000|25000|256|13.20 GB
+NPP_MEM_TINY|10|5|64|6 MiB
+NPP_MEM_SMALL (default)|20|10|128|19 MiB
+NPP_MEM_MEDIUM|200|100|256|70 MiB
+NPP_MEM_LARGE|1000|500|256|286 MiB
+NPP_MEM_XLARGE|5000|2500|256|1.33 GiB
+NPP_MEM_XXLARGE|10000|5000|256|2.65 GiB
+NPP_MEM_XXXLARGE|20000|10000|256|5.29 GiB
+NPP_MEM_XXXXLARGE|50000|25000|256|13.20 GiB
 
 When all the connections or sessions are taken, the next request will receive status 503.
 
@@ -16,7 +16,7 @@ Memory requirements heavily depend on your application profile, particularily on
 Memory: 13 216 kB (12.91 MB / 0.01 GB)
 ```
 
-When the output buffer needs to be reallocated, it's not reduced afterwards. Hence – if rendered output happens to exceed OUT_BUFSIZE – the memory HWM (high water mark) may keep growing. You can prevent this by defining [OUTCHECK](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) or [OUTFAST](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
+When the output buffer needs to be reallocated, it's not reduced afterwards. Hence – if rendered output happens to exceed NPP_OUT_BUFSIZE – the memory HWM (high water mark) may keep growing. You can prevent this by defining [NPP_OUT_CHECK](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) or [NPP_OUT_FAST](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
 
 MEM_XXLARGE and above will require 64-bit compilation (default with GCC on Linux).
 

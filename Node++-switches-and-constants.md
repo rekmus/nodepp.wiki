@@ -79,6 +79,7 @@ NPP_MEM_XXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/No
 NPP_MEM_XXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MEM_XXXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MSG_DESCRIPTION_PIPES|Make [OUT_MSG_DESCRIPTION()](https://github.com/rekmus/nodepp/wiki/OUT_MSG_DESCRIPTION) to send response pipe-delimited instead of JSON|
+NPP_MULTI_HOST|Enable separate resources for different hosts on the same application (see [npp_add_host()](https://github.com/rekmus/nodepp/wiki/npp_add_host))|
 NPP_NO_HSTS|Turn HSTS off|
 NPP_NO_IDENTITY|By default Node++ introduces itself in HTTP headers, with `Server: Node++` and `User-Agent: Node++` in 
 NPP_NO_NOSNIFF|By default, there's a X-Content-Type-Options: nosniff header added to a response with content. Use this flag to turn it off.|
