@@ -2,7 +2,7 @@
 
 ### Description
 
-Tells whether session linked to the current connection is upgraded to *logged in*.
+Tells whether session linked to the current connection is upgraded to *logged in* (authenticated).
 
 See [Sessions in Node++](https://github.com/rekmus/nodepp/wiki/Sessions-in-Node++).
 

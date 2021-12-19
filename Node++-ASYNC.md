@@ -15,40 +15,22 @@ To solve this, we need some kind of parallel processing. It can either be multit
 POSIX message queues use fixed size messages. The default value for both the request and the response is 8 kB. Each request consists of the header and the data part. The sizes are reported in the beginning of the log file:
 
 ```
-    ASYNC_REQ_MSG_SIZE = 8192 B
+NPP_ASYNC_REQ_MSG_SIZE = 8192 B
     ASYNC req.hdr size = 5320 B (5 kB / 0.01 MB)
  G_async_req_data_size = 2872 B (2 kB / 0.00 MB)
     ASYNC req     size = 8192 B (8 kB / 0.01 MB)
 
-    ASYNC_RES_MSG_SIZE = 8192 B
+NPP_ASYNC_RES_MSG_SIZE = 8192 B
     ASYNC res.hdr size = 4480 B (4 kB / 0.00 MB)
  G_async_res_data_size = 3712 B (3 kB / 0.00 MB)
     ASYNC res     size = 8192 B (8 kB / 0.01 MB)
 ```
 
-The message sizes can be increased in npp_app.h with [ASYNC_REQ_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) and [ASYNC_RES_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
-
-Note that on some systems 8 kB may be the default maximum for an unprivileged user, so modifying *msgsize_max* may be required, i.e.:
-
-```
-echo 16384 > /proc/sys/fs/mqueue/msgsize_max
-```
-
-And to change this value permanently:
-
-```
-sudo vi /etc/sysctl.conf
-```
-
-Add a new line:
-
-```
-/proc/sys/fs/mqueue/msgsize_max = 16384
-```
+The message sizes can be increased in npp_app.h with [NPP_ASYNC_REQ_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) and [NPP_ASYNC_RES_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
 
 ### Request
 
-The data part is used to transfer the payload. If the payload fits the message, `payload_location` field of the request header will be set to ASYNC_PAYLOAD_MSG. If it's too large, the payload will be written to a shared memory segment, available for **npp_svc** process to read. `payload_location` will then be set to ASYNC_PAYLOAD_SHM. The shared memory segment will only be created at the first time it's needed, and only once and reused. It's size will be of [MAX_PAYLOAD_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) bytes.
+The data part is used to transfer the payload. If the payload fits the message, `payload_location` field of the request header will be set to ASYNC_PAYLOAD_MSG. If it's too large, the payload will be written to a shared memory segment, available for **npp_svc** process to read. `payload_location` will then be set to ASYNC_PAYLOAD_SHM. The shared memory segment will only be created at the first time it's needed, and only once and reused. It's size will be of [NPP_MAX_PAYLOAD_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) bytes.
 
 ### Response
 
@@ -58,9 +40,13 @@ The data part of the response message is used to transfer the content generated 
 
 To enable ASYNC:
 
-1. Add [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) to [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h).
+1. Define [NPP_ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) in [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h):
 
-2. Increase NPP_SVC_PROCESSES in [silgystart](https://github.com/rekmus/nodepp/blob/master/bin/silgystart). For the test purposes 1 will be enough. For production it will depend on the usage profile and the expected load. For typical usage it can be equal to average number of user sessions active at the same time. Keep in mind that every process will have its own log file.
+```source.c++
+#define NPP_ASYNC
+```
+
+2. Add `ASYNCSvcProcesses=<number>` to [npp.conf](https://github.com/rekmus/nodepp/blob/master/bin/npp.conf) with *number* > 0. For the test purposes 1 will be enough. For production it will depend on the usage profile and the expected load. For typical usage it can be equal to average number of user sessions active at the same time. Keep in mind that every process will have its own log file.
 
 ## Debugging
 
@@ -75,12 +61,12 @@ Sending a message on behalf of ci=1, call_id=123, service [get_inpost]
 `error: size of array ‘data’ is too large` or  
 `error: size of array 'data' is negative`
 
-This happens when `ausession_t` structure is larger than the remaining space in `async_req_t`. There are two options:
+This happens when `app_session_data_t` (SESSION_DATA) structure is larger than the remaining space in `async_req_t`. There are two options:
 
-### You want to share **auses** with npp_svc
+### You want to share **SESSION_DATA** with npp_svc
 
-Increase [ASYNC_REQ_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) and [ASYNC_RES_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
+Increase [NPP_ASYNC_REQ_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) and [NPP_ASYNC_RES_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
 
-### You don't want to share **auses**
+### You don't want to share **SESSION_DATA**
 
-Add [ASYNC_EXCLUDE_AUSES](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) switch to npp_app.h.
+Remove [NPP_ASYNC_INCLUDE_SESSION_DATA](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) from npp_app.h.
