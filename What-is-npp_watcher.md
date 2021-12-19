@@ -14,17 +14,17 @@ NPP_DIR=<your NPP_DIR>
 # Node++ Watcher
   0,30 *    *    *     *       $NPP_DIR/bin/npp_watcher
 ```
-This way npp_watcher will make an HTTP request every half an hour on the local HTTP port defined in silgy.conf (or 80 if not defined). If it can't connect and get valid HTTP response in 60 seconds, Node++ will be restarted.
+This way npp_watcher will make an HTTP request every half an hour on the local HTTP port defined in npp.conf (or 80 if not defined). If it can't connect and get valid HTTP response in 60 seconds, Node++ will be restarted.
 
 ## Parameters
 
-There are a couple of parameters affecting npp_watcher that you can add to silgy.conf:
+There are a couple of parameters affecting npp_watcher that you can add to npp.conf:
 
 Parameter|Description|Default
 -----|-----|-----
 watcherLogLevel|Log level|0
 watcherLogToStdout|Log to stdout|0
 watcherLogRestart|Log level if restart is performed|3
-watcherStartCmd|Start command|$NPP_DIR/bin/silgystart
-watcherStopCmd|Stop command|$NPP_DIR/bin/silgystop
+watcherStartCmd|Start command|$NPP_DIR/bin/nppstart
+watcherStopCmd|Stop command|$NPP_DIR/bin/nppstop
 watcherWait|Wait between stop and start (in seconds)|10

@@ -15,7 +15,7 @@ if ( REQ("login") )
     if ( LOGGED )
         RES_LOCATION("dashboard");
     else
-        gen_login_page(ci);
+        render_login(ci);
 }
 else if ( REQ("logout") )
 {

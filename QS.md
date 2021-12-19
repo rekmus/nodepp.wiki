@@ -12,10 +12,10 @@ Returns *true* if param is present in query string, otherwise *false*.
 
 ### Example
 ```source.c++
-QSVAL qs_firstname;
+QSVAL qs_name;
 
-if ( QS("firstname", qs_firstname) )
-    OUT("<p>Welcome %s!</p>", qs_firstname);
+if ( QS("name", qs_name) )
+    OUT("<p>Welcome %s!</p>", qs_name);
 ```
 
 QS comes in four SQL- and XSS-injection security flavours:  

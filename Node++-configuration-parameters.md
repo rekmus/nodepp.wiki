@@ -89,6 +89,6 @@ usersRequireAccountActivation|Require user account activation via link emailed t
 watcherLogLevel|Log level for [npp_watcher](https://github.com/rekmus/nodepp/wiki/What-is-npp_watcher)|0
 watcherLogToStdout|Log to stdout for [npp_watcher](https://github.com/rekmus/nodepp/wiki/What-is-npp_watcher)|0
 watcherLogRestart|Log level for [npp_watcher](https://github.com/rekmus/nodepp/wiki/What-is-npp_watcher) if restart is performed|3
-watcherStartCmd|Start command for [npp_watcher](https://github.com/rekmus/nodepp/wiki/What-is-npp_watcher)|sudo $NPP_DIR/bin/silgystart
-watcherStopCmd|Stop command for [npp_watcher](https://github.com/rekmus/nodepp/wiki/What-is-npp_watcher)|sudo $NPP_DIR/bin/silgystop
+watcherStartCmd|Start command for [npp_watcher](https://github.com/rekmus/nodepp/wiki/What-is-npp_watcher)|sudo $NPP_DIR/bin/nppstart
+watcherStopCmd|Stop command for [npp_watcher](https://github.com/rekmus/nodepp/wiki/What-is-npp_watcher)|sudo $NPP_DIR/bin/nppstop
 watcherWait|Wait between stop and start (in seconds) for [npp_watcher](https://github.com/rekmus/nodepp/wiki/What-is-npp_watcher)|10
