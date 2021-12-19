@@ -16,14 +16,14 @@ POSIX message queues use fixed size messages. The default value for both the req
 
 ```
 NPP_ASYNC_REQ_MSG_SIZE = 8192 B
-    ASYNC req.hdr size = 5320 B (5 kB / 0.01 MB)
- G_async_req_data_size = 2872 B (2 kB / 0.00 MB)
-    ASYNC req     size = 8192 B (8 kB / 0.01 MB)
+    ASYNC req.hdr size = 5320 B (5 KiB / 0.01 MiB)
+ G_async_req_data_size = 2872 B (2 KiB / 0.00 MiB)
+    ASYNC req     size = 8192 B (8 KiB / 0.01 MiB)
 
 NPP_ASYNC_RES_MSG_SIZE = 8192 B
-    ASYNC res.hdr size = 4480 B (4 kB / 0.00 MB)
- G_async_res_data_size = 3712 B (3 kB / 0.00 MB)
-    ASYNC res     size = 8192 B (8 kB / 0.01 MB)
+    ASYNC res.hdr size = 4480 B (4 KiB / 0.00 MiB)
+ G_async_res_data_size = 3712 B (3 KiB / 0.00 MiB)
+    ASYNC res     size = 8192 B (8 KiB / 0.01 MiB)
 ```
 
 The message sizes can be increased in npp_app.h with [NPP_ASYNC_REQ_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) and [NPP_ASYNC_RES_MSG_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
