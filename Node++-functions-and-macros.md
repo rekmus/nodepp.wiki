@@ -36,7 +36,7 @@ Name|Description
 [QSU](https://github.com/rekmus/nodepp/wiki/QSU)|Retrieves unsigned integer value from query string
 [REQ](https://github.com/rekmus/nodepp/wiki/REQ)|Compares the first part of request URI with string
 [REQ_BOT](https://github.com/rekmus/nodepp/wiki/REQ_BOT)|Answers whether request is from a bot
-[REQ_DATA](https://github.com/rekmus/nodepp/wiki/REQ_DATA)|Request payload
+[REQ_DATA](https://github.com/rekmus/nodepp/wiki/REQ_DATA)|Request payload pointer
 [REQ_DELETE](https://github.com/rekmus/nodepp/wiki/REQ_DELETE)|Answers whether request method is DELETE
 [REQ_DSK](https://github.com/rekmus/nodepp/wiki/REQ_DSK)|Answers whether request is from desktop user agent
 [REQ_GET](https://github.com/rekmus/nodepp/wiki/REQ_GET)|Answers whether request method is GET

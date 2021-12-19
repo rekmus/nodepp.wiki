@@ -16,4 +16,4 @@ Learn about [sessions in Node++](https://github.com/rekmus/nodepp/wiki/Sessions-
 
 ### Notes
 
-Requires [USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.

@@ -7,10 +7,10 @@ Sends an email using sendmail via pipe. *att_name*, *att_data* and *att_data_len
 Sender is composed in the following way:
 
 ```source.c++
-sprintf(sender, "%s <%s@%s>", APP_WEBSITE, EMAIL_FROM_USER, APP_DOMAIN);
+sprintf(sender, "%s <%s@%s>", NPP_APP_WEBSITE, NPP_EMAIL_FROM_USER, NPP_APP_DOMAIN);
 ```
 
-Default `EMAIL_FROM_USER` is `noreply` and can be redefined by [APP_EMAIL_FROM_USER](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
+Default `NPP_EMAIL_FROM_USER` is `noreply` and can be redefined by [NPP_EMAIL_FROM_USER](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
 
 ### Returns
 
@@ -20,12 +20,12 @@ TRUE on success, otherwise FALSE.
 ```source.c++
 char msg[1024];
 
-OUTP_BEGIN(msg);
-OUTP("Dear %s,\n\n", npp_usr_name(NULL, NULL, NULL, UID));
-OUTP("Thank you for your custom. Please find attached invoice.\n\n");
-OUTP("King Regards,\n");
-OUTP(APP_WEBSITE);
-OUTP_END;
+STRM_BEGIN(msg);
+STRM("Dear %s,\n\n", npp_usr_name(NULL, NULL, NULL, UID));
+STRM("Thank you for your custom. Please find attached invoice.\n\n");
+STRM("King Regards,\n");
+STRM(NPP_APP_WEBSITE);
+STRM_END;
 
-npp_email_attach(US.email, "Invoice", msg, "invoice.pdf", AUS.invoice_data, AUS.invoice_len);
+npp_email_attach(SESSION.email, "Invoice", msg, "invoice.pdf", SESSION_DATA.invoice_data, SESSION_DATA.invoice_len);
 ```

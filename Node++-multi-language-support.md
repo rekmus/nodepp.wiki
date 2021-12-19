@@ -28,7 +28,7 @@ OUT("<p>%s</p>", MSG(ERR_NOT_FOUND));
 
 To add strings in a new language, *strings.LL-CC* file needs to be present in `$NPP_DIR/bin`.
 
-The file needs to contain the pairs, each pair in a separate line, divided by separator. Default separator is `|` (*pipe*) and can be changed with [STRINGS_SEP](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) macro. The first string needs to be in STRINGS_LANG language (default: "en-us"), the second as specified by the file extension.
+The file needs to contain the pairs, each pair in a separate line, divided by separator. Default separator is `|` (*pipe*) and can be changed with [NPP_STRINGS_SEP](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) macro. The first string needs to be in NPP_STRINGS_LANG language (default: "en-us"), the second as specified by the file extension.
 
 Here is the sample `strings.pl-pl` file:
 
@@ -56,7 +56,7 @@ Strings lookup is case-insensitive. There's no character conversion so the file 
 
 ### Limits
 
-Maximum message and string length is 256 bytes, including terminating 0. [MAX_MESSAGES](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) and [MAX_STRINGS](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) define maximum capacity for all languages. Default value for both is 1000.
+Maximum message and string length is 256 bytes, including terminating 0. [NPP_MAX_MESSAGES](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) and [NPP_MAX_STRINGS](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) define maximum capacity for all languages. Default value for both is 1000.
 
 ### Performance
 

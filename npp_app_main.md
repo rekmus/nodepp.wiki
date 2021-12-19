@@ -16,7 +16,7 @@ void npp_app_main(int ci)
 
     if ( REQ("login") )
     {
-        gen_page_login(ci);
+        render_login(ci);
     }
     else if ( REQ("do_login") )
     {
@@ -28,14 +28,14 @@ void npp_app_main(int ci)
     }
     else if ( REQ("dashboard") )
     {
-        gen_page_dashboard(ci);
+        render_dashboard(ci);
     }
     else if ( REQ("") )
     {
         if ( LOGGED )
             RES_LOCATION("dashboard");
         else
-            gen_page_landing(ci);
+            render_landing(ci);
     }
     else  // page not found
     {

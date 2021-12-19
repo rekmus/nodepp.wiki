@@ -18,10 +18,10 @@ bool npp_app_init(int argc, char *argv[])
 
     /* authorization levels */
 
-    npp_set_auth_level("show",      AUTH_LEVEL_NONE);
-    npp_set_auth_level("dashboard", AUTH_LEVEL_LOGGEDIN);
+    npp_require_auth("show",      AUTH_LEVEL_NONE);
+    npp_require_auth("dashboard", AUTH_LEVEL_LOGGEDIN);
     /* admin */
-    npp_set_auth_level("logs",      AUTH_LEVEL_ADMIN);
+    npp_require_auth("logs",      AUTH_LEVEL_ADMIN);
 
     /* messages */
 

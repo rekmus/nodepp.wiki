@@ -7,10 +7,10 @@ Sends an email using sendmail via pipe.
 Sender is composed in the following way:
 
 ```source.c++
-sprintf(sender, "%s <%s@%s>", APP_WEBSITE, EMAIL_FROM_USER, APP_DOMAIN);
+sprintf(sender, "%s <%s@%s>", NPP_APP_NAME, NPP_EMAIL_FROM_USER, NPP_APP_DOMAIN);
 ```
 
-Default `EMAIL_FROM_USER` is `noreply` and can be redefined by [APP_EMAIL_FROM_USER](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
+Default `NPP_EMAIL_FROM_USER` is `noreply` and can be redefined by [NPP_EMAIL_FROM_USER](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
 
 ### Returns
 

@@ -4,7 +4,7 @@
 
 Called when downgrading logged in user session to anonymous.
 
-There's no guarantee that *ci* indicates the actual connection, as it may be called well after user agent had disconnected (as timeouted session). It's provided only for a convenience, to be able to use usual macros accessing session data, i.e. [US](https://github.com/rekmus/nodepp/wiki/US), [AUS](https://github.com/rekmus/nodepp/wiki/AUS), [SET_USER_STR](https://github.com/rekmus/nodepp/wiki/SET_USER_STR), etc.
+There's no guarantee that *ci* indicates the actual connection, as it may be called well after user agent had disconnected (as timeouted session). It's provided only for a convenience, to be able to use usual macros accessing session data, i.e. [SESSION](https://github.com/rekmus/nodepp/wiki/SESSION), [SESSION_DATA](https://github.com/rekmus/nodepp/wiki/SESSION_DATA), [SET_USER_STR](https://github.com/rekmus/nodepp/wiki/SET_USER_STR), etc.
 
 Learn about [sessions in Node++](https://github.com/rekmus/nodepp/wiki/Sessions-in-Node++).
 
@@ -18,4 +18,4 @@ None
 
 ### Notes
 
-Requires [USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.

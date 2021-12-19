@@ -10,5 +10,5 @@ None
 
 ### Example
 ```source.c++
-npp_add_message(ERR_PASSWORD_TOO_SHORT, "EN-US", "Password must be at least %d characters long", MIN_PASSWORD_LEN);
+npp_add_message(ERR_PASSWORD_TOO_SHORT, "EN-US", "Password must be at least %d characters long", NPP_MIN_PASSWORD_LEN);
 ```

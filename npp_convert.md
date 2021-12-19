@@ -17,4 +17,4 @@ strcpy(plain, npp_convert(string, "UTF-8", "ASCII//TRANSLIT"));
 
 ### Notes
 
-Requires [ICONV](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) compilation switch.
+Requires [NPP_ICONV](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) compilation switch.
