@@ -1,8 +1,8 @@
-### `int npp_usr_get_avatar(int ci, int uid)`
+### `int npp_usr_get_avatar(int ci, int user_id)`
 
 ### Description
 
-Retrieves user's avatar into the output buffer. *uid* is the user id.
+Retrieves user's avatar into the output buffer. *user_id* is the user id.
 
 ### Returns
 
@@ -16,4 +16,4 @@ Returns OK or one of the error codes:
 
 ### Notes
 
-Requires [USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.

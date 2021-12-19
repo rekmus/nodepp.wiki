@@ -2,7 +2,7 @@
 
 ### Description
 
-Reads integer parameter from `silgy.conf`.
+Reads integer parameter from `npp.conf`.
 
 ### Returns
 
@@ -13,5 +13,5 @@ Returns *true* if parameter has been found in the config file, otherwise *false*
 static int M_someSetting=SOME_SETTING_DEFAULT_VALUE;
 
 // in npp_app_init()
-npp_read_param("someSetting", &M_someSetting);
+npp_read_param_int("someSetting", &M_someSetting);
 ```

@@ -1,4 +1,4 @@
-### `int npp_usr_verify_passwd_reset_key(int ci, char *linkkey, long *uid)`
+### `int npp_usr_verify_passwd_reset_key(int ci, char *linkkey, int *user_id)`
 
 ### Description
 
@@ -12,12 +12,11 @@ Returns OK or one of the error codes:
 * ERR_LINK_MAY_BE_EXPIRED
 * ERR_INT_SERVER_ERROR
 
-Additionally, upon successful return, it sets *uid* to user id.
+Additionally, upon successful return, it sets *user_id* to user id.
 
 ### Example
 
-See `npp_app_main` function in [npp_app.cpp](https://github.com/silgy/tfb/blob/master/src/npp_app.cpp) in [Toy Facebook](https://github.com/silgy/tfb) project.
 
 ### Notes
 
-Requires [USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.

@@ -11,7 +11,7 @@ None
 ### Example
 ```source.c++
 OUT_HTML_HEADER;
-OUT("<h1>%s</h1>", APP_WEBSITE);
+OUT("<h1>%s</h1>", NPP_APP_NAME);
 OUT("<h2>Welcome to my web app!</h2>");
 OUT_HTML_FOOTER;
 ```

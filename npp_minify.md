@@ -2,7 +2,7 @@
 
 ### Description
 
-Minifies NULL-terminated *src* as CSS or JS and writes result to *dest*. Maximum length is 4 MB.
+Minifies NULL-terminated *src* as CSS or JS and writes result to *dest*.
 
 ### Returns
 

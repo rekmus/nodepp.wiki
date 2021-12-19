@@ -8,12 +8,12 @@ npp_usr_xxx functions directly read the query string / payload data.
 
 Request must contain the following parameters:
 
-If no USERSBY... compilation switch is present or [USERSBYLOGIN](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbylogin) is present:
+If no USERSBY... compilation switch is present or [NPP_USERS_BY_LOGIN](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbylogin) is present:
 
 * login
 * passwd
 
-If [USERSBYEMAIL](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbyemail) compilation switch is present:
+If [NPP_USERS_BY_EMAIL](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbyemail) compilation switch is present:
 
 * email
 * passwd
@@ -35,8 +35,7 @@ Returns OK or one of the error codes:
 
 ### Example
 
-See `npp_app_main` function in [npp_app.cpp](https://github.com/silgy/tfb/blob/master/src/npp_app.cpp) in [Toy Facebook](https://github.com/silgy/tfb) project.
 
 ### Notes
 
-Requires [USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.

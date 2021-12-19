@@ -2,18 +2,18 @@
 
 ### Description
 
-Creates user account. *ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main). New user will have auth_level set to DEF_USER_AUTH_LEVEL.
+Creates user account. *ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main). New user will have auth_level set to NPP_DEFAULT_USER_AUTH_LEVEL.
 
 npp_usr_xxx functions directly read the query string / payload data.
 
 Request must contain the following parameters:
 
-If no USERSBY... compilation switch is present or [USERSBYLOGIN](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbylogin) is present:
+If no NPP_USERS_BY... compilation switch is present or [NPP_USERS_BY_LOGIN](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbylogin) is present:
 
 * login (mandatory)
 * email (optionally)
 
-If [USERSBYEMAIL](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbyemail) compilation switch is present:
+If [NPP_USERS_BY_EMAIL](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbyemail) compilation switch is present:
 
 * email (mandatory)
 
@@ -49,8 +49,7 @@ Returns OK or one of the error codes:
 
 ### Example
 
-See `npp_app_main` function in [npp_app.cpp](https://github.com/silgy/tfb/blob/master/src/npp_app.cpp) in [Toy Facebook](https://github.com/silgy/tfb) project.
 
 ### Notes
 
-Requires [USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
