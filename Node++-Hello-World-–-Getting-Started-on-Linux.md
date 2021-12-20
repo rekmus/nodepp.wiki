@@ -43,10 +43,10 @@ You should see something like this:
 
 To stop, press `Ctrl`+`C`.
 
-For a normal, 'no-hangup mode', there are scripts in [bin](https://github.com/rekmus/nodepp/tree/master/bin) directory: [nppstart](https://github.com/rekmus/nodepp/blob/master/bin/nppstart) and [nppstop](https://github.com/rekmus/nodepp/blob/master/bin/nppstop). Make sure you set $NPP_DIR in your environment or in those scripts, adding:
+For a normal, 'no-hangup mode', there are scripts in [bin](https://github.com/rekmus/nodepp/tree/master/bin) directory: [nppstart](https://github.com/rekmus/nodepp/blob/master/bin/nppstart) and [nppstop](https://github.com/rekmus/nodepp/blob/master/bin/nppstop). Make sure you set $NPP_DIR in your environment, adding to your `~/.bashrc` or `~/.bash_profile`:
 
 ```source.sh
-export NPP_DIR=/path/to/project
+export NPP_DIR=/path/to/npp_hello
 ```
 
 To access ports 80 and 443 you need to be root.
