@@ -17,10 +17,10 @@ If not present in npp_app.h, they will have their default values defined in npp.
 Macro|Description
 -----|-----
 NPP_HTTPS|Enable HTTPS. Both ports (*httpPort* & *httpsPort*) will be open and listened to. OpenSSL, certificate and the key pair are required (see [How-to](https://github.com/rekmus/nodepp/wiki/How-to-enable-HTTPS-in-Node++))
-NPP_ASYNC|Enable [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC)
+NPP_ASYNC|Enable multi-process mode ([ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC))
 NPP_MYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*
-NPP_USERS|Use [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have DBMYSQL defined as well.
-NPP_ICONV|Enable [npp_convert()](https://github.com/rekmus/nodepp/wiki/npp_convert). On Windows, you also need to add iconv library to [m.bat](https://github.com/rekmus/nodepp/blob/master/src/m.bat).
+NPP_USERS|Enable [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. This module also requires NPP_MYSQL.
+NPP_ICONV|Enable [npp_convert()](https://github.com/rekmus/nodepp/wiki/npp_convert). On Windows, adding **iconv** library to [m.bat](https://github.com/rekmus/nodepp/blob/master/src/m.bat) is required.
 NPP_MULTI_HOST|Enable separate resources for different hosts in the same application (see [npp_add_host()](https://github.com/rekmus/nodepp/wiki/npp_add_host))
 
 ## Switches and constants
@@ -35,7 +35,7 @@ NPP_APP_CUSTOM_MESSAGE_PAGE|Render your own message/error page. You also need to
 NPP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module)|
 NPP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module)|
 NPP_ASYNC_ID|Unique integer needed when there's more than one Node++ application using [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC) on the same machine|
-NPP_ASYNC_MQ_MAXMSG|Max messages in message queue|10
+NPP_ASYNC_MQ_MAXMSG|Max messages in the message queue|10
 NPP_ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
 NPP_ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 NPP_ASYNC_INCLUDE_SESSION_DATA|Share application part of the user session ([SESSION_DATA](https://github.com/rekmus/nodepp/wiki/SESSION_DATA)) between npp_app and npp_svc|
