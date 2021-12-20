@@ -30,7 +30,7 @@ The message sizes can be increased in npp_app.h with [NPP_ASYNC_REQ_MSG_SIZE](ht
 
 ### Request
 
-The data part is used to transfer the payload. The request message header will contain a flag indicating whether payload is in the message or – if it's too large – it passed over through a shared memory segment, available for **npp_svc** process to read. The shared memory segment will only be created at the first time it's needed, and only once and reused. It's size will be of [NPP_MAX_PAYLOAD_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) bytes.
+The data part is used to transfer the payload. The request message header will contain a flag indicating whether payload is in the message or – if it's too large – it passed over through a shared memory segment. The shared memory segment will only be created at the first time it's needed, and only once, and reused. Its size will be of [NPP_MAX_PAYLOAD_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) bytes.
 
 ### Response
 
