@@ -2,7 +2,7 @@
 
 ### Description
 
-Answers whether request comes from mobile user agent. Mutually exclusive with [REQ_DSK](https://github.com/rekmus/nodepp/wiki/REQ_DSK).
+Answers whether request comes from mobile user agent. Mutually exclusive with [REQ_DSK](https://github.com/rekmus/nodepp/wiki/REQ_DSK) and [REQ_TAB](https://github.com/rekmus/nodepp/wiki/REQ_TAB).
 
 ### Returns
 

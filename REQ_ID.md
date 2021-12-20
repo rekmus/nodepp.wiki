@@ -1,4 +1,4 @@
-### `char *ID`
+### `char *REQ_ID`
 
 ### Description
 
@@ -10,4 +10,4 @@ NULL-terminated string.
 
 ### Example
 
-See [Node++ RESTful API generator](https://silgy.org/restapigen).
+See [Node++ RESTful API generator](https://nodepp.org/restapi).

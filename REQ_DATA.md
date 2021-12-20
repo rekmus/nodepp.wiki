@@ -12,6 +12,6 @@ Returns NULL-terminated string containing request payload.
 ```source.c++
 JSON req={0};
 
-if ( !JSON_FROM_STRING(req, REQ_DATA) )
+if ( !JSON_FROM_STRING(&req, REQ_DATA) )
     return ERR_INVALID_REQUEST;
 ```

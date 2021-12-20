@@ -2,7 +2,7 @@
 
 ### Description
 
-Sets response status to *code*.
+Sets response status to HTTP *code*.
 
 ### Returns
 

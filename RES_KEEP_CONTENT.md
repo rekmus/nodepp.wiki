@@ -20,23 +20,21 @@ None
 
 ### Example
 ```source.c++
-int app_process_req(int ci)
+void npp_app_main(int ci)
 {
     if ( REQ_POST && REQ("authorize") )
-        CALL_ASYNC("authorize", REQ_DATA);
+        CALL_ASYNC("authorize");
     else if ( REQ_POST && REQ("token") )
-        CALL_ASYNC("token", REQ_DATA);
+        CALL_ASYNC("token");
     else if ( REQ_POST && REQ("getAccounts") )
-        CALL_ASYNC("getAccounts", REQ_DATA);
+        CALL_ASYNC("getAccounts");
     else if ( REQ_POST && REQ("getTransactionDetails") )
-        CALL_ASYNC("getTransactionDetails", REQ_DATA);
+        CALL_ASYNC("getTransactionDetails");
     else
     {
         OUT("{errorCode:-1,errorMessage:\"This service does not exist here\"}");
         RES_KEEP_CONTENT;
-        return ERR_NOT_FOUND;
+        RES_STATUS(404);
     }
-
-    return OK;
 }
 ```

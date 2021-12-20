@@ -62,6 +62,7 @@ NPP_REQUIRED_AUTH_LEVEL|Default resource authorization level, see [npp_require_a
 NPP_DEFAULT_USER_AUTH_LEVEL|Default user authorization level, see [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth)|AUTH_LEVEL_USER
 NPP_DOMAIN_ONLY|Always redirect to NPP_APP_DOMAIN|
 NPP_DONT_LOOK_FOR_INDEX|By default, when there's a plain `GET /` request, and `res/index.html` is present, Node++ serves it. Use this flag to disable this.|
+NPP_DONT_FLAG_BOTS|Disable bots checking (see [REQ_BOT](https://github.com/rekmus/nodepp/wiki/REQ_BOT))|
 NPP_DONT_NOTIFY_NEW_USER|Disable notifying new user about the new account created with [npp_usr_add_user()](https://github.com/rekmus/nodepp/wiki/npp_usr_add_user)|
 NPP_DONT_PASS_QS_ON_LOGIN_REDIRECTION|When *logged in* session is required for the resource and there's no *logged in* session, request will be redirected to APP_LOGIN_URI. By default the query string is passed as well. Use this switch to disable this.|
 NPP_DONT_RESCAN_RES|By default, Node++ engine rescans `res`, `resmin` and `snippets` directories every 60 seconds, rereading the files when changed. Use this flag to disable this.|
