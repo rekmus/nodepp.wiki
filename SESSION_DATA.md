@@ -1,16 +1,16 @@
-### `ausession_t AUS`
+### `app_session_data_t SESSION_DATA`
 
 ### Description
 
-Simplifies access to the application session structure linked to current connection.
+Simplifies access to the application session structure assigned to current connection.
 
-Available both in npp_app as well as npp_svc. In npp_app process *ci* is required.
+Connection index (*ci*) is required.
 
 ### Returns
 
-One of the ausession_t member.
+One of the app_session_data_t member.
 
 ### Example
 ```source.c++
-sprintf(sql, "UPDATE documents SET address='%s' WHERE user_id=%ld", AUS.address, US.uid);
+sprintf(sql, "UPDATE documents SET address='%s' WHERE user_id=%d", SESSION_DATA.address, SESSION.user_id);
 ```

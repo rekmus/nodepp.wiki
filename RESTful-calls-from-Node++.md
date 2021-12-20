@@ -1,4 +1,4 @@
-Node++ provides a simple RESTful calls facility. A couple of macros handle [JSON objects](https://github.com/rekmus/nodepp/wiki/Node++-functions-and-macros#json) and [HTTP calls](https://github.com/rekmus/nodepp/wiki/Node++-functions-and-macros#rest).
+Node++ provides a simple RESTful calls facility. A couple of macros handle [JSON objects](https://github.com/rekmus/nodepp/wiki/Node++-functions-and-macros#json) and [HTTP calls](https://github.com/rekmus/nodepp/wiki/Node++-functions-and-macros#http-and-restful-calls).
 
 There are two macros for making calls:
 
