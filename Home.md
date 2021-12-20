@@ -18,9 +18,9 @@
 
 ## [Multi-language support](https://github.com/rekmus/nodepp/wiki/Node++-multi-language-support)
 
-## [Error codes](https://github.com/rekmus/nodepp/wiki/Node++-error-codes)
-
 ## [USERS Module](https://github.com/rekmus/nodepp/wiki/USERS-Module)
+
+## [Error codes](https://github.com/rekmus/nodepp/wiki/Node++-error-codes)
 
 ## [RESTful calls from Node++](https://github.com/rekmus/nodepp/wiki/RESTful-calls-from-Node++)
 

@@ -37,12 +37,12 @@ For Windows it'll look similar, however I'd recommend to take a look at [Windows
 To create tables use [lib/users.sql](https://github.com/rekmus/nodepp/blob/master/lib/users.sql):
 
 ```source.sh
-mysql -u <user> --password=<password> <database> < users.sql
+mysql -u user --password=password database < users.sql
 ```
 
 ### Configuration
 
-Add database connection details to `$NPP_DIR/bin/npp.conf`:
+Add database connection details to `bin/npp.conf`:
 
 ```
 dbName=database
