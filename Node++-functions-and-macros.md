@@ -88,6 +88,7 @@ Name|Description
 [WAR](https://github.com/rekmus/nodepp/wiki/WAR)|Write string to log as WARNING if logLevel > 1
 [INF](https://github.com/rekmus/nodepp/wiki/INF)|Write string to log if logLevel > 2
 [DBG](https://github.com/rekmus/nodepp/wiki/DBG)|Write string to log if logLevel > 3
+[DDBG](https://github.com/rekmus/nodepp/wiki/DBG)|Write string to log if NPP_DEBUG is defined
 
 
 ## Asynchronous services
@@ -125,11 +126,12 @@ Name|Description
 [SET_USER_STR](https://github.com/rekmus/nodepp/wiki/SET_USER_STR)|Sets user setting (string)
 
 
-## REST
+## HTTP and RESTful calls
 
 Name|Description
 ----|----
-[CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP)|Makes HTTP call
+[CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP)|Makes HTTP call with plain char buffers
+[CALL_REST](https://github.com/rekmus/nodepp/wiki/CALL_REST)|Makes HTTP call with JSON buffers
 [CALL_HTTP_CONTENT_TYPE](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_CONTENT_TYPE)|Returns last CALL_HTTP response status
 [CALL_HTTP_STATUS](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_STATUS)|Returns last CALL_HTTP response Content-Type
 [REST_HEADER_PASS](https://github.com/rekmus/nodepp/wiki/REST_HEADER_PASS)|Passes request header onto CALL_HTTP headers

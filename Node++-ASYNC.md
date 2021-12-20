@@ -30,7 +30,7 @@ The message sizes can be increased in npp_app.h with [NPP_ASYNC_REQ_MSG_SIZE](ht
 
 ### Request
 
-The data part is used to transfer the payload. If the payload fits the message, `payload_location` field of the request header will be set to ASYNC_PAYLOAD_MSG. If it's too large, the payload will be written to a shared memory segment, available for **npp_svc** process to read. `payload_location` will then be set to ASYNC_PAYLOAD_SHM. The shared memory segment will only be created at the first time it's needed, and only once and reused. It's size will be of [NPP_MAX_PAYLOAD_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) bytes.
+The data part is used to transfer the payload. The request message header will contain a flag indicating whether payload is in the message or – if it's too large – it passed over through a shared memory segment, available for **npp_svc** process to read. The shared memory segment will only be created at the first time it's needed, and only once and reused. It's size will be of [NPP_MAX_PAYLOAD_SIZE](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) bytes.
 
 ### Response
 
@@ -50,7 +50,7 @@ To enable ASYNC:
 
 ## Debugging
 
-Every [CALL_ASYNC](https://github.com/rekmus/nodepp/wiki/CALL_ASYNC) is assigned its unique call_id. It is always passed to the service process. You can grep or search logs for the `call_id`. If [logLevel](https://github.com/rekmus/nodepp/wiki/Node++-configuration-parameters) is 4, the request starts with the similar line in **npp_app** log:
+Every [CALL_ASYNC](https://github.com/rekmus/nodepp/wiki/CALL_ASYNC) is assigned its unique `call_id`. It is always passed to the service process. You can grep or search logs for the `call_id`. If [logLevel](https://github.com/rekmus/nodepp/wiki/Node++-configuration-parameters) is 4, the request starts with the similar line in **npp_app** log:
 
 ```
 Sending a message on behalf of ci=1, call_id=123, service [get_inpost]

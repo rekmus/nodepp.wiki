@@ -1,5 +1,19 @@
 Node++ provides a simple RESTful calls facility. A couple of macros handle [JSON objects](https://github.com/rekmus/nodepp/wiki/Node++-functions-and-macros#json) and [HTTP calls](https://github.com/rekmus/nodepp/wiki/Node++-functions-and-macros#rest).
 
+There are two macros for making calls:
+
+[CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP) – make an HTTP call with plain character buffers
+
+[CALL_REST](https://github.com/rekmus/nodepp/wiki/CALL_REST) – make an HTTP call with buffers treated as JSONs
+
+They both use the same macros for after-call checks:
+
+* CALL_HTTP_STATUS
+* CALL_HTTP_CONTENT_TYPE
+* CALL_HTTP_STATUS_OK
+* CALL_HTTP_RESPONSE_LEN
+
+
 ## Example
 ```source.c++
 CALL_HTTP_HEADERS_RESET;
@@ -12,16 +26,18 @@ JSON json_res={0};
 
 JSON_ADD_STR(&json_req, "accountNo", "987654321");
 
-if ( !CALL_REST(&json_req, &json_res, "POST", "example.com:8888/api/v1.0/accounts/getAccount") )
+if ( !CALL_REST(&json_req, &json_res, "POST", "https://example.com:8888/api/v1.0/accounts/getAccount") )
 {
-    ERR("getAccount call failed");
-    OUT("getAccount call failed");
+    // TCP level error, i.e. couldn't connect to the remote host
+    ERR("Couldn't connect to example.com");
+    OUT("Couldn't connect to example.com");
     return ERR_REMOTE_CALL;
 }
 else if ( !CALL_HTTP_STATUS_OK )
 {
+    // HTTP level error
     WAR("getAccount status %d", CALL_HTTP_STATUS);
-    OUT("<p style=\"font-family:monospace; font-size:10pt; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(&json_res));
+    OUT("<p style=\"font-family:monospace; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(&json_res));
     return ERR_REMOTE_CALL_STATUS;
 }
 
@@ -29,10 +45,14 @@ else if ( !CALL_HTTP_STATUS_OK )
 
 OUT("<p>Name: %s</p>", JSON_GET_STR(&json_res, "name"));
 OUT("<p>Balance: %.2f</p>", JSON_GET_FLOAT(&json_res, "balance"));
+
+return OK;
 ```
 
 ## Limits
 1. [CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP) may block for up to *callHTTPTimeout* (in milliseconds). If not set, then CALL_HTTP_DEFAULT_TIMEOUT is used, which is currently 10000 ms.
+
+2. Maximum HTTP/REST call response length is CALL_HTTP_MAX_RESPONSE_LEN, by default 1 MiB.
 
 2. Maximum JSON string length is NPP_JSON_BUFSIZE-1, by default 64 KiB.
 
