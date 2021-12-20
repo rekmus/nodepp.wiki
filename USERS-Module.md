@@ -50,7 +50,7 @@ dbUser=user
 dbPassword=password
 ```
 
-And optionally host and port addresses if your database is on different host.
+And optionally host and port addresses if your database is on a different host.
 
 ## Logged in user sessions in Node++
 
