@@ -15,7 +15,7 @@ If not present in npp_app.h, they will have their default values defined in npp.
 ## Modules
 
 Macro|Description
------|-----|-----
+-----|-----
 NPP_HTTPS|Enable HTTPS. Both ports (*httpPort* & *httpsPort*) will be open and listened to. OpenSSL, certificate and the key pair are required (see [How-to](https://github.com/rekmus/nodepp/wiki/How-to-enable-HTTPS-in-Node++))
 NPP_ASYNC|Enable [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC)
 NPP_MYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*
