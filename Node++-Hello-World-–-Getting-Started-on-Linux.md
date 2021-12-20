@@ -32,18 +32,21 @@ cd npp_hello/src
 ```source.sh
 ./t
 ```
-That's it. Your app should now be online on the port 8080.
+
+### 6. Open the browser and navigate to `localhost:8080`
+
+You should see something like this:
 
 <div align="center">
 <img src="https://minishare.com/show?p=mbdOLtBE&i=2" width=745>
 </div>
 
-To stop, press Ctrl+C.
+To stop, press `Ctrl`+`C`.
 
 For a normal, 'no-hangup mode', there are scripts in [bin](https://github.com/rekmus/nodepp/tree/master/bin) directory: [nppstart](https://github.com/rekmus/nodepp/blob/master/bin/nppstart) and [nppstop](https://github.com/rekmus/nodepp/blob/master/bin/nppstop). Make sure you set $NPP_DIR in your environment or in those scripts, adding:
 
 ```source.sh
-export NPP_DIR=<your-project-dir>
+export NPP_DIR=/path/to/project
 ```
 
 To access ports 80 and 443 you need to be root.

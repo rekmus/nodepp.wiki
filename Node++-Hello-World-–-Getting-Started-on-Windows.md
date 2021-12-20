@@ -16,27 +16,21 @@ On the [Node++ project's main page](https://github.com/rekmus/nodepp) click **Cl
 
 ### 3. Open a command line window
 
-### 4. Go to your project folder (directory)
 
-and then src:
+### 4. Compile:
 
 ```source.sh
 cd \projects\hello\src
-```
-
-### 5. Compile:
-
-```source.sh
 m
 ```
 
-### 6. Run:
+### 5. Run in a developer mode (in foreground)
 
 ```source.sh
 t
 ```
 
-### 7. Open browser and navigate to `localhost:8080`
+### 6. Open the browser and navigate to `localhost:8080`
 
 You should see something like this:
 
@@ -44,13 +38,13 @@ You should see something like this:
 <img src="https://minishare.com/show?p=mbdOLtBE&i=2" width=745>
 </div>
 
-To stop, press Ctrl+C.
+To stop, press `Ctrl`+`C`.
 
-With `start` you can get back your console, however it's not real no-hangup mode as on Linux:
+With `start` you can get back your console, however it's not a real no-hangup mode as on Linux:
 
 ```source.sh
 set NPP_DIR=C:\projects\hello
 start /b %NPP_DIR%\bin\npp_app
 ```
 
-You need to to keep the command line window open. To stop, press Ctrl+Break.
+You need to keep the command line window open. To stop, press `Ctrl`+`Break`.
