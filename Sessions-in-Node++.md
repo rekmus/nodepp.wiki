@@ -30,7 +30,7 @@ There are two data sets holding session information:
 
 1. Engine, defined in npp.h
 
-    ```source.c++
+```source.c++
 /* engine session data */
 
 typedef struct {
@@ -59,20 +59,20 @@ typedef struct {
     /* internal */
     time_t  last_activity;
 } eng_session_data_t;
-    ```
+```
 
 2. Application, defined in npp_app.h
 
-    ```source.c++
+```source.c++
 /* app session data */
 /* accessible via SESSION_DATA macro */
 
 typedef struct {
     char dummy;     // replace with your own struct members
 } app_session_data_t;
-    ```
+```
 
-    This part is meant to be extended by an app developer.
+This part is meant to be extended by an app developer.
 
 ## Session vs Connection
 
