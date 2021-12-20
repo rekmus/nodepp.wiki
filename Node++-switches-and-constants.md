@@ -1,14 +1,29 @@
-Node++ engine and library use a number of switches and constants, defined as macros in the header files. You can use [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h) to turn some of them on, or redefine them:
+Node++ engine and library use a number of switches and constants, defined as macros in the header files.
+
+Use [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h) to turn some of them on, or redefine them:
 
 ```
 #define NPP_MIN_USERNAME_LEN  3
 #define NPP_MIN_PASSWORD_LEN  8
 
-#define NPP_HTTPS
-#define NPP_MYSQL
-#define NPP_USERS
+#define NPP_HTTPS    // enable HTTPS
+#define NPP_MYSQL    // use MySQL connection
+#define NPP_USERS    // enable USERS module
 ```
 If not present in npp_app.h, they will have their default values defined in npp.h, npp_lib.h and npp_usr.h (look for `configurable`).
+
+## Modules
+
+Macro|Description
+-----|-----|-----
+NPP_HTTPS|Enable HTTPS. Both ports (*httpPort* & *httpsPort*) will be open and listened to. OpenSSL, certificate and the key pair are required (see [How-to](https://github.com/rekmus/nodepp/wiki/How-to-enable-HTTPS-in-Node++))
+NPP_ASYNC|Enable [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC)
+NPP_MYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*
+NPP_USERS|Use [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have DBMYSQL defined as well.
+NPP_ICONV|Enable [npp_convert()](https://github.com/rekmus/nodepp/wiki/npp_convert). On Windows, you also need to add iconv library to [m.bat](https://github.com/rekmus/nodepp/blob/master/src/m.bat).
+NPP_MULTI_HOST|Enable separate resources for different hosts in the same application (see [npp_add_host()](https://github.com/rekmus/nodepp/wiki/npp_add_host))
+
+## Switches and constants
 
 Macro|Description|Default
 -----|-----|-----
@@ -16,17 +31,17 @@ NPP_APP_NAME|Website name, for example used in [OUT_HTML_HEADER](https://github.
 NPP_APP_DOMAIN|Domain name, used in redirections with DOMAINONLY and by the visits counter|
 NPP_APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/rekmus/nodepp/wiki/OUT_HTML_HEADER) macro, in html header| 
 NPP_APP_KEYWORDS|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/rekmus/nodepp/wiki/OUT_HTML_HEADER) macro, in html header| 
+NPP_APP_CUSTOM_MESSAGE_PAGE|Render your own message/error page. You also need to define `void npp_app_custom_message_page(int ci, int code)` in `npp_app.cpp`.|
 NPP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module)|
 NPP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module)|
-NPP_ASYNC|Enable [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC)|
 NPP_ASYNC_ID|Unique integer needed when there's more than one Node++ application using [ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC) on the same machine|
 NPP_ASYNC_MQ_MAXMSG|Max messages in message queue|10
 NPP_ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
 NPP_ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 NPP_ASYNC_INCLUDE_SESSION_DATA|Share application part of the user session ([SESSION_DATA](https://github.com/rekmus/nodepp/wiki/SESSION_DATA)) between npp_app and npp_svc|
 NPP_EMAIL_FROM_USER|Send an email using [npp_email()](https://github.com/rekmus/nodepp/wiki/npp_email) as a specific user|noreply
-NPP_APP_CUSTOM_MESSAGE_PAGE|Render your own error page. You also need to define `void npp_app_custom_message_page(int ci, int code)` in `npp_app.cpp`.|
 NPP_ALLOW_BEARER_AUTH|If ls cookie is not present in request, use Authorization Bearer value|
+NPP_ENABLE_RELOAD_CONF|Enable reloading npp.conf without restart via `POST /npp_reload_conf` from 127.0.0.1|
 NPP_JSON_KEY_LEN|Maximum JSON field name length|31
 NPP_JSON_STR_LEN|Maximum JSON string value length|255
 NPP_JSON_BUFSIZE|Maximum length of [JSON](https://github.com/rekmus/nodepp/wiki/Node++-functions-and-macros#json) string|65568
@@ -42,7 +57,6 @@ NPP_COMPRESS_TRESHOLD|Minimum response content size to compress (bytes)|500
 NPP_COMPRESS_LEVEL|Deflate parameter (see [zlib](https://www.zlib.net))|Z_BEST_SPEED
 NPP_CONNECTION_TIMEOUT|HTTP connection timeout (seconds)|180
 NPP_SESSION_TIMEOUT|Anonymous session timeout (seconds)|300
-NPP_MYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*|
 NPP_MYSQL_RECONNECT|Open MySQL connection with auto-reconnect option. I recommend not to use this option at the beginning, until you're familiar with MySQL settings, for reconnect happens quietly and without you knowing, this may be impacting your app's performance. See [wait_timeout](https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_wait_timeout).|
 NPP_REQUIRED_AUTH_LEVEL|Default resource authorization level, see [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth)|AUTH_LEVEL_NONE
 NPP_DEFAULT_USER_AUTH_LEVEL|Default user authorization level, see [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth)|AUTH_LEVEL_USER
@@ -58,8 +72,6 @@ NPP_FD_MON_POLL|Monitor connected sockets using poll()|Default on Linux
 NPP_FD_MON_SELECT|Monitor connected sockets using select()|Default on Windows
 NPP_HSTS_INCLUDE_SUBDOMAINS|Add includeSubDomains to Strict-Transport-Security response header|
 NPP_HSTS_MAX_AGE|HSTS max-age parameter|31536000
-NPP_HTTPS|Enable HTTPS. Both ports (*httpPort* & *httpsPort*) will be open and listened to. OpenSSL, certificate and the key pair are required (see [How-to](https://github.com/rekmus/nodepp/wiki/How-to-enable-HTTPS-in-Node++))|
-NPP_ICONV|Enable [npp_convert()](https://github.com/rekmus/nodepp/wiki/npp_convert). On Windows, you also need to add iconv library to [m.bat](https://github.com/rekmus/nodepp/blob/master/src/m.bat).|
 NPP_AUTH_SESSION_TIMEOUT|Logged in session caching timeout (seconds)|1800
 NPP_MAX_BLACKLIST|Blocked IP list size|10000
 NPP_MAX_MESSAGES|Maximum number of [messages](https://github.com/rekmus/nodepp/wiki/MSG)|1000
@@ -79,7 +91,6 @@ NPP_MEM_XXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/No
 NPP_MEM_XXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MEM_XXXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MSG_DESCRIPTION_PIPES|Make [OUT_MSG_DESCRIPTION()](https://github.com/rekmus/nodepp/wiki/OUT_MSG_DESCRIPTION) to send response pipe-delimited instead of JSON|
-NPP_MULTI_HOST|Enable separate resources for different hosts on the same application (see [npp_add_host()](https://github.com/rekmus/nodepp/wiki/npp_add_host))|
 NPP_NO_HSTS|Turn HSTS off|
 NPP_NO_IDENTITY|By default Node++ introduces itself in HTTP headers, with `Server: Node++` and `User-Agent: Node++` in 
 NPP_NO_NOSNIFF|By default, there's a X-Content-Type-Options: nosniff header added to a response with content. Use this flag to turn it off.|
@@ -101,6 +112,5 @@ NPP_STRINGS_SEP|Strings' separator in [*strings.LL-CC* files](https://github.com
 NPP_TMP_BUFSIZE|Temporary buffer (used by [OUT()](https://github.com/rekmus/nodepp/wiki/OUT)) size in bytes|OUT_BUFSIZE
 NPP_USER_ACTIVATION_HOURS|How many hours user has to activate account|24
 NPP_USER_KEEP_LOGGED_DAYS|[ls cookie](https://github.com/rekmus/nodepp/wiki/USERS-Module) validity period|30
-NPP_USERS|Use [users module](https://github.com/rekmus/nodepp/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. You need to have DBMYSQL defined as well.|
 NPP_USERS_BY_EMAIL|Use email to authenticate users. Mutually exclusive with NPP_USERS_BY_LOGIN.|
 NPP_USERS_BY_LOGIN|Use login or email to authenticate users. Mutually exclusive with NPP_USERS_BY_EMAIL|*(default)*
