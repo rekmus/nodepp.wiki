@@ -6,9 +6,9 @@ A session can be in one of the two states: *anonymous* or *logged in*. Anonymous
 
 There are two factors affecting whether the first HTTP request from a client starts a session or not:
 
-1. Default resource authorization level for the entire application, set with [DEF_RES_AUTH_LEVEL](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants). If not set, it's AUTH_LEVEL_NONE, which means that – unless set with [npp_set_auth_level()](https://github.com/rekmus/nodepp/wiki/npp_set_auth_level) – there are no sessions.
+1. Default resource authorization level for the entire application, set with [NPP_REQUIRED_AUTH_LEVEL](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants). If not set, it's AUTH_LEVEL_NONE, which means that – unless set with [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth) – there are no sessions.
 
-2. Authorization level set for a particular resource with [npp_set_auth_level()](https://github.com/rekmus/nodepp/wiki/npp_set_auth_level). It has a priority over DEF_RES_AUTH_LEVEL.
+2. Authorization level set for a particular resource with [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth). It has a priority over NPP_REQUIRED_AUTH_LEVEL.
 
 ## Authorization levels
 
@@ -20,7 +20,7 @@ AUTH_LEVEL_NONE|0|No user session is required.
 AUTH_LEVEL_ANONYMOUS|1|Anonymous user session is required. If there's no valid **as** cookie, anonymous user session is started.
 AUTH_LEVEL_LOGGEDIN|2|Logged in user session is required. If request does not have valid **ls** cookie, it's redirected to URI defined in [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h) APP_LOGIN_URI.
 AUTH_LEVEL_USER<br>AUTH_LEVEL_CUSTOMER<br>AUTH_LEVEL_STAFF<br>AUTH_LEVEL_MODERATOR<br>AUTH_LEVEL_ADMIN<br>AUTH_LEVEL_ROOT|10<br>20<br>30<br>40<br>50<br>100|User has to have at least matching auth_level. Otherwise request will receive 404 (security by obscurity).
-AUTH_LEVEL_NOBODY|125|Provided for whitelist-based access model, when high security is required. If DEF_RES_AUTH_LEVEL is set to AUTH_LEVEL_NOBODY, only resources explicitly set via [npp_set_auth_level()](https://github.com/rekmus/nodepp/wiki/npp_set_auth_level) will be accessible.
+AUTH_LEVEL_NOBODY|125|Provided for whitelist-based access model, when high security is required. If NPP_REQUIRED_AUTH_LEVEL is set to AUTH_LEVEL_NOBODY, only resources explicitly set via [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth) will be accessible.
 
 Static resources always have AUTH_LEVEL_NONE.
 
@@ -28,48 +28,55 @@ Static resources always have AUTH_LEVEL_NONE.
 
 There are two data sets holding session information:
 
-1. Engine, defined in silgy.h
+1. Engine, defined in npp.h
 
     ```source.c++
-    typedef struct {
-        /* id */
-        char    sesid[SESID_LEN+1];
-        /* connection data */
-        char    ip[INET_ADDRSTRLEN];
-        char    uagent[MAX_VALUE_LEN+1];
-        char    referer[MAX_VALUE_LEN+1];
-        char    lang[LANG_LEN+1];
-        bool    logged;
-        /* users table record */
-        int     uid;
-        char    login[LOGIN_LEN+1];
-        char    email[EMAIL_LEN+1];
-        char    name[UNAME_LEN+1];
-        char    phone[PHONE_LEN+1];
-        char    tz[6];
-        char    about[ABOUT_LEN+1];
-        int     group_id;
-        char    auth_level;
-        /* CSRF token */
-        char    csrft[SESID_LEN+1];
-        /* internal */
-        time_t  last_activity;
-    } usession_t;
+/* engine session data */
+
+typedef struct {
+    /* id */
+    char    sessid[NPP_SESSID_LEN+1];
+    /* connection data */
+    char    ip[INET_ADDRSTRLEN];
+    char    uagent[NPP_MAX_VALUE_LEN+1];
+    char    referer[NPP_MAX_VALUE_LEN+1];
+    char    lang[NPP_LANG_LEN+1];
+    char    formats;     /* date & numbers format */
+    char    auth_level;
+    /* users table record */
+    int     user_id;
+    char    login[NPP_LOGIN_LEN+1];
+    char    email[NPP_EMAIL_LEN+1];
+    char    name[NPP_UNAME_LEN+1];
+    char    phone[NPP_PHONE_LEN+1];
+    char    about[NPP_ABOUT_LEN+1];
+    int     group_id;
+    /* time zone info */
+    short   tz_offset;
+    bool    tz_set;
+    /* CSRF token */
+    char    csrft[NPP_CSRFT_LEN+1];
+    /* internal */
+    time_t  last_activity;
+} eng_session_data_t;
     ```
 
 2. Application, defined in npp_app.h
 
     ```source.c++
-    typedef struct {
-        char dummy;     // replace with your own struct members
-    } ausession_t;
+/* app session data */
+/* accessible via SESSION_DATA macro */
+
+typedef struct {
+    char dummy;     // replace with your own struct members
+} app_session_data_t;
     ```
 
-    This part is meant to be extended by a framework user.
+    This part is meant to be extended by an app developer.
 
 ## Session vs Connection
 
-If a session has been created, every active connection keeps the pointer to it. Therefore, connection index (`ci`) can be used to access current session data. [US](https://github.com/rekmus/nodepp/wiki/US) and [AUS](https://github.com/rekmus/nodepp/wiki/AUS) macros are provided for this.
+If a session has been created, every active connection keeps the pointer to it. Therefore, connection index (`ci`) can be used to access current session data. [SESSION](https://github.com/rekmus/nodepp/wiki/SESSION) and [SESSION_DATA](https://github.com/rekmus/nodepp/wiki/SESSION_DATA) macros are provided for this.
 
 ## Upgrading / downgrading the session
 
