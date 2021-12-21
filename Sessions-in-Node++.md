@@ -10,15 +10,25 @@ There are two factors affecting whether the first HTTP request from a client sta
 
 2. Authorization level set for a particular resource with [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth). It has a priority over NPP_REQUIRED_AUTH_LEVEL.
 
+## How to enable sessions
+
+Add to npp_app.h:
+
+```source.c++
+#define NPP_REQUIRED_AUTH_LEVEL         AUTH_LEVEL_ANONYMOUS
+```
+
+Now every new request will create an anonymous session.
+
 ## Authorization levels
 
 Authorization level is one of the resource's and the session's property. They can have one of the following values:
 
 macro|value|notes
 -----| ---:|-----
-AUTH_LEVEL_NONE|0|No user session is required.
-AUTH_LEVEL_ANONYMOUS|1|Anonymous user session is required. If there's no valid **as** cookie, anonymous user session is started.
-AUTH_LEVEL_LOGGEDIN|2|Logged in user session is required. If request does not have valid **ls** cookie, it's redirected to URI defined in [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h) APP_LOGIN_URI.
+AUTH_LEVEL_NONE|0|No session is required.
+AUTH_LEVEL_ANONYMOUS|1|Anonymous user session is required. If there's no valid **as** cookie, anonymous session is started.
+AUTH_LEVEL_LOGGEDIN|2|Authenticated session is required. If request does not have valid **ls** cookie, it's redirected to URI defined in [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h) NPP_LOGIN_URI.
 AUTH_LEVEL_USER<br>AUTH_LEVEL_CUSTOMER<br>AUTH_LEVEL_STAFF<br>AUTH_LEVEL_MODERATOR<br>AUTH_LEVEL_ADMIN<br>AUTH_LEVEL_ROOT|10<br>20<br>30<br>40<br>50<br>100|User has to have at least matching auth_level. Otherwise request will receive 404 (security by obscurity).
 AUTH_LEVEL_NOBODY|125|Provided for whitelist-based access model, when high security is required. If NPP_REQUIRED_AUTH_LEVEL is set to AUTH_LEVEL_NOBODY, only resources explicitly set via [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth) will be accessible.
 
@@ -90,9 +100,9 @@ These terms are used to indicate session state change.
 
 ## Closing the session
 
-Anonymous session is closed after session had been inactive for USES_TIMEOUT seconds or [npp_app_session_init()](https://github.com/rekmus/nodepp/wiki/npp_app_session_init) returned *false*.
+Anonymous session is closed after session had been inactive for NPP_AUTH_SESSION_TIMEOUT seconds or [npp_app_session_init()](https://github.com/rekmus/nodepp/wiki/npp_app_session_init) returned *false*.
 
-Logged in sessions are not closed but downgraded to anonymous. This can happen either by calling [npp_usr_logout()](https://github.com/rekmus/nodepp/wiki/npp_usr_logout) or after being inactive for LUSES_TIMEOUT seconds.
+Logged in sessions are not closed but downgraded to anonymous. This can happen either by calling [npp_usr_logout()](https://github.com/rekmus/nodepp/wiki/npp_usr_logout) or after being inactive for NPP_AUTH_SESSION_TIMEOUT seconds.
 
 ## ASYNC requests
 
