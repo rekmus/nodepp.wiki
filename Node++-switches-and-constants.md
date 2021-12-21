@@ -18,7 +18,7 @@ Macro|Description
 -----|-----
 NPP_HTTPS|Enable HTTPS. Both ports (*httpPort* & *httpsPort*) will be open and listened to. OpenSSL, certificate and the key pair are required (see [How-to](https://github.com/rekmus/nodepp/wiki/How-to-enable-HTTPS-in-Node++))
 NPP_ASYNC|Enable multi-process mode ([ASYNC](https://github.com/rekmus/nodepp/wiki/Node++-ASYNC))
-NPP_MYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword*
+NPP_MYSQL|Open MySQL connection at the start and close it during clean up. Use *dbHost*, *dbPort*, *dbName*, *dbUser* and *dbPassword* [configuration parameters](https://github.com/rekmus/nodepp/wiki/Node++-configuration-parameters).
 NPP_USERS|Enable [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module). It provides an API for handling all registered users logic, including common things like i.e. password reset. This module also requires NPP_MYSQL.
 NPP_ICONV|Enable [npp_convert()](https://github.com/rekmus/nodepp/wiki/npp_convert). On Windows, adding **iconv** library to [m.bat](https://github.com/rekmus/nodepp/blob/master/src/m.bat) is required.
 NPP_MULTI_HOST|Enable separate resources for different hosts in the same application (see [npp_add_host()](https://github.com/rekmus/nodepp/wiki/npp_add_host))
