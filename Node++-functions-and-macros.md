@@ -99,7 +99,6 @@ Name|Description
 [CALL_ASYNC_NR](https://github.com/rekmus/nodepp/wiki/CALL_ASYNC_NR)|Calls asynchronous service without response
 [CALL_ASYNC_TM](https://github.com/rekmus/nodepp/wiki/CALL_ASYNC_TM)|Calls asynchronous service with specific timeout
 [SVC](https://github.com/rekmus/nodepp/wiki/SVC)|Compares service name with string
-[ASYNC_ERR_CODE](https://github.com/rekmus/nodepp/wiki/ASYNC_ERR_CODE)|Error code passed from CALL_ASYNC
 
 
 ## Users
@@ -134,7 +133,6 @@ Name|Description
 [CALL_REST](https://github.com/rekmus/nodepp/wiki/CALL_REST)|Makes HTTP call with JSON buffers
 [CALL_HTTP_CONTENT_TYPE](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_CONTENT_TYPE)|Returns last CALL_HTTP response status
 [CALL_HTTP_STATUS](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_STATUS)|Returns last CALL_HTTP response Content-Type
-[REST_HEADER_PASS](https://github.com/rekmus/nodepp/wiki/REST_HEADER_PASS)|Passes request header onto CALL_HTTP headers
 [CALL_HTTP_HEADER_SET](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_HEADER_SET)|Adds or overwrites CALL_HTTP header
 [CALL_HTTP_HEADER_UNSET](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_HEADER_UNSET)|Removes CALL_HTTP header
 [CALL_HTTP_HEADERS_RESET](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_HEADERS_RESET)|Removes all previously set CALL_HTTP headers
