@@ -2,7 +2,7 @@
 
 ### Description
 
-Parses snippet (that is, file from `snippets` directory) as Markdown and writes the result to output buffer. It is a hybrid solution, allowing mixed – partly rendered, partly static – content in one server response.
+Parses snippet (that is, file from `snippets` directory) as Markdown and writes the result to the output buffer. It is a hybrid solution, allowing mixed – partly rendered, partly static – content in one server response.
 
 ### Returns
 
