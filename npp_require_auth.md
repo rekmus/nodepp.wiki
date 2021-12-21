@@ -10,7 +10,7 @@ macro|value|notes
 -----| ---:|-----
 AUTH_LEVEL_NONE|0|No session is required.
 AUTH_LEVEL_ANONYMOUS|1|Anonymous session is required. If there's no valid **as** cookie, anonymous user session is started.
-AUTH_LEVEL_LOGGEDIN|2|Authenticated session is required. If request does not have valid **ls** cookie, it's redirected to URI defined in [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h) APP_LOGIN_URI.
+AUTH_LEVEL_LOGGEDIN|2|Authenticated session is required. If request does not have valid **ls** cookie, it's redirected to URI defined in [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h) NPP_LOGIN_URI.
 AUTH_LEVEL_USER<br>AUTH_LEVEL_CUSTOMER<br>AUTH_LEVEL_STAFF<br>AUTH_LEVEL_MODERATOR<br>AUTH_LEVEL_ADMIN<br>AUTH_LEVEL_ROOT|10<br>20<br>30<br>40<br>50<br>100|User has to have at least matching auth_level. Otherwise request will receive 404 (security by obscurity).
 AUTH_LEVEL_NOBODY|125|Provided for whitelist-based access model, when high security is required. Meant only for NPP_REQUIRED_AUTH_LEVEL. If set to AUTH_LEVEL_NOBODY, only resources explicitly set via npp_require_auth() will be accessible.
 
