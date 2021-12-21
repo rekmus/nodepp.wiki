@@ -17,8 +17,8 @@ Name|Description
 ----|----
 [npp_add_message](https://github.com/rekmus/nodepp/wiki/npp_add_message)|Adds error message
 [npp_add_to_static_res](https://github.com/rekmus/nodepp/wiki/npp_add_to_static_res)|Adds string to static resources
-[npp_read_param_int](https://github.com/rekmus/nodepp/wiki/npp_read_param_int)|Reads integer parameter from silgy.conf
-[npp_read_param_str](https://github.com/rekmus/nodepp/wiki/npp_read_param_str)|Reads string parameter from silgy.conf
+[npp_read_param_int](https://github.com/rekmus/nodepp/wiki/npp_read_param_int)|Reads integer parameter from npp.conf
+[npp_read_param_str](https://github.com/rekmus/nodepp/wiki/npp_read_param_str)|Reads string parameter from npp.conf
 [npp_require_auth](https://github.com/rekmus/nodepp/wiki/npp_require_auth)|Sets required authorization level for a resource
 [npp_add_host](https://github.com/rekmus/nodepp/wiki/npp_add_host)|Assigns separate resource directories to a host
 
