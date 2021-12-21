@@ -12,13 +12,23 @@ There are two factors affecting whether the first HTTP request from a client sta
 
 ## How to enable sessions
 
-Add to npp_app.h:
+To enable sessions globally for the entire application, add to npp_app.h:
 
 ```source.c++
-#define NPP_REQUIRED_AUTH_LEVEL         AUTH_LEVEL_ANONYMOUS
+#define NPP_REQUIRED_AUTH_LEVEL AUTH_LEVEL_ANONYMOUS
 ```
 
-Now every new request will create an anonymous session.
+Now every new request will create an anonymous session. This is the most popular option.
+
+## Resource authorization
+
+To change required level just for one resource, add to npp_app_init():
+
+```source.c++
+npp_require_auth("dashboard", AUTH_LEVEL_LOGGEDIN);
+```
+
+Now "dashboard" will require authenticated session. See [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth) for more examples.
 
 ## Authorization levels
 
