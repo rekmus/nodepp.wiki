@@ -205,4 +205,5 @@ Name|Description
 [npp_random](https://github.com/rekmus/nodepp/wiki/npp_random)|Generates random string
 [npp_sql_esc](https://github.com/rekmus/nodepp/wiki/npp_sql_esc)|SQL-escapes string
 [STR](https://github.com/rekmus/nodepp/wiki/STR)|Returns string version depending on session or user agent's language
+[STRM](https://github.com/rekmus/nodepp/wiki/STRM)|Provides simple streaming for C-style strings
 [urlencode](https://github.com/rekmus/nodepp/wiki/urlencode)|URI-encodes string
