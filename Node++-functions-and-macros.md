@@ -149,6 +149,8 @@ Name|Description
 [JSON_ADD_INT_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_INT_A)|Adds integer to JSON array
 [JSON_ADD_UINT](https://github.com/rekmus/nodepp/wiki/JSON_ADD_UINT)|Adds unsigned integer to JSON object
 [JSON_ADD_UINT_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_UINT_A)|Adds unsigned integer to JSON array
+[JSON_ADD_LONG](https://github.com/rekmus/nodepp/wiki/JSON_ADD_LONG)|Adds long integer to JSON object
+[JSON_ADD_LONG_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_LONG_A)|Adds long integer to JSON array
 [JSON_ADD_FLOAT](https://github.com/rekmus/nodepp/wiki/JSON_ADD_FLOAT)|Adds float to JSON object
 [JSON_ADD_FLOAT_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_FLOAT_A)|Adds float to JSON array
 [JSON_ADD_DOUBLE](https://github.com/rekmus/nodepp/wiki/JSON_ADD_DOUBLE)|Adds double to JSON object
@@ -167,6 +169,8 @@ Name|Description
 [JSON_GET_INT_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_INT_A)|Gets integer from JSON array
 [JSON_GET_UINT](https://github.com/rekmus/nodepp/wiki/JSON_GET_UINT)|Gets unsigned integer from JSON object
 [JSON_GET_UINT_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_UINT_A)|Gets unsigned integer from JSON array
+[JSON_GET_LONG](https://github.com/rekmus/nodepp/wiki/JSON_GET_LONG)|Gets long integer from JSON object
+[JSON_GET_LONG_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_LONG_A)|Gets long integer from JSON array
 [JSON_GET_FLOAT](https://github.com/rekmus/nodepp/wiki/JSON_GET_FLOAT)|Gets float from JSON object
 [JSON_GET_FLOAT_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_FLOAT_A)|Gets float from JSON array
 [JSON_GET_DOUBLE](https://github.com/rekmus/nodepp/wiki/JSON_GET_DOUBLE)|Gets double from JSON object
