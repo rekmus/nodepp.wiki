@@ -1,4 +1,4 @@
-### `void JSON_ADD_FLOAT(JSON *json, const char *name, double val)`
+### `void JSON_ADD_FLOAT(JSON *json, const char *name, float val)`
 
 ### Description
 

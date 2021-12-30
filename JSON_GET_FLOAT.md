@@ -1,4 +1,4 @@
-### `double JSON_GET_FLOAT(JSON *json, const char *name)`
+### `float JSON_GET_FLOAT(JSON *json, const char *name)`
 
 ### Description
 

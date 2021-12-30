@@ -1,4 +1,4 @@
-### `double JSON_GET_FLOAT_A(JSON *json, int index)`
+### `float JSON_GET_FLOAT_A(JSON *json, int index)`
 
 ### Description
 

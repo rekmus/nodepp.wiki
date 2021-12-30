@@ -1,4 +1,4 @@
-### `void JSON_ADD_FLOAT_A(JSON *json, int index, double val)`
+### `void JSON_ADD_FLOAT_A(JSON *json, int index, float val)`
 
 ### Description
 
