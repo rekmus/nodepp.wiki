@@ -147,8 +147,12 @@ Name|Description
 [JSON_ADD_STR_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_STR_A)|Adds string to JSON array
 [JSON_ADD_INT](https://github.com/rekmus/nodepp/wiki/JSON_ADD_INT)|Adds integer to JSON object
 [JSON_ADD_INT_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_INT_A)|Adds integer to JSON array
+[JSON_ADD_UINT](https://github.com/rekmus/nodepp/wiki/JSON_ADD_UINT)|Adds unsigned integer to JSON object
+[JSON_ADD_UINT_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_UINT_A)|Adds unsigned integer to JSON array
 [JSON_ADD_FLOAT](https://github.com/rekmus/nodepp/wiki/JSON_ADD_FLOAT)|Adds float to JSON object
 [JSON_ADD_FLOAT_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_FLOAT_A)|Adds float to JSON array
+[JSON_ADD_DOUBLE](https://github.com/rekmus/nodepp/wiki/JSON_ADD_DOUBLE)|Adds double to JSON object
+[JSON_ADD_DOUBLE_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_DOUBLE_A)|Adds double to JSON array
 [JSON_ADD_BOOL](https://github.com/rekmus/nodepp/wiki/JSON_ADD_BOOL)|Adds bool to JSON object
 [JSON_ADD_BOOL_A](https://github.com/rekmus/nodepp/wiki/JSON_ADD_BOOL_A)|Adds bool to JSON array
 [JSON_ADD_RECORD](https://github.com/rekmus/nodepp/wiki/JSON_ADD_RECORD)|Adds JSON record to JSON object
@@ -161,8 +165,12 @@ Name|Description
 [JSON_GET_STR_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_STR_A)|Gets string from JSON array
 [JSON_GET_INT](https://github.com/rekmus/nodepp/wiki/JSON_GET_INT)|Gets integer from JSON object
 [JSON_GET_INT_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_INT_A)|Gets integer from JSON array
+[JSON_GET_UINT](https://github.com/rekmus/nodepp/wiki/JSON_GET_UINT)|Gets unsigned integer from JSON object
+[JSON_GET_UINT_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_UINT_A)|Gets unsigned integer from JSON array
 [JSON_GET_FLOAT](https://github.com/rekmus/nodepp/wiki/JSON_GET_FLOAT)|Gets float from JSON object
 [JSON_GET_FLOAT_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_FLOAT_A)|Gets float from JSON array
+[JSON_GET_DOUBLE](https://github.com/rekmus/nodepp/wiki/JSON_GET_DOUBLE)|Gets double from JSON object
+[JSON_GET_DOUBLE_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_DOUBLE_A)|Gets double from JSON array
 [JSON_GET_BOOL](https://github.com/rekmus/nodepp/wiki/JSON_GET_BOOL)|Gets bool from JSON object
 [JSON_GET_BOOL_A](https://github.com/rekmus/nodepp/wiki/JSON_GET_BOOL_A)|Gets bool from JSON array
 [JSON_GET_RECORD](https://github.com/rekmus/nodepp/wiki/JSON_GET_RECORD)|Gets JSON record from JSON object
