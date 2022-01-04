@@ -36,6 +36,7 @@ Name|Description
 [QSU](https://github.com/rekmus/nodepp/wiki/QSU)|Retrieves unsigned integer value from query string
 [REQ](https://github.com/rekmus/nodepp/wiki/REQ)|Compares the first part of request URI with string
 [REQ_BOT](https://github.com/rekmus/nodepp/wiki/REQ_BOT)|Answers whether request is from a bot
+[REQ_COOKIE](https://github.com/rekmus/nodepp/wiki/REQ_COOKIE)|Retrieves a cookie
 [REQ_DATA](https://github.com/rekmus/nodepp/wiki/REQ_DATA)|Request payload pointer
 [REQ_DELETE](https://github.com/rekmus/nodepp/wiki/REQ_DELETE)|Answers whether request method is DELETE
 [REQ_DSK](https://github.com/rekmus/nodepp/wiki/REQ_DSK)|Answers whether request is from desktop user agent
@@ -63,6 +64,7 @@ Name|Description
 [OUT_SNIPPET](https://github.com/rekmus/nodepp/wiki/OUT_SNIPPET)|Appends snippet to the output buffer
 [OUT_SNIPPET_MD](https://github.com/rekmus/nodepp/wiki/OUT_SNIPPET_MD)|Parses snippet as Markdown and appends result to the output buffer
 [REDIRECT_TO_LANDING](https://github.com/rekmus/nodepp/wiki/REDIRECT_TO_LANDING)|Redirects browser to landing page
+[RES_COOKIE](https://github.com/rekmus/nodepp/wiki/RES_COOKIE)|Sets a cookie
 [RES_CONTENT_DISPOSITION](https://github.com/rekmus/nodepp/wiki/RES_CONTENT_DISPOSITION)|Adds Content-Disposition to response header
 [RES_CONTENT_TYPE](https://github.com/rekmus/nodepp/wiki/RES_CONTENT_TYPE)|Sets response content type
 [RES_DONT_CACHE](https://github.com/rekmus/nodepp/wiki/RES_DONT_CACHE)|Prevents response from being cached by browser
