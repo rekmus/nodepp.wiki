@@ -6,7 +6,7 @@ Assigns *res*, *resmin* and *snippets* directories to a *host*. If requested hos
 
 Host comparison is case-insensitive and port number is cuf off if present in request.
 
-Directories specified in *res*, *resmin* and *snippets* need to be under `NPP_DIR`. For the security reasons it's not possible to set absolute path here.
+Directories specified in *res*, *resmin* and *snippets* need to be under `NPP_DIR`. For the security reasons it's not possible to set absolute path here. For example, setting *res* for `example1.com` to `example1/res` will cause engine to read static resources for that domain from `$NPP_DIR/example1/res`.
 
 ### Returns
 
