@@ -206,7 +206,6 @@ Name|Description
 [MSG_CAT_GREEN](https://github.com/rekmus/nodepp/wiki/MSG_CAT_GREEN)|Tells whether error code belongs to messages category
 [MSG_CAT_ORANGE](https://github.com/rekmus/nodepp/wiki/MSG_CAT_ORANGE)|Tells whether error code belongs to warnings category
 [MSG_CAT_RED](https://github.com/rekmus/nodepp/wiki/MSG_CAT_RED)|Tells whether error code belongs to errors category
-[md5](https://github.com/rekmus/nodepp/wiki/md5)|Generates string's MD5 hash
 [npp_admin_info](https://github.com/rekmus/nodepp/wiki/npp_admin_info)|Renders admin info page
 [npp_convert](https://github.com/rekmus/nodepp/wiki/npp_convert)|Converts string from one CP to another
 [npp_email](https://github.com/rekmus/nodepp/wiki/npp_email)|Sends an email
@@ -220,4 +219,4 @@ Name|Description
 [npp_sql_esc](https://github.com/rekmus/nodepp/wiki/npp_sql_esc)|SQL-escapes string
 [STR](https://github.com/rekmus/nodepp/wiki/STR)|Returns string version depending on session or user agent's language
 [STRM](https://github.com/rekmus/nodepp/wiki/STRM)|Provides simple streaming for C-style strings
-[urlencode](https://github.com/rekmus/nodepp/wiki/urlencode)|URI-encodes string
+[npp_url_encode](https://github.com/rekmus/nodepp/wiki/npp_url_encode)|URI-encodes string
