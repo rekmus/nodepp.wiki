@@ -25,15 +25,11 @@ See [Windows setup](https://nodepp.org/docs/windows_setup).
 #define NPP_HTTPS
 ```
 
-### 3. Compilation script
-
-Use [m_ssl](https://github.com/rekmus/nodepp/blob/master/src/m_ssl) instead of [m](https://github.com/rekmus/nodepp/blob/master/src/m).
-
-### 4. Get a certificate and the key pair
+### 3. Get a certificate and the key pair
 
 [Let's Encrypt](https://letsencrypt.org) is a good place to get one for free. Their certs are accepted by all popular browsers.
 
-### 5. Update configuration
+### 4. Update configuration
 
 Set *certFile*, *keyFile* and optionally *certChainFile* in `$NPP_DIR/bin/npp.conf`:
 

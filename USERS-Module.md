@@ -12,25 +12,9 @@ USERS module requires both HTTPS and MYSQL. To enable them, add these to npp_app
 
 ### Compilation script
 
-SSL version scripts are called `m_ssl` (Linux) and `m_ssl.bat` (Windows). They also need a MySQL library.
+You may need to update include and library paths in `src/m` script, depending on your development environment.
 
-#### Linux
-
-```source.sh
-g++ npp_app.cpp \
-../lib/npp_eng_app.c ../lib/npp_lib.c ../lib/npp_mysql.cpp ../lib/npp_usr.c \
--D NPP_APP \
--I. -I../lib \
--I/usr/include/mysql \
--L/usr/lib64/mysql \
--lrt -lz -lcrypto -lssl -lmysqlclient \
--s -O3 \
--o ../bin/npp_app
-```
-
-#### Windows
-
-For Windows it'll look similar, however I'd recommend to take a look at [Windows setup](https://nodepp.org/docs/windows_setup) as there are less standard ways to place SSL and MySQL libs.
+For Windows you may want to have a look at [Windows setup](https://nodepp.org/docs/windows_setup) as there are less standard ways to place SSL and MySQL libs.
 
 ### Database
 
