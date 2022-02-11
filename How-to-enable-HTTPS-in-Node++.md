@@ -4,6 +4,9 @@
 
 ```source.sh
 sudo yum install openssl-devel    # RH
+
+# or
+
 sudo apt install libssl-dev       # Ubuntu
 ```
 
