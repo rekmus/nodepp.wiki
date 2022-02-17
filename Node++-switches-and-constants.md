@@ -69,7 +69,8 @@ NPP_DONT_RESCAN_RES|By default, Node++ engine rescans `res`, `resmin` and `snipp
 NPP_DEBUG|Highest level debug output. Use with care, as this may produce quite a huge log files.|
 NPP_EXPIRES_STATICS|Used to calculate response header value for static resources (days from today, updated every midnight). If 0, Expires header for statics will not be sent.|90
 NPP_EXPIRES_GENERATED|Used to calculate response header value for rendered content (days from today, updated every midnight). If 0, Expires header for generated content will not be sent.|30
-NPP_FD_MON_POLL|Monitor connected sockets using poll()|Default on Linux
+NPP_FD_MON_EPOLL|Monitor connected sockets using epoll()|Default on Linux
+NPP_FD_MON_POLL|Monitor connected sockets using poll()|Default on macOS
 NPP_FD_MON_SELECT|Monitor connected sockets using select()|Default on Windows
 NPP_HSTS_INCLUDE_SUBDOMAINS|Add includeSubDomains to Strict-Transport-Security response header|
 NPP_HSTS_MAX_AGE|HSTS max-age parameter|31536000
