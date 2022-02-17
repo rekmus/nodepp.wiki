@@ -94,7 +94,7 @@ NPP_MEM_XXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/N
 NPP_MEM_XXXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MSG_DESCRIPTION_PIPES|Make [OUT_MSG_DESCRIPTION()](https://github.com/rekmus/nodepp/wiki/OUT_MSG_DESCRIPTION) to send response pipe-delimited instead of JSON|
 NPP_NO_HSTS|Turn HSTS off|
-NPP_NO_IDENTITY|By default Node++ introduces itself in HTTP headers, with `Server: Node++` and `User-Agent: Node++` in 
+NPP_NO_IDENTITY|By default Node++ introduces itself in HTTP headers, with `Server: Node++` and `User-Agent: Node++` in CALL_HTTP. Use this flag to turn it off.|
 NPP_NO_NOSNIFF|By default, there's a X-Content-Type-Options: nosniff header added to a response with content. Use this flag to turn it off.|
 NPP_NO_SAMEORIGIN|By default, there's a X-Frame-Options: SAMEORIGIN header added to a response with content. Use this flag to turn it off.|
 NPP_OUT_CHECK_REALLOC|Sets the [OUT()](https://github.com/rekmus/nodepp/wiki/OUT) and [OUT_BIN()](https://github.com/rekmus/nodepp/wiki/OUT_BIN) mode. Every write checks available space, resizes if necessary.|*(default)*
