@@ -1,4 +1,4 @@
-### `bool CALL_HTTP(void *req, void *res, const char *method, const char *url)`
+### `bool CALL_HTTP(void *req, void *res, const char *method, const char *url, bool keep)`
 
 ### Description
 
@@ -20,18 +20,18 @@ CALL_HTTP_HEADER_SET("Authorization", "Bearer v2-6998a852-1521-4745-a1f3-e553410
 char req[]="";
 char res[CALL_HTTP_MAX_RESPONSE_LEN];
 
-if ( !CALL_HTTP(req, res, "GET", "example.com:8888/api/v1.0/accounts/v1.0/getAccount") )
+if ( !CALL_HTTP(req, res, "GET", "example.com:8888/api/v1.0/accounts/v1.0/getAccount", false) )
 {
     // TCP level error, i.e. couldn't connect to the remote host
     ERR("Couldn't connect to example.com");
-    OUT("Couldn't connect to example.com");
+    OUT("<p>Couldn't connect to example.com</p>");
     return ERR_REMOTE_CALL;
 }
 else if ( !CALL_HTTP_STATUS_OK )
 {
     // HTTP level error
     WAR("getAccount status %d", CALL_HTTP_STATUS);
-    OUT("<p style=\"font-family:monospace; white-space:pre;\">%s</p>", res);
+    OUT("<p>%s</p>", res);
     return ERR_REMOTE_CALL_STATUS;
 }
 

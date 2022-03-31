@@ -26,18 +26,18 @@ JSON json_res={0};
 
 JSON_ADD_STR(&json_req, "accountNo", "987654321");
 
-if ( !CALL_REST(&json_req, &json_res, "POST", "https://example.com:8888/api/v1.0/accounts/getAccount") )
+if ( !CALL_REST(&json_req, &json_res, "POST", "https://example.com:8888/api/v1.0/accounts/getAccount", false) )
 {
     // TCP level error, i.e. couldn't connect to the remote host
     ERR("Couldn't connect to example.com");
-    OUT("Couldn't connect to example.com");
+    OUT("<p>Couldn't connect to example.com</p>");
     return ERR_REMOTE_CALL;
 }
 else if ( !CALL_HTTP_STATUS_OK )
 {
     // HTTP level error
     WAR("getAccount status %d", CALL_HTTP_STATUS);
-    OUT("<p style=\"font-family:monospace; white-space:pre;\">%s</p>", JSON_TO_STRING_PRETTY(&json_res));
+    OUT("<p><code>%s</code></p>", JSON_TO_STRING_PRETTY(&json_res));
     return ERR_REMOTE_CALL_STATUS;
 }
 
