@@ -3,12 +3,19 @@ Node++ engine and library use a number of switches and constants, defined as mac
 Use [npp_app.h](https://github.com/rekmus/nodepp/blob/master/src/npp_app.h) to turn some of them on, or redefine them:
 
 ```
+// Modules & switches
+
+#define NPP_HTTPS           // enable HTTPS
+#define NPP_MYSQL           // use MySQL connection
+#define NPP_USERS           // enable USERS module
+
+#define NPP_CPP_STRINGS     // allow std::string-s to be used with Node++ functions and macros
+
+
+// Constants
+
 #define NPP_MIN_USERNAME_LEN  3
 #define NPP_MIN_PASSWORD_LEN  8
-
-#define NPP_HTTPS    // enable HTTPS
-#define NPP_MYSQL    // use MySQL connection
-#define NPP_USERS    // enable USERS module
 ```
 If not present in npp_app.h, they will have their default values defined in npp.h, npp_lib.h and npp_usr.h (look for `configurable`).
 
@@ -29,8 +36,9 @@ Macro|Description|Default
 -----|-----|-----
 NPP_APP_NAME|Website name, for example used in [OUT_HTML_HEADER](https://github.com/rekmus/nodepp/wiki/OUT_HTML_HEADER) macro|Node++ Web Application
 NPP_APP_DOMAIN|Domain name, used in redirections with DOMAINONLY and by the visits counter|
-NPP_APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/rekmus/nodepp/wiki/OUT_HTML_HEADER) macro, in html header| 
-NPP_APP_KEYWORDS|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/rekmus/nodepp/wiki/OUT_HTML_HEADER) macro, in html header| 
+NPP_APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/rekmus/nodepp/wiki/OUT_HTML_HEADER) macro, in html header|
+NPP_APP_KEYWORDS|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/rekmus/nodepp/wiki/OUT_HTML_HEADER) macro, in html header|
+NPP_CPP_STRINGS|Allows std::string-s to be used with Node++ functions and macros|
 NPP_APP_CUSTOM_MESSAGE_PAGE|Render your own message/error page. You also need to define `void npp_app_custom_message_page(int ci, int code)` in `npp_app.cpp`.|
 NPP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module)|
 NPP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module)|
