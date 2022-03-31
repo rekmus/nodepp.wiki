@@ -207,6 +207,7 @@ Name|Description
 [MSG_CAT_ORANGE](https://github.com/rekmus/nodepp/wiki/MSG_CAT_ORANGE)|Tells whether error code belongs to warnings category
 [MSG_CAT_RED](https://github.com/rekmus/nodepp/wiki/MSG_CAT_RED)|Tells whether error code belongs to errors category
 [npp_admin_info](https://github.com/rekmus/nodepp/wiki/npp_admin_info)|Renders admin info page
+[npp_bin2hex](https://github.com/rekmus/nodepp/wiki/npp_bin2hex)|Converts binary data to its hex representation
 [npp_convert](https://github.com/rekmus/nodepp/wiki/npp_convert)|Converts string from one CP to another
 [npp_email](https://github.com/rekmus/nodepp/wiki/npp_email)|Sends an email
 [npp_email_attach](https://github.com/rekmus/nodepp/wiki/npp_email_attach)|Sends email with attachement
