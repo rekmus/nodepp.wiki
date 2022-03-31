@@ -1,8 +1,10 @@
-### `void npp_require_auth(const char *path, char level)`
+### `void npp_require_auth(const char *host, const char *path, char level)`
 
 ### Description
 
 Sets required authorization level for the path.
+
+*host* matters with [NPP_MULTI_HOST](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches), otherwise can be NULL.
 
 *level* can have one of the following values:
 
@@ -25,8 +27,8 @@ None
 ### Example
 ```source.c++
 // in npp_app_init()
-npp_require_auth("about",      AUTH_LEVEL_NONE);
-npp_require_auth("dashboard",  AUTH_LEVEL_LOGGEDIN);
-npp_require_auth("blockIP",    AUTH_LEVEL_ADMIN);
-npp_require_auth("api/users*", AUTH_LEVEL_ADMIN);
+npp_require_auth(NULL, "about",      AUTH_LEVEL_NONE);
+npp_require_auth(NULL, "dashboard",  AUTH_LEVEL_LOGGEDIN);
+npp_require_auth("foo.com", "blockIP",    AUTH_LEVEL_ADMIN);
+npp_require_auth("foo.com", "api/users*", AUTH_LEVEL_ADMIN);
 ```

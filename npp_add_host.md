@@ -24,4 +24,4 @@ npp_add_host("bar.com", "bar/res", "bar/resmin", "bar/snippets", AUTH_LEVEL_ANON
 
 ### Notes
 
-Requires [NPP_MULTI_HOST](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_MULTI_HOST](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches) compilation switch.
