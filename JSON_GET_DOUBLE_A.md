@@ -1,4 +1,4 @@
-### `double JSON_GET_DOUBLE_A(JSON *json, int index)`
+### `bool JSON_GET_DOUBLE_A(JSON *json, int index, double *retval)`
 
 ### Description
 
@@ -6,7 +6,7 @@ Retrieves double value from JSON array.
 
 ### Returns
 
-Retrieved value.
+TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++

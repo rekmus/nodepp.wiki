@@ -1,4 +1,4 @@
-### `float JSON_GET_FLOAT(JSON *json, const char *name)`
+### `bool JSON_GET_FLOAT(JSON *json, const char *name, float *retval)`
 
 ### Description
 
@@ -6,7 +6,7 @@ Retrieves float value from JSON object.
 
 ### Returns
 
-Retrieved value.
+TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++

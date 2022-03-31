@@ -1,4 +1,4 @@
-### `char *JSON_GET_STR_A(JSON *json, int index)`
+### `bool JSON_GET_STR_A(JSON *json, int index, char *retval, size_t maxlen)`
 
 ### Description
 
@@ -6,7 +6,7 @@ Retrieves string value from JSON array. If element is of different type (i.e. in
 
 ### Returns
 
-Pointer to the string. If the element of required *name* doesn't exist, empty string is returned.
+TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++

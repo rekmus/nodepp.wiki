@@ -1,4 +1,4 @@
-### `int JSON_GET_INT(JSON *json, const char *name)`
+### `bool JSON_GET_INT(JSON *json, const char *name, int *retval)`
 
 ### Description
 
@@ -6,7 +6,7 @@ Retrieves integer value from JSON object.
 
 ### Returns
 
-Retrieved value.
+TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++

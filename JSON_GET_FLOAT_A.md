@@ -1,4 +1,4 @@
-### `float JSON_GET_FLOAT_A(JSON *json, int index)`
+### `bool JSON_GET_FLOAT_A(JSON *json, int index, float *retval)`
 
 ### Description
 
@@ -6,7 +6,7 @@ Retrieves float value from JSON array.
 
 ### Returns
 
-Retrieved value.
+TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++

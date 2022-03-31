@@ -1,4 +1,4 @@
-### `bool JSON_GET_BOOL_A(JSON *json, int index)`
+### `bool JSON_GET_BOOL_A(JSON *json, int index, bool *retval)`
 
 ### Description
 
@@ -6,10 +6,24 @@ Retrieves boolean value from JSON array.
 
 ### Returns
 
-Retrieved value.
+TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++
-for ( int i=0; i<JSON_COUNT(&json); ++i )
-    OUT("<p>Married: %s</p>", JSON_GET_BOOL_A(&json, i)?"yes":"no");
+JSON json={0};
+
+if ( !JSON_FROM_STRING(&json, some_string) )
+    OUT("some_string is not a JSON");
+else
+{
+    bool value;
+
+    for ( int i=0; i<JSON_COUNT(&json); ++i )
+    {
+        if ( !JSON_GET_BOOL_A(&json, i, &value) )
+            OUT("Couldn't get i-th element from the array");
+        else
+            OUT("<p>Married: %s</p>", value?"yes":"no");
+    }
+}
 ```

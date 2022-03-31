@@ -1,4 +1,4 @@
-### `double JSON_GET_DOUBLE(JSON *json, const char *name)`
+### `bool JSON_GET_DOUBLE(JSON *json, const char *name, double *retval)`
 
 ### Description
 
@@ -6,7 +6,7 @@ Retrieves double value from JSON object.
 
 ### Returns
 
-Retrieved value.
+TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++
