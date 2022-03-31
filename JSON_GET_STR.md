@@ -10,8 +10,17 @@ TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++
-OUT("<p>Name: %s</p>", JSON_GET_STR(&json, "name"));
-// if "age" is of type integer, both will work:
-OUT("<p>Age: %d</p>", JSON_GET_INT(&json, "age"));
-OUT("<p>Age: %s</p>", JSON_GET_STR(&json, "age"));
+JSON json={0};
+
+if ( !JSON_FROM_STRING(&json, some_string) )
+    OUT("some_string is not a JSON");
+else
+{
+    char value[256];
+
+    if ( !JSON_GET_STR(&json, "name", value, 255) )
+        OUT("Couldn't get name");
+    else
+        OUT("<p>Name: %s</p>", value);
+}
 ```

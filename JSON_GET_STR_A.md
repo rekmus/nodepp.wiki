@@ -10,6 +10,20 @@ TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++
-for ( int i=0; i<JSON_COUNT(&json); ++i )
-    OUT("<p>%d-th name: %s</p>", i, JSON_GET_STR_A(&json, i));
+JSON json={0};
+
+if ( !JSON_FROM_STRING(&json, some_string) )
+    OUT("some_string is not a JSON");
+else
+{
+    char value[256];
+
+    for ( int i=0; i<JSON_COUNT(&json); ++i )
+    {
+        if ( !JSON_GET_STR_A(&json, i, value, 255) )
+            OUT("Couldn't get %d-th value", i);
+        else
+            OUT("<p>%d-th name: %s</p>", i, value);
+    }
+}
 ```
