@@ -37,6 +37,6 @@ else if ( !CALL_HTTP_STATUS_OK )
 
 // OK
 
-OUT("<p>Got response</p>");
-OUT("<p style=\"font-family:monospace; white-space:pre;\">%s</p>", res);
+OUT("<p>Got response:</p>");
+OUT("<p>%s</p>", res);
 ```

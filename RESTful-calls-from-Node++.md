@@ -41,10 +41,24 @@ else if ( !CALL_HTTP_STATUS_OK )
     return ERR_REMOTE_CALL_STATUS;
 }
 
+
 // OK
 
-OUT("<p>Name: %s</p>", JSON_GET_STR(&json_res, "name"));
-OUT("<p>Balance: %.2f</p>", JSON_GET_FLOAT(&json_res, "balance"));
+char name[256];
+
+if ( !JSON_GET_STR(&json_res, "name", name, 255) )
+    WAR("Couldn't get name from response");
+else
+    OUT("<p>Name: %s</p>", name);
+
+
+float balance;
+
+if ( !JSON_GET_FLOAT(&json_res, "balance", &balance) )
+    WAR("Couldn't get balance from response");
+else
+    OUT("<p>Balance: %.2f</p>", balance);
+
 
 return OK;
 ```
