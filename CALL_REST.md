@@ -4,6 +4,8 @@
 
 Makes HTTP request. *req* and *res* are JSON\* pointers. CALL_REST can block for up to *callHTTPTimeout* milliseconds. If not set, CALL_HTTP_DEFAULT_TIMEOUT is used, which is currently 10000 ms.
 
+*keep* is for keeping connection open after request. When no longer needed, it can be closed with [CALL_HTTP_DISCONNECT](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_DISCONNECT).
+
 For more information see [RESTful calls from Node++](https://github.com/rekmus/nodepp/wiki/RESTful-calls-from-Node++).
 
 ### Returns
