@@ -47,7 +47,9 @@ NPP_ASYNC_MQ_MAXMSG|Max messages in the message queue|10
 NPP_ASYNC_REQ_MSG_SIZE|Request message size in bytes|8192
 NPP_ASYNC_RES_MSG_SIZE|Response message size in bytes|8192
 NPP_ASYNC_INCLUDE_SESSION_DATA|Share application part of the user session ([SESSION_DATA](https://github.com/rekmus/nodepp/wiki/SESSION_DATA)) between npp_app and npp_svc|
+NPP_EMAIL_FROM_NAME|Send an email using [npp_email()](https://github.com/rekmus/nodepp/wiki/npp_email) as a specific sender|NPP_APP_NAME
 NPP_EMAIL_FROM_USER|Send an email using [npp_email()](https://github.com/rekmus/nodepp/wiki/npp_email) as a specific user|noreply
+NPP_EMAIL_FROM_WINDOWS|Enable email sending on Windows, see [npp_email(https://github.com/rekmus/nodepp/wiki/npp_email)]() for details|
 NPP_ALLOW_BEARER_AUTH|If ls cookie is not present in request, use Authorization Bearer value|
 NPP_ENABLE_RELOAD_CONF|Enable reloading npp.conf without restart via `POST /npp_reload_conf` from 127.0.0.1|
 NPP_JSON_KEY_LEN|Maximum JSON field name length|31
