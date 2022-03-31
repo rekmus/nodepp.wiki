@@ -1,4 +1,4 @@
-### `void npp_random(char *dest, int len)`
+### `char *npp_random(size_t len)`
 
 ### Description
 
@@ -6,10 +6,10 @@ Generates random, NULL-terminated string of *len* length. The string will consis
 
 ### Returns
 
-None
+Returns pointer to converted, zero-terminated static string.
 
 ### Example
 ```source.c++
 char key[32];
-npp_random(key, 30);
+strcpy(key, npp_random(30));
 ```

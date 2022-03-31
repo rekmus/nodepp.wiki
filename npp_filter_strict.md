@@ -1,8 +1,8 @@
-### `bool npp_filter_strict(const char *string)`
+### `char *npp_filter_strict(const char *string)`
 
 ### Description
 
-Filters *string*, retaining only characters suitable for a file name. This means only lower- and upper-case English letters and digits. Spaces are converted to underscores. Maximum destination length, including terminating NULL can be 1024 bytes.
+Filters *string*, retaining only characters suitable for a file name. This means only lower- and upper-case English letters and digits. Spaces are converted to underscores. Maximum destination length, including terminating NULL can be NPP_LIB_STR_BUF bytes.
 
 ### Returns
 
