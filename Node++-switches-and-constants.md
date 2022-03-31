@@ -38,7 +38,7 @@ NPP_APP_NAME|Website name, for example used in [OUT_HTML_HEADER](https://github.
 NPP_APP_DOMAIN|Domain name, used in redirections with DOMAINONLY and by the visits counter|
 NPP_APP_DESCRIPTION|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/rekmus/nodepp/wiki/OUT_HTML_HEADER) macro, in html header|
 NPP_APP_KEYWORDS|If defined, it will be used by [OUT_HTML_HEADER](https://github.com/rekmus/nodepp/wiki/OUT_HTML_HEADER) macro, in html header|
-NPP_CPP_STRINGS|Allows std::string-s to be used with Node++ functions and macros|
+NPP_CPP_STRINGS|Allows std::string-s to be used with Node++ functions and macros (requires C++17 compatible compiler)|
 NPP_APP_CUSTOM_MESSAGE_PAGE|Render your own message/error page. You also need to define `void npp_app_custom_message_page(int ci, int code)` in `npp_app.cpp`.|
 NPP_ADMIN_EMAIL|Admin email used by [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module)|
 NPP_CONTACT_EMAIL|Contact email used by [USERS module](https://github.com/rekmus/nodepp/wiki/USERS-Module)|
