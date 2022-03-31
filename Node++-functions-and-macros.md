@@ -139,6 +139,7 @@ Name|Description
 [CALL_HTTP_HEADER_SET](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_HEADER_SET)|Adds or overwrites CALL_HTTP header
 [CALL_HTTP_HEADER_UNSET](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_HEADER_UNSET)|Removes CALL_HTTP header
 [CALL_HTTP_HEADERS_RESET](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_HEADERS_RESET)|Removes all previously set CALL_HTTP headers
+[CALL_HTTP_DISCONNECT](https://github.com/rekmus/nodepp/wiki/CALL_HTTP_DISCONNECT)|Closes connection open with CALL_HTTP
 
 
 ## JSON
