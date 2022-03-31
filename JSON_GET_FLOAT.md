@@ -10,5 +10,17 @@ TRUE if element has been found, otherwise FALSE.
 
 ### Example
 ```source.c++
-OUT("<p>Balance: %.2f</p>", JSON_GET_FLOAT(&json, "balance"));
+JSON json={0};
+
+if ( !JSON_FROM_STRING(&json, some_string) )
+    OUT("some_string is not a JSON");
+else
+{
+    float value;
+
+    if ( !JSON_GET_FLOAT(&json, "balance", &value) )
+        OUT("Couldn't get balance");
+    else
+        OUT("<p>Balance: %.2lf</p>", value);
+}
 ```

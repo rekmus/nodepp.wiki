@@ -20,7 +20,7 @@ else
 
     for ( int i=0; i<JSON_COUNT(&json); ++i )
     {
-        if ( !JSON_GET_DOUBLE(&json, i, &value) )
+        if ( !JSON_GET_DOUBLE_A(&json, i, &value) )
             OUT("Couldn't get %d-th balance", i);
         else
             OUT("<p>%d-th balance: %.2lf</p>", i, value);
