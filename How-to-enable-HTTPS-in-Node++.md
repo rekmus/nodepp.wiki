@@ -1,6 +1,6 @@
-### 1. Install OpenSSL
+## 1. Install OpenSSL
 
-## Linux
+### Linux
 
 ```source.sh
 sudo yum install openssl-devel    # RH
@@ -12,7 +12,7 @@ sudo apt install libssl-dev       # Ubuntu
 
 For other distributions see [Cheat sheets](https://nodepp.org/docs).
 
-## Windows
+### Windows
 
 Surprisingly, development setup on Windows isn't as simple as on Linux, where we have package managers and everything happens with one or two easy commands.
 
@@ -22,17 +22,17 @@ To make things as smooth as possible, I prepared two downloads that are ready-to
 
 See [Windows setup](https://nodepp.org/docs/windows_setup).
 
-### 2. Define `NPP_HTTPS` in `npp_app.h`:
+## 2. Define `NPP_HTTPS` in `npp_app.h`:
 
 ```source.c++
 #define NPP_HTTPS
 ```
 
-### 3. Get a certificate and the key pair
+## 3. Get a certificate and the key pair
 
 [Let's Encrypt](https://letsencrypt.org) is a good place to get one for free. Their certs are accepted by all popular browsers.
 
-### 4. Update configuration
+## 4. Update configuration
 
 Set *certFile*, *keyFile* and optionally *certChainFile* in `$NPP_DIR/bin/npp.conf`:
 
@@ -41,3 +41,7 @@ certFile=/etc/letsencrypt/live/example.com/fullchain.pem
 certChainFile=/etc/letsencrypt/live/example.com/chain.pem
 keyFile=/etc/letsencrypt/live/example.com/privkey.pem
 ```
+
+## Tutorial
+
+Complete step-by-step tutorial is available [here](https://nodepp.org/docs/tutorials/putting_app_online_4).
