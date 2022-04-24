@@ -20,7 +20,7 @@ Additional complication comes from the lack of standard system paths for include
 
 To make things as smooth as possible, I prepared two downloads that are ready-to-use boilerplates.
 
-See [Windows setup](https://nodepp.org/docs/windows_setup).
+See [Windows Setup](https://nodepp.org/docs/windows_setup).
 
 ## 2. Define `NPP_HTTPS` in `npp_app.h`:
 
