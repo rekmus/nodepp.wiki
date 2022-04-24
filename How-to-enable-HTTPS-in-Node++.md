@@ -10,7 +10,7 @@ sudo yum install openssl-devel    # RH
 sudo apt install libssl-dev       # Ubuntu
 ```
 
-For other distributions see our [cheat sheets](https://nodepp.org/docs/cheat_sheets).
+For other distributions see [Cheat Sheets](https://nodepp.org/docs/cheat_sheets).
 
 ### Windows
 
