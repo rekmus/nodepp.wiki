@@ -1,3 +1,7 @@
+The steps below are simplified. If you prefer full step-by-step tutorial, it's available here:
+
+[Putting your web application online](https://nodepp.org/docs/tutorials)
+
 ### 1. Install C/C++ compiler
 
 ```source.sh
@@ -5,19 +9,19 @@ sudo yum install gcc-c++          # RH
 sudo apt install g++              # Ubuntu
 ```
 
-For other distributions see [Cheat sheets](https://nodepp.org/docs).
+For other distributions see [Cheat Sheets](https://nodepp.org/docs/cheat_sheets).
 
 ### 2. Get Node++
 
 ```source.sh
-wget https://nodepp.org/nodepp_1.3.0.tar.gz
+wget https://nodepp.org/nodepp_2.1.0.tar.gz
 ```
 
 ### 3. Unpack
 
 ```source.sh
 mkdir npp_hello
-tar xpzf nodepp_1.3.0.tar.gz -C npp_hello
+tar xpzf nodepp_2.1.0.tar.gz -C npp_hello
 ```
 
 ### 4. Compile

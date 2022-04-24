@@ -44,4 +44,6 @@ keyFile=/etc/letsencrypt/live/example.com/privkey.pem
 
 ## Tutorial
 
-Complete step-by-step tutorial is available [here](https://nodepp.org/docs/tutorials/putting_app_online_4).
+Complete step-by-step tutorial, including Let's Encrypt instructions, is available here:
+
+[Putting your web application online – Part 4 – HTTPS](https://nodepp.org/docs/tutorials/putting_app_online_4).
