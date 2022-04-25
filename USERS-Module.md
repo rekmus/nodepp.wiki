@@ -74,4 +74,6 @@ MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|
 
 ## Tutorial
 
-Complete step-by-step tutorial is available [here](https://nodepp.org/docs/tutorials/putting_app_online_5).
+Complete step-by-step tutorial is available here:
+
+[Putting your web application online – Part 5 – Database and USERS](https://nodepp.org/docs/tutorials/putting_app_online_5)
