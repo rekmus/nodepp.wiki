@@ -14,14 +14,14 @@ For other distributions see [Cheat Sheets](https://nodepp.org/docs/cheat_sheets)
 ### 2. Get Node++
 
 ```source.sh
-wget https://nodepp.org/nodepp_2.1.0.tar.gz
+wget https://nodepp.org/nodepp_2.1.4.tar.gz
 ```
 
 ### 3. Unpack
 
 ```source.sh
 mkdir npp_hello
-tar xpzf nodepp_2.1.0.tar.gz -C npp_hello
+tar xpzf nodepp_2.1.4.tar.gz -C npp_hello
 ```
 
 ### 4. Compile
@@ -42,7 +42,7 @@ cd npp_hello/src
 You should see something like this:
 
 <div align="center">
-<img src="https://minishare.com/show?p=mbdOLtBE&i=2" width=745>
+<img src="https://minishare.com/show?p=mbdOLtBE&i=3" width=600>
 </div>
 
 To stop, press `Ctrl`+`C`.

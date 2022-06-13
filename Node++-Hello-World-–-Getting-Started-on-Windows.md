@@ -4,7 +4,7 @@ I recommend free, open source [MinGW](https://www.mingw-w64.org).
 
 However, as MinGW installation may be confusing, I prepared a simple zip as a ready-to-go package.
 
-See [Windows setup](https://nodepp.org/docs/windows_setup).
+See [Windows Setup](https://nodepp.org/docs/windows_setup).
 
 ### 1. Create project folder
 
@@ -35,7 +35,7 @@ t
 You should see something like this:
 
 <div align="center">
-<img src="https://minishare.com/show?p=mbdOLtBE&i=2" width=745>
+<img src="https://minishare.com/show?p=mbdOLtBE&i=3" width=600>
 </div>
 
 To stop, press `Ctrl`+`C`.

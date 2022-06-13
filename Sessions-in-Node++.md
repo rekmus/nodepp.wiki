@@ -25,7 +25,7 @@ Now every new request will create an anonymous session. This is the most popular
 To change required level just for one resource, add to npp_app_init():
 
 ```source.c++
-npp_require_auth("dashboard", AUTH_LEVEL_LOGGEDIN);
+npp_require_auth(NULL, "dashboard", AUTH_LEVEL_LOGGEDIN);
 ```
 
 Now "dashboard" will require authenticated session. See [npp_require_auth()](https://github.com/rekmus/nodepp/wiki/npp_require_auth) for more examples.
