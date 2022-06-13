@@ -13,7 +13,7 @@ When all the connections or sessions are taken, the next request will receive st
 
 Memory requirements heavily depend on your application profile, particularily on how much data you want to store in each user session. Current memory usage is printed at the beginning and at the end of each log file, like this:
 ```
-Memory: 13 216 kB (12.91 MB / 0.01 GB)
+Memory: 13 216 kB (12.91 MiB / 0.01 GiB)
 ```
 
 When the output buffer needs to be reallocated, it's not reduced afterwards. Hence – if rendered output happens to exceed NPP_OUT_BUFSIZE – the memory HWM (high water mark) may keep growing. You can prevent this by defining [NPP_OUT_CHECK](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) or [NPP_OUT_FAST](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants).
