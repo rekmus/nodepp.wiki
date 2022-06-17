@@ -66,14 +66,20 @@ Apart from predefined parameters, you can add your own and read them in [npp_app
 
 Parameter|Description|Default
 -----|-----|-----
-test|When set to 1, there's a different behaviour when [NPP_DOMAIN_ONLY](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) is set, blocked IP list is ignored, as well as Upgrade-Insecure-Requests, and there's `_t` attached to a log file name|0
+test|When set to 1:
+* `_t` is attached to a log file name
+* [NPP_DOMAIN_ONLY](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) is ignored
+* blocked IP list is ignored
+* Upgrade-Insecure-Requests is ignored
+* static resources are scanned every second rather than every minute
+|0
 logLevel|Log level corresponding to [logging macros](https://github.com/rekmus/nodepp/wiki/Node++-functions-and-macros#logging): 0 = no log file, 1 = errors only, 2 = up to warnings, 3 = up to info, 4 = up to debug|3
 logToStdout|Log to stdout instead of a file|0
 logCombined|0 = Common Log Format, 1 = Combined Log Format|0
 httpPort|HTTP port to listen to. Ovewrittable by a command line argument.|80
 IPBlackList|Blocked IP file name|
 IPWhiteList|Whitelist file name. If present, only addresses from the list will be allowed to connect.|
-callHTTPTimeout|[CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP) timeout (ms)|1000
+callHTTPTimeout|[CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP) timeout (ms)|10000
 
 ## [HTTPS](https://github.com/rekmus/nodepp/wiki/How-to-enable-HTTPS-in-Node++)
 
