@@ -66,7 +66,7 @@ Apart from predefined parameters, you can add your own and read them in [npp_app
 
 Parameter|Description|Default
 -----|-----|-----
-test|When set to 1:<ul><li>`_t` is attached to a log file name</li><li>[NPP_DOMAIN_ONLY](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) is ignored</li><li>blocked IP list is ignored</li><li>Upgrade-Insecure-Requests is ignored</li><li>static resources are scanned every second rather than every minute</li></ul>|0
+test|<p>When set to 1:</p><ul><li>`_t` is attached to a log file name</li><li>[NPP_DOMAIN_ONLY](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants) is ignored</li><li>blocked IP list is ignored</li><li>Upgrade-Insecure-Requests is ignored</li><li>static resources are scanned every second rather than every minute</li></ul>|0
 logLevel|Log level corresponding to [logging macros](https://github.com/rekmus/nodepp/wiki/Node++-functions-and-macros#logging): 0 = no log file, 1 = errors only, 2 = up to warnings, 3 = up to info, 4 = up to debug|3
 logToStdout|Log to stdout instead of a file|0
 logCombined|0 = Common Log Format, 1 = Combined Log Format|0
