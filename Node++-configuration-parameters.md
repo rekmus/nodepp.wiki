@@ -124,9 +124,9 @@ ASYNCDefTimeout|Default timeout for [CALL_ASYNC](https://github.com/rekmus/nodep
 
 Parameter|Description|Default
 -----|-----|-----
-watcherLogLevel|Log level for |0
+watcherLogLevel|Log level|0
 watcherLogToStdout|Log to stdout|0
 watcherLogRestart|Log level if restart is performed|3
-watcherStartCmd|Start command|sudo $NPP_DIR/bin/nppstart
-watcherStopCmd|Stop command|sudo $NPP_DIR/bin/nppstop
+watcherStartCmd|Start command|`sudo $NPP_DIR/bin/nppstart`
+watcherStopCmd|Stop command|`sudo $NPP_DIR/bin/nppstop`
 watcherWait|Wait between stop and start (in seconds)|10
