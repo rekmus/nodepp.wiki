@@ -23,3 +23,5 @@ When the output buffer needs to be reallocated, it's not reduced afterwards. Hen
 MEM_XXLARGE and above will require 64-bit compilation (default with GCC on Linux).
 
 On Windows or when using NPP_FD_MON_SELECT, max connections will be reduced to FD_SETSIZE-2.
+
+On Linux you may see much less memory usage than declared by NPP_MEM_, until you acually try to use it (for example there are more connections to be served simultaneously). It's called *overcommit*. You need to be aware that if you expect up to 100,000 sessions at some point, you need to have at least 52 GiB of RAM available just for npp_app process. Otherwise, system's OOM killer will start to kill processes it thinks are guilty of memory overconsumption.
