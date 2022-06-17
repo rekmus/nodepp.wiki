@@ -77,6 +77,8 @@ callHTTPTimeout|[CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP) tim
 
 ## [HTTPS](https://github.com/rekmus/nodepp/wiki/How-to-enable-HTTPS-in-Node++)
 
+Parameter|Description|Default
+-----|-----|-----
 httpsPort|HTTPS port to listen to|443
 cipherList|Overwrites default cipher list for HTTPS|EECDH+ECDSA+AESGCM EECDH+aRSA+AESGCM EECDH+ECDSA+SHA384 EECDH+ECDSA+SHA256 EECDH+aRSA+SHA384 EECDH+aRSA+SHA256 EECDH+aRSA+RC4 EECDH EDH+aRSA RC4 !aNULL !eNULL !LOW !3DES !MD5 !EXP !PSK !SRP !DSS !RC4
 certFile|Certificate file|
