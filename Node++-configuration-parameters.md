@@ -116,9 +116,9 @@ usersRequireAccountActivation|Require user account activation via link emailed t
 
 Parameter|Description|Default
 -----|-----|-----
-ASYNCDefTimeout|Default timeout for [CALL_ASYNC](https://github.com/rekmus/nodepp/wiki/CALL_ASYNC)|30
-ASYNCId|Unique id (integer) to distinguish instances of the same application on the same computer, as they need the separate queue sets|
+ASYNCId|Unique id (integer) to distinguish instances of the same application on the same computer, as they need the separate queue sets|-1 (not used)
 ASYNCSvcProcesses|How many `npp_svc` processes to start|0
+ASYNCDefTimeout|Default timeout for [CALL_ASYNC](https://github.com/rekmus/nodepp/wiki/CALL_ASYNC)|60
 
 ## [npp_watcher](https://github.com/rekmus/nodepp/wiki/What-is-npp_watcher)
 
