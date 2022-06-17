@@ -8,6 +8,8 @@ NPP_MEM_XLARGE|5000|2500|256|1.33 GiB
 NPP_MEM_XXLARGE|10000|5000|256|2.65 GiB
 NPP_MEM_XXXLARGE|20000|10000|256|5.29 GiB
 NPP_MEM_XXXXLARGE|50000|25000|256|13.20 GiB
+NPP_MEM_XXXXXLARGE|100000|50000|256|25 GiB
+NPP_MEM_XXXXXXLARGE|200000|100000|256|32 GiB
 
 When all the connections or sessions are taken, the next request will receive status 503.
 
@@ -20,4 +22,4 @@ When the output buffer needs to be reallocated, it's not reduced afterwards. Hen
 
 MEM_XXLARGE and above will require 64-bit compilation (default with GCC on Linux).
 
-On Windows or when using FD_MON_SELECT, max connections will be reduced to FD_SETSIZE-2.
+On Windows or when using NPP_FD_MON_SELECT, max connections will be reduced to FD_SETSIZE-2.
