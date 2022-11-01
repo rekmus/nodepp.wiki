@@ -1,8 +1,8 @@
-macro|max connections|max user sessions|NPP_OUT_BUFSIZE (KiB)|Node++ Hello World footprint
+macro|max connections|max sessions|NPP_OUT_BUFSIZE (KiB)|Node++ Hello World footprint
 -----| ---:| ---:| ---:| ---:
 NPP_MEM_TINY|10|5|64|6 MiB
-NPP_MEM_SMALL (default)|20|10|128|19 MiB
-NPP_MEM_MEDIUM|200|100|256|70 MiB
+NPP_MEM_SMALL|20|10|128|19 MiB
+NPP_MEM_MEDIUM (default)|200|100|256|70 MiB
 NPP_MEM_LARGE|1,000|500|256|286 MiB
 NPP_MEM_XLARGE|5,000|2,500|256|1.33 GiB
 NPP_MEM_XXLARGE|10,000|5,000|256|2.65 GiB
