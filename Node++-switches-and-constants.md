@@ -95,13 +95,15 @@ MAX_ULA_BEFORE_THIRD_SLOW|Maximum unsuccessful login attempts before third slowi
 MAX_ULA_BEFORE_LOCK|Maximum unsuccessful login attempts before locking user out|1000
 NPP_MAX_WHITELIST|Whitelist size|1000
 NPP_MEM_TINY|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
-NPP_MEM_SMALL|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|*(default)*
-NPP_MEM_MEDIUM|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
+NPP_MEM_SMALL|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
+NPP_MEM_MEDIUM|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|*(default)*
 NPP_MEM_LARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MEM_XLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MEM_XXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MEM_XXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MEM_XXXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
+NPP_MEM_XXXXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
+NPP_MEM_XXXXXXLARGE|Sets the [memory model](https://github.com/rekmus/nodepp/wiki/Node++-memory-models)|
 NPP_MSG_DESCRIPTION_PIPES|Make [OUT_MSG_DESCRIPTION()](https://github.com/rekmus/nodepp/wiki/OUT_MSG_DESCRIPTION) to send response pipe-delimited instead of JSON|
 NPP_NO_HSTS|Turn HSTS off|
 NPP_NO_IDENTITY|By default Node++ introduces itself in HTTP headers, with `Server: Node++` (server) and `User-Agent: Node++` (client via [CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP)). Use this flag to turn it off.|
