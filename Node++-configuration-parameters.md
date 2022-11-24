@@ -71,6 +71,7 @@ logLevel|Log level corresponding to [logging macros](https://github.com/rekmus/n
 logToStdout|Log to stdout instead of a file|0
 logCombined|0 = Common Log Format, 1 = Combined Log Format|0
 httpPort|HTTP port to listen to. Ovewrittable by a command line argument.|80
+resCacheTreshold|Static resource maximum size that is loaded into memory at startup. Larger files will be read from disk only when requested.|16M
 IPBlackList|Blocked IP file name|
 IPWhiteList|Whitelist file name. If present, only addresses from the list will be allowed to connect.|
 callHTTPTimeout|[CALL_HTTP](https://github.com/rekmus/nodepp/wiki/CALL_HTTP) timeout (ms)|10000
