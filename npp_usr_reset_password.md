@@ -33,7 +33,6 @@ void npp_app_main()
     else if ( REQ("preset") )
     {
         // show password reset form with action="do_preset"
-
         render_preset();
     }
     else if ( REQ("do_preset") && REQ_POST )

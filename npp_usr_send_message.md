@@ -30,7 +30,6 @@ void npp_app_main()
     else if ( REQ("contact") )
     {
         // show contact form with action="do_contact"
-
         render_contact();
     }
     else if ( REQ("do_contact") && REQ_POST )

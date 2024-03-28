@@ -49,7 +49,6 @@ void npp_app_main()
     else if ( REQ("myacc") )
     {
         // show my account form with action="save_myacc"
-
         render_myacc();
     }
     else if ( REQ("save_myacc") && REQ_POST )

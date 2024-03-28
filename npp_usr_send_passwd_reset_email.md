@@ -27,7 +27,6 @@ void npp_app_main()
     else if ( REQ("forgot") )
     {
         // show forgot password form with action="do_forgot"
-
         render_forgot();
     }
     else if ( REQ("do_forgot") && REQ_POST )

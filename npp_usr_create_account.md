@@ -56,7 +56,6 @@ void npp_app_main()
     else if ( REQ("register") )
     {
         // show registration form with action="do_register"
-
         render_register();
     }
     else if ( REQ("do_register") && REQ_POST )

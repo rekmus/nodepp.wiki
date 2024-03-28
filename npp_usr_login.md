@@ -42,7 +42,6 @@ void npp_app_main()
     else if ( REQ("login") )
     {
         // show login form with action="do_login"
-
         render_login();
     }
     else if ( REQ("do_login") && REQ_POST )

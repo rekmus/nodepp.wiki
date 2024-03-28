@@ -31,7 +31,6 @@ void npp_app_main()
     else if ( REQ("change_password") )
     {
         // show change password form with action="do_change_password"
-
         render_change_password();
     }
     else if ( REQ("do_change_password") && REQ_POST )
