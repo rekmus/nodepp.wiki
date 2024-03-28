@@ -13,13 +13,13 @@ Returns *true* if request method is `DELETE`, otherwise *false*.
 if ( URI("api/v1/customer") )
 {
     if ( REQ_GET )
-        customer_get(ci);
+        customer_get();
     else if ( REQ_POST )
-        customer_add(ci);
+        customer_add();
     else if ( REQ_PUT )
-        customer_update(ci);
+        customer_update();
     else if ( REQ_DELETE )
-        customer_delete(ci);
+        customer_delete();
     else  /* method not allowed */
         RES_STATUS(405);
 }

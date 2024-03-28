@@ -1,4 +1,4 @@
-### `bool npp_app_user_login(int ci)`
+### `bool npp_app_user_login()`
 
 ### Description
 
@@ -16,4 +16,4 @@ Learn about [sessions in Node++](https://github.com/rekmus/nodepp/wiki/Sessions-
 
 ### Notes
 
-Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/USERS-Module) compilation switch.

@@ -15,7 +15,7 @@ None
 /* --------------------------------------------------------------------------
    Show My Account form
 -------------------------------------------------------------------------- */
-void myacc_form(int ci)
+void myacc_form()
 {
     CSFRT_REFRESH;
 
@@ -35,19 +35,19 @@ void myacc_form(int ci)
 /* --------------------------------------------------------------------------
    APP main
 -------------------------------------------------------------------------- */
-void npp_app_main(int ci)
+void npp_app_main()
 {
     // ...
 
     else if ( REQ("myacc") )
     {
-        myacc_form(ci);
+        myacc_form();
     }
     else if ( REQ("save_myacc") )
     {
         if ( CSRFT_OK )
         {
-            ret = npp_usr_save_account(ci);
+            ret = npp_usr_save_account();
         }
         else
         {

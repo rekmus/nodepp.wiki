@@ -1,4 +1,4 @@
-### `bool npp_app_session_init(int ci)`
+### `bool npp_app_session_init()`
 
 ### Description
 

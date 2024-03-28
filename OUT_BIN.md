@@ -12,7 +12,7 @@ None
 
 ### Example
 ```source.c++
-int show_image(int ci, int user_id, int img_id)
+int show_image(int user_id, int img_id)
 {
     int             ret=OK;
     char            sql[1024];

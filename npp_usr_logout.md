@@ -1,16 +1,27 @@
-### `void npp_usr_logout(int ci)`
+### `void npp_usr_logout()`
 
 ### Description
 
-Logs user out. *ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main).
+Logs user out.
 
 ### Returns
 
 None
 
 ### Example
+```source.c++
+void npp_app_main()
+{
+    // ...
 
+    else if ( REQ("logout") )
+    {
+        npp_usr_logout();
+        REDIRECT_TO_LANDING;
+    }
+}
+```
 
 ### Notes
 
-Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/USERS-Module) compilation switch.

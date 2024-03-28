@@ -1,8 +1,8 @@
-### `int npp_usr_save_account(int ci)`
+### `int npp_usr_save_account()`
 
 ### Description
 
-Saves or deletes user account. *ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main). Existing password (*opasswd*) must be present to make any changes to the user account.
+Saves or deletes user account. Existing password (*opasswd*) must be present to make any changes to the user account.
 
 npp_usr_xxx functions directly read the query string / payload data.
 
@@ -41,8 +41,29 @@ Returns OK or one of the error codes:
 * ERR_INT_SERVER_ERROR
 
 ### Example
+```source.c++
+void npp_app_main()
+{
+    // ...
 
+    else if ( REQ("myacc") )
+    {
+        // show my account form with action="save_myacc"
+
+        render_myacc();
+    }
+    else if ( REQ("save_myacc") && REQ_POST )
+    {
+        ret = npp_usr_save_account();
+
+        if ( ret == OK )
+            RES_LOCATION("/myacc?msg=%d", MSG_CHANGES_SAVED);
+        else
+            RES_LOCATION("/myacc?msg=%d", ret);
+    }
+}
+```
 
 ### Notes
 
-Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/USERS-Module) compilation switch.

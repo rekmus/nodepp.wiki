@@ -1,8 +1,8 @@
-### `int npp_usr_save_avatar(int ci, int user_id)`
+### `int npp_usr_save_avatar(int user_id)`
 
 ### Description
 
-Saves user avatar. *ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main). *user_id* is the user id.
+Saves user avatar. *user_id* is the user id.
 
 npp_usr_xxx functions directly read the query string / payload data.
 
@@ -25,4 +25,4 @@ Returns OK or one of the error codes:
 
 ### Notes
 
-Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/USERS-Module) compilation switch.

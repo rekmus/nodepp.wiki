@@ -2,7 +2,7 @@
 
 ### Description
 
-Compares the first part of request URI with *string*. 'First part' means everything until **/** or **?**, for example:
+Compares the first part of the request URI (resource) with *string*. 'First part' means everything until **/** or **?**, for example:
 
 URI|Catched by
 ----|----
@@ -12,18 +12,18 @@ URI|Catched by
 
 ### Returns
 
-Returns *true* if first part of request URI matches *string*, otherwise *false*.
+Returns *true* if resource matches *string*, otherwise *false*.
 
 ### Example
 ```source.c++
 // in npp_app_main
 
 if ( REQ("calc") )
-    process_calc(ci);
+    process_calc();
 else if ( REQ("about") )
-    render_about(ci);
+    render_about();
 else if ( REQ("") )
-    render_landing(ci);
+    render_landing();
 else
     RES_STATUS(404);
 ```

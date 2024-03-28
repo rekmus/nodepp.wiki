@@ -1,8 +1,8 @@
-### `int npp_usr_activate(int ci)`
+### `int npp_usr_activate()`
 
 ### Description
 
-Activates user account. *ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main).
+Activates user account.
 
 npp_usr_xxx functions directly read the query string / payload data.
 
@@ -24,4 +24,4 @@ Returns OK or one of the error codes:
 
 ### Notes
 
-Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/USERS-Module) compilation switch.

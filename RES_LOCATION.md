@@ -15,11 +15,11 @@ if ( REQ("login") )
     if ( LOGGED )
         RES_LOCATION("dashboard");
     else
-        render_login(ci);
+        render_login();
 }
 else if ( REQ("logout") )
 {
-    npp_usr_logout(ci);
+    npp_usr_logout();
     REDIRECT_TO_LANDING;
 }
 ```

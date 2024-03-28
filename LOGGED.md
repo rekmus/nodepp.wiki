@@ -13,7 +13,7 @@ See [Sessions in Node++](https://github.com/rekmus/nodepp/wiki/Sessions-in-Node+
 ### Example
 ```source.c++
 if ( LOGGED )
-    dashboard(ci);
+    dashboard();
 else
-    landing_page(ci);
+    landing_page();
 ```

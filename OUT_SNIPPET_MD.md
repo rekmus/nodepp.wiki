@@ -10,10 +10,10 @@ None
 
 ### Example
 ```source.c++
-void render_about(int ci)
+void render_about()
 {
-    header(ci);   // dynamically render header
+    header();   // dynamically render header
     OUT_SNIPPET_MD("about.md");  // static part
-    footer(ci);   // dynamically render footer
+    footer();   // dynamically render footer
 }
 ```

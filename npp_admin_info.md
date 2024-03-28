@@ -1,4 +1,4 @@
-### `void npp_admin_info(int ci, int users, admin_info_t ai[], int ai_cnt, bool header_n_footer)`
+### `void npp_admin_info(int users, admin_info_t ai[], int ai_cnt, bool header_n_footer)`
 
 ### Description
 
@@ -39,10 +39,10 @@ None
                 {"SELECT COUNT(*) FROM site_content WHERE user_id=id", "entries", "long"}
             };
 
-            npp_admin_info(ci, 20, ai, 2, true);
+            npp_admin_info(20, ai, 2, true);
         }
         else
-            gen_page_dashboard(ci);
+            gen_page_dashboard();
     }
 ```
 

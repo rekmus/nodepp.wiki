@@ -20,7 +20,7 @@ None
 
 ### Example
 ```source.c++
-void npp_app_main(int ci)
+void npp_app_main()
 {
     if ( REQ_POST && REQ("authorize") )
         CALL_ASYNC("authorize");

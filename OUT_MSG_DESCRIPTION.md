@@ -37,11 +37,11 @@ int ret=OK;
 
 if ( REQ("login") )
 {
-    render_login(ci);
+    render_login();
 }
 else if ( REQ("do_login") )    /* via AJAX */
 {
-    ret = npp_usr_login(ci);
+    ret = npp_usr_login();
     OUT_MSG_DESCRIPTION(ret);
 }
 ```

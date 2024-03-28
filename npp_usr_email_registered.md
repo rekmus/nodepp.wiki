@@ -1,8 +1,8 @@
-### `int npp_usr_email_registered(int ci)`
+### `int npp_usr_email_registered()`
 
 ### Description
 
-Checks whether email is already registered in `users` table. *ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main).
+Checks whether email is already registered in `users` table.
 
 npp_usr_xxx functions directly read the query string / payload data.
 
@@ -23,4 +23,4 @@ Returns OK if the email address has not yet been registered, or one of the error
 
 ### Notes
 
-Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/USERS-Module) compilation switch.

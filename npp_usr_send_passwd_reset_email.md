@@ -1,8 +1,8 @@
-### `int npp_usr_send_passwd_reset_email(int ci)`
+### `int npp_usr_send_passwd_reset_email()`
 
 ### Description
 
-Sends password reset link to the user. *ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main).
+Sends password reset link to the user.
 
 npp_usr_xxx functions directly read the query string / payload data.
 
@@ -19,8 +19,29 @@ Returns OK or one of the error codes:
 * ERR_INT_SERVER_ERROR
 
 ### Example
+```source.c++
+void npp_app_main()
+{
+    // ...
 
+    else if ( REQ("forgot") )
+    {
+        // show forgot password form with action="do_forgot"
+
+        render_forgot();
+    }
+    else if ( REQ("do_forgot") && REQ_POST )
+    {
+        ret = npp_usr_send_passwd_reset_email();
+
+        if ( ret == OK )
+            RES_LOCATION("/forgot?msg=%d", MSG_REQUEST_SENT);
+        else
+            RES_LOCATION("/forgot?msg=%d", ret);
+    }
+}
+```
 
 ### Notes
 
-Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/USERS-Module) compilation switch.

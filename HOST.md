@@ -11,5 +11,7 @@ Returns *true* if request method matches *string*, otherwise *false*.
 ### Example
 ```source.c++
 if ( HOST("example.com") )
-    process_example(ci);
+    process_example_req();
+else if ( HOST("another.com") )
+    process_another_req();
 ```

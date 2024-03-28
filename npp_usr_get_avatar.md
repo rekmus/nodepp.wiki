@@ -1,4 +1,4 @@
-### `int npp_usr_get_avatar(int ci, int user_id)`
+### `int npp_usr_get_avatar(int user_id)`
 
 ### Description
 
@@ -16,4 +16,4 @@ Returns OK or one of the error codes:
 
 ### Notes
 
-Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/USERS-Module) compilation switch.

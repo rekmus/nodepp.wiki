@@ -4,8 +4,6 @@
 
 Simplifies access to the application session structure assigned to current connection.
 
-Connection index (*ci*) is required.
-
 ### Returns
 
 One of the app_session_data_t member.

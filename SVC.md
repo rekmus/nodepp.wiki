@@ -10,11 +10,11 @@ Returns *true* if service matches *string*, otherwise *false*.
 
 ### Example
 ```source.c++
-void npp_svc_main(int ci)
+void npp_svc_main()
 {
     if ( SVC("getCustomer") )
-        getCustomer(ci);
+        getCustomer();
     else if ( SVC("getAccounts") )
-        getAccounts(ci);
+        getAccounts();
 }
 ```

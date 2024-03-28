@@ -1,10 +1,8 @@
-### `int npp_usr_add_user(int ci, bool use_qs, const char *login, const char *email, const char *name, const char *passwd, const char *phone, const char *lang, const char *tz, const char *about, char group_id, char auth_level)`
+### `int npp_usr_add_user(bool use_qs, const char *login, const char *email, const char *name, const char *passwd, const char *phone, const char *lang, const char *tz, const char *about, char group_id, char auth_level)`
 
 ### Description
 
 Creates user account without using current session, typically when system admin adds user account. This function has two modes, depending on *use_qs* argument: If *use_qs* is *true*, it uses query string (or payload if POST), much like [npp_usr_create_account()](https://github.com/rekmus/nodepp/wiki/npp_usr_create_account). The rest of the arguments can be NULL. Otherwise it uses the arguments: *login*, *email*, *name*, *passwd*, *phone*, *lang*, *tz*, *about*. If *passwd* is NULL, then random, MIN_PASSWORD_LEN-long password will be generated.
-
-*ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main).
 
 *auth_level* is the authorization level for the new user. See [Sessions in Node++](https://github.com/rekmus/nodepp/wiki/Sessions-in-Node++) for authorization levels table.
 
@@ -12,12 +10,12 @@ npp_usr_xxx functions directly read the query string / payload data.
 
 Request can contain the following parameters:
 
-If no USERSBY... compilation switch is present or [USERSBYLOGIN](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbylogin) is present:
+If no NPP_USERS_BY_xxx compilation switch is present or [NPP_USERS_BY_LOGIN](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants#switches-and-constants) is present:
 
 * login (mandatory)
 * email (optionally)
 
-If [USERSBYEMAIL](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#usersbyemail) compilation switch is present:
+If [NPP_USERS_BY_EMAIL](https://github.com/rekmus/nodepp/wiki/Node++-switches-and-constants#switches-and-constants) compilation switch is present:
 
 * email (mandatory)
 
@@ -37,7 +35,7 @@ and optionally:
 
 Users created with `npp_usr_add_user` get status=USER_STATUS_PASSWORD_CHANGE, which will force password change upon their first login.
 
-Unless DONT_NOTIFY_NEW_USER is defined, and if email is present, new user will be notified about their new account and password.
+Unless NPP_DONT_NOTIFY_NEW_USER is defined, and if email is present, new user will be notified about their new account and password.
 
 ### Returns
 
@@ -59,4 +57,4 @@ Returns OK or one of the error codes:
 
 ### Notes
 
-Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/Node++-compilation-switches#users) compilation switch.
+Requires [NPP_USERS](https://github.com/rekmus/nodepp/wiki/USERS-Module) compilation switch.

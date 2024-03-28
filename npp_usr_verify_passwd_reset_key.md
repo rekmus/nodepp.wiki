@@ -1,8 +1,8 @@
-### `int npp_usr_verify_passwd_reset_key(int ci, char *linkkey, int *user_id)`
+### `int npp_usr_verify_passwd_reset_key(char *linkkey, int *user_id)`
 
 ### Description
 
-Verifies password reset key *linkkey*. *ci* is the *connection index* passed by the engine to [npp_app_main()](https://github.com/rekmus/nodepp/wiki/npp_app_main). *linkkey* is validated against `users_p_resets` table. Also, it has to be not older than 24 hours.
+Verifies password reset key *linkkey*. *linkkey* is validated against `users_p_resets` table. Also, it has to be not older than 24 hours.
 
 ### Returns
 

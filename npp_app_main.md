@@ -1,4 +1,4 @@
-### `void npp_app_main(int ci)`
+### `void npp_app_main()`
 
 ### Description
 
@@ -10,17 +10,17 @@ None
 
 ### Example
 ```source.c++
-void npp_app_main(int ci)
+void npp_app_main()
 {
     int ret=OK;
 
     if ( REQ("login") )
     {
-        render_login(ci);
+        render_login();
     }
     else if ( REQ("do_login") )
     {
-        ret = npp_usr_login(ci);
+        ret = npp_usr_login();
         if ( ret != OK )
             RES_LOCATION("login?msg=%d", ret);
         else
@@ -28,14 +28,14 @@ void npp_app_main(int ci)
     }
     else if ( REQ("dashboard") )
     {
-        render_dashboard(ci);
+        render_dashboard();
     }
     else if ( REQ("") )
     {
         if ( LOGGED )
             RES_LOCATION("dashboard");
         else
-            render_landing(ci);
+            render_landing();
     }
     else  // page not found
     {
