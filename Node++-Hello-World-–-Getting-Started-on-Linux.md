@@ -14,14 +14,14 @@ For other distributions see [Cheat Sheets](https://nodepp.org/docs/cheat_sheets)
 ### 2. Get Node++
 
 ```source.sh
-wget https://nodepp.org/nodepp_2.2.1.tar.gz
+wget https://nodepp.org/nodepp_3.0.1.tar.gz
 ```
 
 ### 3. Unpack
 
 ```source.sh
 mkdir npp_hello
-tar xpzf nodepp_2.2.1.tar.gz -C npp_hello
+tar xpzf nodepp_3.0.1.tar.gz -C npp_hello
 ```
 
 ### 4. Compile
