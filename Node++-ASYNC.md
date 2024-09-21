@@ -2,11 +2,11 @@
 
 Node++ is – like Node.js – an asynchronous, single threaded machine. This is the fastest web server design that exists today. For the simple application that doesn't use any external resources, it's perfectly fine. Each request should take no more than 10–100 µs. But when we wanted to call a remote service, like i.e. Facebook API, we should expect the call to take seconds rather than microseconds. And this would be far too long to block the main server thread, because each client would need to wait until the external call returns:
 
-<div align="center"><img src="https://minishare.com/show?p=c4l7Duho&i=2" width=210></div>
+<div align="center"><img src="https://nodepp.org/silgy_async_1.png" width=210></div>
 
 To solve this, we need some kind of parallel processing. It can either be multithreading or multiprocessing. Node++ uses multiprocessing. Communication between processess is realized via standard POSIX message queues. Apart from convenient data exchange, message queues provide natural load balancing: the first **npp_svc** process that is able to receive the message, atomically removes it from the queue. [CALL_ASYNC](https://github.com/rekmus/nodepp/wiki/CALL_ASYNC) macros prepare the request, call `mq_send` and return without blocking of the main thread. The remaining part of the application logic will be executed by **npp_svc**. After calling CALL_ASYNC, **npp_app** process continues serving incoming requests and with every loop pass will check the response message queue whether **npp_svc** call has returned. When it has, it will write the response back to the client:
 
-<div align="center"><img src="https://minishare.com/show?p=c4l7Duho&i=3" width=400></div>
+<div align="center"><img src="https://nodepp.org/silgy_async_2.png" width=400></div>
 
 **npp_app** can then serve as a gateway or just handle those request that won't take too long. The exact treshold will depend on the required latency and the traffic, however we mostly look at the range of 1–10 ms.
 
