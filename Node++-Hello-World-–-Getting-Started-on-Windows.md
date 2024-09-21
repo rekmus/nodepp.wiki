@@ -35,7 +35,7 @@ t
 You should see something like this:
 
 <div align="center">
-<img src="https://minishare.com/show?p=mbdOLtBE&i=3" width=600>
+<img src="https://nodepp.org/screenshots/npp_hello_localhost.png" width=600>
 </div>
 
 To stop, press `Ctrl`+`C`.
